@@ -1,0 +1,4 @@
+# cache dei download (grande, si rigenera)
+*-cache-*.json
+__pycache__/
+*.pyc
