@@ -1,6 +1,6 @@
 # storia-data
 
-Dati per l'app di quiz storico (nome provvisorio "Storia"): personaggi, battaglie ed eventi, da Wikidata (CC0) via QLever.
+Dati per l'app di quiz storico (Chronicle Hound): personaggi, battaglie ed eventi, da Wikidata (CC0) via QLever.
 Gli script si lanciano dal proprio computer (serve Internet; solo libreria standard di Python 3.9+).
 
 ## Fase 1 - conteggio (`tools/conta_storia.py`)
