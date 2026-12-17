@@ -19,7 +19,19 @@ Scelte: solo personaggi defunti; scrittori "puri" esclusi (sono in LitMyst); le 
 sono tipi interni che decidono quali indizi mostrare, non un filtro per il giocatore; l'epoca di una guerra (antica, medievale,
 mondiale) si ricava dalla data.
 
-## Prossime fasi
+## Fase 2 - estrazione (`tools/estrai_storia.py`)
 
-- `tools/estrai_storia.py`: nomi nelle 5 lingue (en, it, es, fr, de), date con supporto agli anni a.C., immagini, indizi.
-- `tools/pubblica_storia.py`: file finali per l'app.
+```
+python tools/estrai_storia.py                    # tutte le categorie
+python tools/estrai_storia.py --solo battaglie
+python tools/estrai_storia.py --max 3000         # al massimo 3000 voci per categoria (le piu' note)
+```
+
+Usa `storia-grezzo.json` del conteggio. Per le voci con gli indizi completi scarica valori e nomi in 5 lingue (en, it, es, fr, de)
+e scrive `storia-dati.json`. Le date hanno la precisione: `{"y": anno, "p": precisione, "m": mese, "d": giorno, "c": 1 se circa}`;
+anni a.C. negativi; precisione 11 giorno, 10 mese, 9 anno, 8 decennio, 7 secolo. Il campo `cr` e' 1 se la data principale e' precisa
+almeno all'anno (solo queste voci vanno nei giochi di ordinamento cronologico).
+
+## Prossima fase
+
+- `tools/pubblica_storia.py`: file finali per l'app (dopo aver visto i numeri).
