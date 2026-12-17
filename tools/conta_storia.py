@@ -45,11 +45,11 @@ CATEGORIE = {
             'sovrano': ['Q116', 'Q12097', 'Q2304859'],       # monarca, re, sovrano
             'condottiero': ['Q189290', 'Q47064', 'Q83460', 'Q3242115'],   # ufficiale, militare, generale, rivoluzionario
             'politico': ['Q82955', 'Q193391', 'Q372436'],    # politico, diplomatico, statista
-            'religioso': ['Q2259532', 'Q250867', 'Q1234713'],   # chierico, sacerdote, papa
+            'religioso': ['Q2259532', 'Q250867', 'Q1234713', 'Q19546'],   # chierico, sacerdote cattolico, teologo, papa
             'scienziato': ['Q901', 'Q170790', 'Q169470', 'Q11063', 'Q593644', 'Q864503', 'Q205375'],   # scienziato, matematico, fisico, astronomo, chimico, biologo, inventore
             'filosofo': ['Q4964182'],
             'artista': ['Q483501', 'Q1028181', 'Q1281618', 'Q42973', 'Q639669', 'Q36834'],   # artista, pittore, scultore, architetto, musicista, compositore
-            'esploratore': ['Q11900058', 'Q131512'],         # esploratore, navigatore
+            'esploratore': ['Q11900058'],                     # esploratore
             'scrittore': ['Q36180', 'Q49757', 'Q6625963', 'Q214917', 'Q4853732', 'Q11774202'],   # scrittore, poeta, romanziere, drammaturgo, autore per ragazzi, saggista
         },
         'escludi_tipi': ['scrittore'],
