@@ -273,6 +273,7 @@ def etichette():
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument('--solo', choices=list(CATEGORIE))
+    ap.add_argument('--endpoint', help="indirizzo di QLever da usare (default %s; alternativa: https://qlever.cs.uni-freiburg.de/api/wikidata)" % ENDPOINT)
     ap.add_argument('--out', default='storia-conteggi.json')
     ap.add_argument('--grezzo', default='storia-grezzo.json')
     ap.add_argument('--cache', default='storia-cache-conteggio.json')
@@ -282,6 +283,8 @@ def main(argv=None):
     a = ap.parse_args(argv)
     if a.selftest:
         return selftest()
+    if a.endpoint:
+        globals()['ENDPOINT'] = a.endpoint
     if a.etichette:
         return etichette()
     cache = nuova_cache(a.cache)
