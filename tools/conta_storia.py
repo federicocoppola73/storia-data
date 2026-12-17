@@ -20,7 +20,7 @@ Scelte:
   - battaglie: battaglie, guerre, assedi, operazioni militari, guerre civili; l'epoca (antiche, medievali, mondiali) si ricava dalla data.
   - eventi: rivoluzioni, trattati, incoronazioni, disastri, massacri, eventi storici generici. Le battaglie sono gia' nell'altra categoria.
 """
-import argparse, json, os, re, sys, time, urllib.parse, urllib.request
+import argparse, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 ENDPOINT = 'https://qlever.dev/api/wikidata'
 UA = 'StoriaDataBuilder/0.1 (info.fc.developer@gmail.com)'
@@ -93,16 +93,29 @@ CATEGORIE = {
 }
 
 
-def sparql(q, tries=3):
+PAUSA = 4   # secondi tra una richiesta e l'altra (QLever risponde 429 se si va troppo veloci)
+
+
+def sparql(q, tries=6):
     url = ENDPOINT + '?' + urllib.parse.urlencode({'query': PREFISSI + q})
     for n in range(tries):
+        attesa = 15 * (n + 1)
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'})
             with urllib.request.urlopen(req, timeout=300) as r:
-                return json.load(r)['results']['bindings']
+                dati = json.load(r)['results']['bindings']
+            time.sleep(PAUSA)
+            return dati
+        except urllib.error.HTTPError as e:
+            if e.code == 429:   # troppe richieste: aspetta quanto dice il server, altrimenti sempre di piu'
+                try:
+                    attesa = max(attesa, int(e.headers.get('Retry-After', 0)) + 5, 60 * (n + 1))
+                except ValueError:
+                    attesa = max(attesa, 60 * (n + 1))
+            print(f'    tentativo {n + 1} fallito ({str(e)[:100]}); riprovo tra {attesa}s', file=sys.stderr)
         except Exception as e:
-            print(f'    tentativo {n + 1} fallito ({str(e)[:100]}); riprovo tra {10 * (n + 1)}s', file=sys.stderr)
-            time.sleep(10 * (n + 1))
+            print(f'    tentativo {n + 1} fallito ({str(e)[:100]}); riprovo tra {attesa}s', file=sys.stderr)
+        time.sleep(attesa)
     return None
 
 
