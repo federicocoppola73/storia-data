@@ -132,10 +132,12 @@ def soglia(cat):
     return min(lo for lo, _ in cat['fasce'])
 
 
-def filtro(cat, classi=None):
-    """Parte comune: le voci delle classi con abbastanza pagine Wikipedia (e, per i personaggi, defunte)."""
+def filtro(cat, classi=None, fascia=None):
+    """Parte comune: le voci delle classi con abbastanza pagine Wikipedia (e, per i personaggi, defunte).
+    Con `fascia` = (minimo, massimo) la richiesta riguarda solo quelle voci: piu' piccola e leggera."""
     classi = classi or cat['classi']
-    sotto = ('?x wikibase:sitelinks ?links . FILTER(?links >= %d) ' % soglia(cat)) + cat.get('extra', '')
+    lo, hi = fascia or (soglia(cat), 9999)
+    sotto = '?x wikibase:sitelinks ?links . FILTER(?links >= %d%s) ' % (lo, f' && ?links <= {hi}' if hi < 9999 else '') + cat.get('extra', '')
     if cat.get('diretta'):
         return '?x wdt:P31 wd:%s . %s' % (classi[0], sotto)
     k = ' '.join('wd:' + c for c in classi)
@@ -143,8 +145,8 @@ def filtro(cat, classi=None):
     return f'VALUES ?c {{ {k} }} ?t wdt:P279* ?c . ?x wdt:P31 ?t . {sotto}'
 
 
-def query_voci(cat, classi=None):
-    return f'SELECT DISTINCT ?x ?links WHERE {{ {filtro(cat, classi)} }}'
+def query_voci(cat, classi=None, fascia=None):
+    return f'SELECT DISTINCT ?x ?links WHERE {{ {filtro(cat, classi, fascia)} }}'
 
 
 def query_blocco(cat, ids):
@@ -170,22 +172,24 @@ def nuova_cache(nome):
 
 
 def elenca(cache, nome, cat):
-    """Elenco delle voci, una richiesta per classe (ognuna molto piu' leggera dell'insieme)."""
+    """Elenco delle voci, a pezzi: una richiesta per classe (e, per i personaggi, per fascia di pagine Wikipedia)."""
     if nome in cache['voci']:
         return cache['voci'][nome]
     fatte = cache['classi'].setdefault(nome, {})
+    pezzi = [(c, f) for c in cat['classi'] for f in (cat['fasce'] if cat.get('diretta') else [None])]
     voci = {}
-    for c in cat['classi']:
-        if c not in fatte:
-            print(f'  elenco delle voci, classe {c} ...', flush=True)
-            righe = sparql(query_voci(cat, [c]))
+    for c, f in pezzi:
+        chiave = c if f is None else f'{c}@{f[0]}-{f[1]}'
+        if chiave not in fatte:
+            print(f'  elenco delle voci, {chiave} ...', flush=True)
+            righe = sparql(query_voci(cat, [c], f))
             if righe is None:
                 print('    SALTATA (richiesta fallita)')
                 return None
-            fatte[c] = {qid(r['x']['value']): int(r['links']['value']) for r in righe if qid(r['x']['value'])}
-            print(f'    {len(fatte[c])} voci')
+            fatte[chiave] = {qid(r['x']['value']): int(r['links']['value']) for r in righe if qid(r['x']['value'])}
+            print(f'    {len(fatte[chiave])} voci')
             salva(cache)
-        for i, l in fatte[c].items():
+        for i, l in fatte[chiave].items():
             voci[i] = max(l, voci.get(i, 0))
     cache['voci'][nome] = voci
     salva(cache)
@@ -318,6 +322,7 @@ def selftest():
     assert soglia(p) == 35 and soglia(CATEGORIE['battaglie']) == 15
     q = query_voci(p, ['Q5'])
     assert '?x wdt:P31 wd:Q5 .' in q and 'FILTER(?links >= 35)' in q and '?x wdt:P570 ?morte' in q, q
+    assert 'FILTER(?links >= 60 && ?links <= 79)' in query_voci(p, ['Q5'], (60, 79))
     b = CATEGORIE['battaglie']
     qb = query_voci(b, ['Q198'])
     assert 'VALUES ?c { wd:Q198 }' in qb and '?t wdt:P279* ?c' in qb and 'FILTER(?links >= 15)' in qb, qb
@@ -334,7 +339,8 @@ def selftest():
 
     def finto(q, tries=3):
         if q.startswith('SELECT DISTINCT ?x ?links'):
-            return [{'x': ent(i), 'links': {'value': str(l)}} for i, l in voci_finte.items()]
+            lo, hi = (int(re.search(r'>= (\d+)', q).group(1)), int((re.search(r'<= (\d+)', q) or [0, 9999])[1]))
+            return [{'x': ent(i), 'links': {'value': str(l)}} for i, l in voci_finte.items() if lo <= l <= hi]
         ids = set(re.findall(r'wd:(Q\d+)', re.search(r'VALUES \?x \{([^}]*)\}', q).group(1)))
         out = []
         for k in re.findall(r'BIND\("([^"]+)" AS \?i\)', q):
