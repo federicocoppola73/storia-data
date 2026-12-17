@@ -11,6 +11,7 @@ Le richieste vanno a QLever (https://qlever.dev, copia di Wikidata, molto piu' v
 Per ogni categoria: una richiesta con l'elenco delle voci (con il numero di pagine Wikipedia: piu' pagine = piu' noto),
 una per ogni indizio (data, luogo, professione...) con le voci che lo hanno, e una per ogni tipo (professione per i personaggi,
 tipo di conflitto o di evento) per decidere quali indizi mostrare.
+Le richieste pesanti (elenco delle voci) sono una per classe; indizi e tipi si controllano a blocchi di 600 voci, una richiesta per blocco.
 Tutto quello che scarica resta in storia-cache-conteggio.json: se una richiesta fallisce basta rilanciare, riparte da li'.
 Scrive storia-conteggi.json (riassunto) e storia-grezzo.json (le voci, per estrai_storia.py).
 
@@ -20,7 +21,7 @@ Scelte:
   - battaglie: battaglie, guerre, assedi, operazioni militari, guerre civili; l'epoca (antiche, medievali, mondiali) si ricava dalla data.
   - eventi: rivoluzioni, trattati, incoronazioni, disastri, massacri, eventi storici generici. Le battaglie sono gia' nell'altra categoria.
 """
-import argparse, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, hashlib, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 ENDPOINT = 'https://qlever.dev/api/wikidata'
 UA = 'StoriaDataBuilder/0.1 (info.fc.developer@gmail.com)'
@@ -93,16 +94,19 @@ CATEGORIE = {
 }
 
 
+BLOCCO = 600   # voci per richiesta
 PAUSA = 4   # secondi tra una richiesta e l'altra (QLever risponde 429 se si va troppo veloci)
 
 
 def sparql(q, tries=6):
-    url = ENDPOINT + '?' + urllib.parse.urlencode({'query': PREFISSI + q})
+    parametri = urllib.parse.urlencode({'query': PREFISSI + q})
+    # le richieste lunghe (blocchi di identificativi) vanno nel corpo (POST), le corte nell'indirizzo
+    url, corpo = (ENDPOINT, parametri.encode()) if len(parametri) > 3000 else (ENDPOINT + '?' + parametri, None)
     for n in range(tries):
         attesa = 15 * (n + 1)
         try:
-            req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'})
-            with urllib.request.urlopen(req, timeout=300) as r:
+            req = urllib.request.Request(url, data=corpo, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'})
+            with urllib.request.urlopen(req, timeout=600) as r:
                 dati = json.load(r)['results']['bindings']
             time.sleep(PAUSA)
             return dati
@@ -128,27 +132,29 @@ def soglia(cat):
     return min(lo for lo, _ in cat['fasce'])
 
 
-def filtro(cat):
-    """Parte comune: le voci della categoria con abbastanza pagine Wikipedia (e, per i personaggi, defunte)."""
+def filtro(cat, classi=None):
+    """Parte comune: le voci delle classi con abbastanza pagine Wikipedia (e, per i personaggi, defunte)."""
+    classi = classi or cat['classi']
     sotto = ('?x wikibase:sitelinks ?links . FILTER(?links >= %d) ' % soglia(cat)) + cat.get('extra', '')
     if cat.get('diretta'):
-        return '?x wdt:P31 wd:%s . %s' % (cat['classi'][0], sotto)
-    classi = ' '.join('wd:' + c for c in cat['classi'])
-    # Prima i tipi (la classe e le sue sottoclassi: poche centinaia), poi le voci di quei tipi: piu' leggero di P31/P279* su tutto
-    return f'VALUES ?c {{ {classi} }} ?t wdt:P279* ?c . ?x wdt:P31 ?t . {sotto}'
-
-
-def query_voci(cat):
-    return f'SELECT DISTINCT ?x ?links WHERE {{ {filtro(cat)} }}'
-
-
-def query_proprieta(cat, percorso):
-    return f'SELECT DISTINCT ?x WHERE {{ {filtro(cat)} ?x {percorso} ?v }}'
-
-
-def query_tipo(cat, classi):
+        return '?x wdt:P31 wd:%s . %s' % (classi[0], sotto)
     k = ' '.join('wd:' + c for c in classi)
-    return f"SELECT DISTINCT ?x WHERE {{ {filtro(cat)} VALUES ?k {{ {k} }} ?o wdt:P279* ?k . ?x {cat['tipo_prop']} ?o }}"
+    # Prima i tipi (la classe e le sue sottoclassi: poche centinaia), poi le voci di quei tipi: piu' leggero di P31/P279* su tutto
+    return f'VALUES ?c {{ {k} }} ?t wdt:P279* ?c . ?x wdt:P31 ?t . {sotto}'
+
+
+def query_voci(cat, classi=None):
+    return f'SELECT DISTINCT ?x ?links WHERE {{ {filtro(cat, classi)} }}'
+
+
+def query_blocco(cat, ids):
+    """Una sola richiesta per un blocco di voci: quali indizi hanno e di che tipo sono (leggera: parte da identificativi noti)."""
+    base = 'VALUES ?x { ' + ' '.join('wd:' + i for i in ids) + ' }'
+    parti = [f'{{ ?x {perc} ?v . BIND("i:{n}" AS ?i) }}' for n, perc in cat['indizi'].items()]
+    for t, classi in cat['tipi'].items():
+        k = ' '.join('wd:' + c for c in classi)
+        parti.append(f"{{ VALUES ?k {{ {k} }} ?x {cat['tipo_prop']} ?o . ?o wdt:P279* ?k . BIND(\"t:{t}\" AS ?i) }}")
+    return f'SELECT DISTINCT ?x ?i WHERE {{ {base} ' + ' UNION '.join(parti) + ' }'
 
 
 def salva(cache):
@@ -157,58 +163,65 @@ def salva(cache):
 
 def nuova_cache(nome):
     c = json.load(open(nome, encoding='utf-8')) if os.path.exists(nome) else {}
-    c.setdefault('voci', {})
-    c.setdefault('prop', {})
-    c.setdefault('tipo', {})
+    for k in ('voci', 'classi', 'blocchi'):
+        c.setdefault(k, {})
     c['_file'] = nome
     return c
 
 
 def elenca(cache, nome, cat):
-    if nome not in cache['voci']:
-        print('  elenco delle voci ...', flush=True)
-        righe = sparql(query_voci(cat))
-        if righe is None:
-            return None
-        cache['voci'][nome] = {qid(r['x']['value']): int(r['links']['value']) for r in righe if qid(r['x']['value'])}
-        salva(cache)
-    return cache['voci'][nome]
-
-
-def controlla_indizi(cache, nome, cat):
-    """Per ogni indizio le voci che lo hanno. Restituisce {indizio: set di id} e gli indizi non riusciti."""
-    fatti = cache['prop'].setdefault(nome, {})
-    mancati = []
-    for ind, perc in cat['indizi'].items():
-        if perc not in fatti:
-            print(f'  indizio {ind} ({perc}) ...', flush=True)
-            righe = sparql(query_proprieta(cat, perc))
+    """Elenco delle voci, una richiesta per classe (ognuna molto piu' leggera dell'insieme)."""
+    if nome in cache['voci']:
+        return cache['voci'][nome]
+    fatte = cache['classi'].setdefault(nome, {})
+    voci = {}
+    for c in cat['classi']:
+        if c not in fatte:
+            print(f'  elenco delle voci, classe {c} ...', flush=True)
+            righe = sparql(query_voci(cat, [c]))
             if righe is None:
-                mancati.append(ind)
+                print('    SALTATA (richiesta fallita)')
+                return None
+            fatte[c] = {qid(r['x']['value']): int(r['links']['value']) for r in righe if qid(r['x']['value'])}
+            print(f'    {len(fatte[c])} voci')
+            salva(cache)
+        for i, l in fatte[c].items():
+            voci[i] = max(l, voci.get(i, 0))
+    cache['voci'][nome] = voci
+    salva(cache)
+    return voci
+
+
+def controlla_blocchi(cache, nome, cat, voci):
+    """Indizi e tipi di tutte le voci, a blocchi. Restituisce ({indizio: ids}, {tipo: ids}, numero di blocchi non riusciti)."""
+    fatti = cache['blocchi'].setdefault(nome, {})
+    ids = sorted(voci)
+    mancati = 0
+    for n in range(0, len(ids), BLOCCO):
+        blocco = ids[n:n + BLOCCO]
+        chiave = hashlib.sha1(' '.join(blocco).encode()).hexdigest()[:12]
+        if chiave not in fatti:
+            print(f'  voci {n + 1}-{n + len(blocco)} di {len(ids)}: indizi e tipi ...', flush=True)
+            righe = sparql(query_blocco(cat, blocco))
+            if righe is None:
+                mancati += 1
                 print('    SALTATO (richiesta fallita)')
                 continue
-            fatti[perc] = sorted({qid(r['x']['value']) for r in righe} - {None})
+            res = {}
+            for r in righe:
+                if qid(r['x']['value']):
+                    res.setdefault(r['i']['value'], []).append(qid(r['x']['value']))
+            fatti[chiave] = res
             salva(cache)
-            time.sleep(1)
-    return {ind: set(fatti.get(perc, [])) for ind, perc in cat['indizi'].items()}, mancati
-
-
-def controlla_tipi(cache, nome, cat):
-    """Per ogni tipo le voci che ne fanno parte. Restituisce {tipo: set di id} e i tipi non riusciti."""
-    fatti = cache['tipo'].setdefault(nome, {})
-    mancati = []
-    for t, classi in cat['tipi'].items():
-        if t not in fatti:
-            print(f'  tipo {t} ...', flush=True)
-            righe = sparql(query_tipo(cat, classi))
-            if righe is None:
-                mancati.append(t)
-                print('    SALTATO (richiesta fallita)')
-                continue
-            fatti[t] = sorted({qid(r['x']['value']) for r in righe} - {None})
-            salva(cache)
-            time.sleep(1)
-    return {t: set(fatti.get(t, [])) for t in cat['tipi']}, mancati
+    ha = {n: set() for n in cat['indizi']}
+    per_tipo = {t: set() for t in cat['tipi']}
+    for res in fatti.values():
+        for k, lista in res.items():
+            if k.startswith('i:') and k[2:] in ha:
+                ha[k[2:]].update(lista)
+            elif k.startswith('t:') and k[2:] in per_tipo:
+                per_tipo[k[2:]].update(lista)
+    return ha, per_tipo, mancati
 
 
 def tipo_di(i, cat, per_tipo):
@@ -275,17 +288,17 @@ def main(argv=None):
             continue
         print(f'\n== {nome} ==')
         if a.ricomincia:
-            for k in ('voci', 'prop', 'tipo'):
+            for k in ('voci', 'classi', 'blocchi'):
                 cache[k].pop(nome, None)
         voci = elenca(cache, nome, cat)
         if voci is None:
             print('  ELENCO NON RIUSCITO: rilancia lo script')
             continue
-        ha, mancati = controlla_indizi(cache, nome, cat)
-        per_tipo, tipi_mancati = controlla_tipi(cache, nome, cat)
+        ha, per_tipo, mancati = controlla_blocchi(cache, nome, cat, voci)
+        if mancati:
+            print(f'  {mancati} BLOCCHI NON RIUSCITI: rilancia lo script (riparte da qui) per avere il conteggio di {nome}')
+            continue
         riass[nome], flag, tipo = riassunto(voci, ha, per_tipo, cat)
-        riass[nome]['indizi_mancati'] = mancati
-        riass[nome]['tipi_mancati'] = tipi_mancati
         grezzo[nome] = {i: {'nome': '', 'links': l, 'tipo': tipo[i], **flag[i]} for i, l in voci.items()}
         print(f"  {riass[nome]['voci']} voci, {riass[nome]['complete']} con gli indizi completi")
     json.dump(riass, open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -296,40 +309,37 @@ def main(argv=None):
         print(f"    per indizio: {r['per_indizio']}")
         print(f"    per tipo:    {r['per_tipo']}")
         print(f"    per fascia:  {r['per_fascia']}")
-        if r['indizi_mancati'] or r['tipi_mancati']:
-            print('    DA RIFARE (rilancia lo script): indizi', r['indizi_mancati'], 'tipi', r['tipi_mancati'])
     print(f'\nSalvati {a.out} e {a.grezzo}')
 
 
 def selftest():
     ent = lambda i: {'value': 'http://www.wikidata.org/entity/' + i}
-    # le query sono ben formate
     p = CATEGORIE['personaggi']
     assert soglia(p) == 35 and soglia(CATEGORIE['battaglie']) == 15
-    q = query_voci(p)
+    q = query_voci(p, ['Q5'])
     assert '?x wdt:P31 wd:Q5 .' in q and 'FILTER(?links >= 35)' in q and '?x wdt:P570 ?morte' in q, q
     b = CATEGORIE['battaglie']
-    qb = query_voci(b)
-    assert 'VALUES ?c { wd:Q178561' in qb and '?t wdt:P279* ?c' in qb and 'FILTER(?links >= 15)' in qb, qb
-    assert query_proprieta(b, b['indizi']['comandanti']).endswith('?x ^wdt:P607|^wdt:P598 ?v }')
-    qt = query_tipo(p, p['tipi']['sovrano'])
-    assert 'VALUES ?k { wd:Q116 wd:Q12097' in qt and '?o wdt:P279* ?k . ?x wdt:P106 ?o' in qt, qt
+    qb = query_voci(b, ['Q198'])
+    assert 'VALUES ?c { wd:Q198 }' in qb and '?t wdt:P279* ?c' in qb and 'FILTER(?links >= 15)' in qb, qb
+    qk = query_blocco(b, ['Q1', 'Q2'])
+    assert 'VALUES ?x { wd:Q1 wd:Q2 }' in qk and '?x ^wdt:P607|^wdt:P598 ?v . BIND("i:comandanti" AS ?i)' in qk and 'BIND("t:assedio" AS ?i)' in qk, qk
+    assert '?x wdt:P31 ?o . ?o wdt:P279* ?k' in qk, qk
     for nome, c in CATEGORIE.items():
         assert c['classi'] and c['fasce'] and c['indizi'] and c['tipi'] and set(c['escludi_tipi']) <= set(c['tipi']), nome
         assert c['completa']({n: True for n in c['indizi']}) and not c['completa']({n: False for n in c['indizi']}), nome
     # flusso completo con risposte finte: 3 personaggi
     voci_finte = {'Q1': 150, 'Q2': 70, 'Q3': 36}
-    ha_finto = {'wdt:P569': {'Q1', 'Q2', 'Q3'}, 'wdt:P106': {'Q1', 'Q2', 'Q3'}, 'wdt:P27': {'Q1', 'Q2', 'Q3'}, 'wdt:P20': {'Q1', 'Q2', 'Q3'}}
-    tipi_finti = {'wd:Q116': {'Q1'}, 'wd:Q36180': {'Q2'}}   # Q1 e' un re; Q2 e' solo scrittore; Q3 senza tipo
+    dati = {'i:nascita': {'Q1', 'Q2', 'Q3'}, 'i:professione': {'Q1', 'Q2', 'Q3'}, 'i:cittadinanza': {'Q1', 'Q2', 'Q3'},
+            'i:luogo_morte': {'Q1', 'Q2', 'Q3'}, 't:sovrano': {'Q1'}, 't:scrittore': {'Q2'}}   # Q1 re; Q2 solo scrittore; Q3 senza tipo
 
     def finto(q, tries=3):
         if q.startswith('SELECT DISTINCT ?x ?links'):
             return [{'x': ent(i), 'links': {'value': str(l)}} for i, l in voci_finte.items()]
-        if 'VALUES ?k' in q:
-            primo = re.search(r'VALUES \?k \{ (wd:Q\d+)', q).group(1)
-            return [{'x': ent(i)} for i in tipi_finti.get(primo, set())]
-        perc = re.search(r'\?x (\S+) \?v', q).group(1)
-        return [{'x': ent(i)} for i in ha_finto.get(perc, set())]
+        ids = set(re.findall(r'wd:(Q\d+)', re.search(r'VALUES \?x \{([^}]*)\}', q).group(1)))
+        out = []
+        for k in re.findall(r'BIND\("([^"]+)" AS \?i\)', q):
+            out += [{'x': ent(i), 'i': {'value': k}} for i in dati.get(k, set()) & ids]
+        return out
     globals()['sparql'] = finto
     globals()['time'] = type('T', (), {'sleep': staticmethod(lambda s: None)})
     tmp = '/tmp/storia-conta-selftest.json'
@@ -338,13 +348,16 @@ def selftest():
     cache = nuova_cache(tmp)
     voci = elenca(cache, 'personaggi', p)
     assert voci == voci_finte
-    ha, mancati = controlla_indizi(cache, 'personaggi', p)
-    per_tipo, tm = controlla_tipi(cache, 'personaggi', p)
-    assert mancati == [] and tm == []
+    ha, per_tipo, mancati = controlla_blocchi(cache, 'personaggi', p, voci)
+    assert mancati == [] or mancati == 0
     r, flag, tipo = riassunto(voci, ha, per_tipo, p)
     assert tipo == {'Q1': 'sovrano', 'Q2': 'scrittore', 'Q3': 'altro'}, tipo
     assert r['voci'] == 3 and r['complete'] == 2 and r['esclusi_per_tipo'] == 1, r      # Q2 escluso perche' solo scrittore
     assert r['per_tipo']['sovrano'] == {'voci': 1, 'complete': 1} and r['per_fascia']['80-oltre'] == {'voci': 1, 'complete': 1}, r
+    # una seconda esecuzione usa la cache: nessuna richiesta
+    globals()['sparql'] = lambda q, tries=3: 1 / 0
+    cache2 = nuova_cache(tmp)
+    assert elenca(cache2, 'personaggi', p) == voci_finte and controlla_blocchi(cache2, 'personaggi', p, voci)[2] == 0
     os.remove(tmp)
     print('ok')
 
