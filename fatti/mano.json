@@ -1,0 +1,454 @@
+{
+ "hand": [
+  {
+   "year": -44,
+   "md": "03-15",
+   "title": {
+    "it": "Le idi di marzo",
+    "en": "The Ides of March",
+    "es": "Los idus de marzo",
+    "fr": "Les ides de mars",
+    "de": "Die Iden des März"
+   },
+   "text": {
+    "it": "Il 15 marzo del 44 a.C. Giulio Cesare viene ucciso a Roma da un gruppo di senatori, davanti alla statua di Pompeo.",
+    "en": "On 15 March 44 BC Julius Caesar is killed in Rome by a group of senators, in front of the statue of Pompey.",
+    "es": "El 15 de marzo del 44 a. C. Julio César es asesinado en Roma por un grupo de senadores, ante la estatua de Pompeyo.",
+    "fr": "Le 15 mars 44 av. J.-C., Jules César est assassiné à Rome par un groupe de sénateurs, devant la statue de Pompée.",
+    "de": "Am 15. März 44 v. Chr. wird Julius Caesar in Rom von einer Gruppe von Senatoren vor der Statue des Pompeius ermordet."
+   }
+  },
+  {
+   "year": 800,
+   "md": "12-25",
+   "title": {
+    "it": "Carlo Magno imperatore",
+    "en": "Charlemagne becomes emperor",
+    "es": "Carlomagno, emperador",
+    "fr": "Charlemagne empereur",
+    "de": "Karl der Große wird Kaiser"
+   },
+   "text": {
+    "it": "Il 25 dicembre dell’800 a Roma papa Leone III incorona Carlo Magno imperatore: rinasce un impero in Occidente.",
+    "en": "On 25 December 800 in Rome Pope Leo III crowns Charlemagne emperor: an empire is revived in the West.",
+    "es": "El 25 de diciembre del 800 en Roma el papa León III corona emperador a Carlomagno: renace un imperio en Occidente.",
+    "fr": "Le 25 décembre 800 à Rome, le pape Léon III couronne Charlemagne empereur : un empire renaît en Occident.",
+    "de": "Am 25. Dezember 800 krönt Papst Leo III. in Rom Karl den Großen zum Kaiser: Im Westen entsteht wieder ein Kaiserreich."
+   }
+  },
+  {
+   "year": 1066,
+   "md": "10-14",
+   "title": {
+    "it": "La battaglia di Hastings",
+    "en": "The Battle of Hastings",
+    "es": "La batalla de Hastings",
+    "fr": "La bataille d’Hastings",
+    "de": "Die Schlacht bei Hastings"
+   },
+   "text": {
+    "it": "Il 14 ottobre 1066 Guglielmo il Conquistatore sconfigge il re Harold a Hastings e si prepara a diventare re d’Inghilterra.",
+    "en": "On 14 October 1066 William the Conqueror defeats King Harold at Hastings and goes on to become King of England.",
+    "es": "El 14 de octubre de 1066 Guillermo el Conquistador derrota al rey Harold en Hastings y se convertirá en rey de Inglaterra.",
+    "fr": "Le 14 octobre 1066, Guillaume le Conquérant bat le roi Harold à Hastings et devient bientôt roi d’Angleterre.",
+    "de": "Am 14. Oktober 1066 besiegt Wilhelm der Eroberer König Harold bei Hastings und wird König von England."
+   }
+  },
+  {
+   "year": 1215,
+   "md": "06-15",
+   "title": {
+    "it": "La Magna Carta",
+    "en": "Magna Carta",
+    "es": "La Carta Magna",
+    "fr": "La Grande Charte",
+    "de": "Die Magna Carta"
+   },
+   "text": {
+    "it": "Il 15 giugno 1215 re Giovanni d’Inghilterra accetta a Runnymede la Magna Carta: per la prima volta il potere del re ha dei limiti scritti.",
+    "en": "On 15 June 1215 King John of England agrees to Magna Carta at Runnymede: for the first time the king’s power has written limits.",
+    "es": "El 15 de junio de 1215 el rey Juan de Inglaterra acepta en Runnymede la Carta Magna: por primera vez el poder del rey tiene límites escritos.",
+    "fr": "Le 15 juin 1215, le roi Jean d’Angleterre accepte la Grande Charte à Runnymede : pour la première fois, le pouvoir du roi a des limites écrites.",
+    "de": "Am 15. Juni 1215 stimmt König Johann von England in Runnymede der Magna Carta zu: Zum ersten Mal ist die Macht des Königs schriftlich begrenzt."
+   }
+  },
+  {
+   "year": 1453,
+   "md": "05-29",
+   "title": {
+    "it": "Cade Costantinopoli",
+    "en": "Constantinople falls",
+    "es": "Cae Constantinopla",
+    "fr": "Chute de Constantinople",
+    "de": "Konstantinopel fällt"
+   },
+   "text": {
+    "it": "Il 29 maggio 1453 i Turchi di Maometto II conquistano Costantinopoli: finisce l’Impero romano d’Oriente, dopo oltre mille anni.",
+    "en": "On 29 May 1453 the Ottoman Turks under Mehmed II take Constantinople: the Eastern Roman Empire ends after more than a thousand years.",
+    "es": "El 29 de mayo de 1453 los turcos de Mehmed II conquistan Constantinopla: termina el Imperio romano de Oriente, tras más de mil años.",
+    "fr": "Le 29 mai 1453, les Turcs de Mehmed II prennent Constantinople : l’Empire romain d’Orient disparaît après plus de mille ans.",
+    "de": "Am 29. Mai 1453 erobern die Osmanen unter Mehmed II. Konstantinopel: Das Oströmische Reich endet nach mehr als tausend Jahren."
+   }
+  },
+  {
+   "year": 1492,
+   "md": "10-12",
+   "title": {
+    "it": "Colombo approda alle Bahamas",
+    "en": "Columbus lands in the Bahamas",
+    "es": "Colón llega a las Bahamas",
+    "fr": "Colomb aborde aux Bahamas",
+    "de": "Kolumbus erreicht die Bahamas"
+   },
+   "text": {
+    "it": "Il 12 ottobre 1492 Cristoforo Colombo sbarca su un’isola dei Caraibi: per gli europei iniziano i viaggi verso le Americhe.",
+    "en": "On 12 October 1492 Christopher Columbus lands on a Caribbean island: for Europeans the voyages to the Americas begin.",
+    "es": "El 12 de octubre de 1492 Cristóbal Colón desembarca en una isla del Caribe: para los europeos comienzan los viajes a América.",
+    "fr": "Le 12 octobre 1492, Christophe Colomb débarque sur une île des Caraïbes : pour les Européens, les voyages vers les Amériques commencent.",
+    "de": "Am 12. Oktober 1492 landet Christoph Kolumbus auf einer Karibikinsel: Für die Europäer beginnen die Fahrten nach Amerika."
+   }
+  },
+  {
+   "year": 1517,
+   "md": "10-31",
+   "title": {
+    "it": "Le tesi di Lutero",
+    "en": "Luther’s theses",
+    "es": "Las tesis de Lutero",
+    "fr": "Les thèses de Luther",
+    "de": "Luthers Thesen"
+   },
+   "text": {
+    "it": "Il 31 ottobre 1517, secondo la tradizione, Martin Lutero affigge a Wittenberg le sue 95 tesi: è l’inizio della Riforma protestante.",
+    "en": "On 31 October 1517, according to tradition, Martin Luther posts his 95 theses in Wittenberg: the start of the Protestant Reformation.",
+    "es": "El 31 de octubre de 1517, según la tradición, Martín Lutero clava en Wittenberg sus 95 tesis: es el inicio de la Reforma protestante.",
+    "fr": "Le 31 octobre 1517, selon la tradition, Martin Luther affiche ses 95 thèses à Wittenberg : c’est le début de la Réforme protestante.",
+    "de": "Am 31. Oktober 1517 schlägt Martin Luther der Überlieferung nach in Wittenberg seine 95 Thesen an: der Beginn der Reformation."
+   }
+  },
+  {
+   "year": 1776,
+   "md": "07-04",
+   "title": {
+    "it": "La Dichiarazione d’Indipendenza",
+    "en": "The Declaration of Independence",
+    "es": "La Declaración de Independencia",
+    "fr": "La Déclaration d’indépendance",
+    "de": "Die Unabhängigkeitserklärung"
+   },
+   "text": {
+    "it": "Il 4 luglio 1776 le tredici colonie americane approvano a Filadelfia la Dichiarazione d’Indipendenza dalla Gran Bretagna.",
+    "en": "On 4 July 1776 the thirteen American colonies adopt the Declaration of Independence from Great Britain in Philadelphia.",
+    "es": "El 4 de julio de 1776 las trece colonias americanas aprueban en Filadelfia la Declaración de Independencia de Gran Bretaña.",
+    "fr": "Le 4 juillet 1776, les treize colonies américaines adoptent à Philadelphie la Déclaration d’indépendance vis-à-vis de la Grande-Bretagne.",
+    "de": "Am 4. Juli 1776 beschließen die dreizehn amerikanischen Kolonien in Philadelphia die Unabhängigkeitserklärung von Großbritannien."
+   }
+  },
+  {
+   "year": 1789,
+   "md": "07-14",
+   "title": {
+    "it": "La presa della Bastiglia",
+    "en": "The storming of the Bastille",
+    "es": "La toma de la Bastilla",
+    "fr": "La prise de la Bastille",
+    "de": "Der Sturm auf die Bastille"
+   },
+   "text": {
+    "it": "Il 14 luglio 1789 i parigini assaltano la Bastiglia, la fortezza-prigione simbolo del potere del re: inizia la Rivoluzione francese.",
+    "en": "On 14 July 1789 Parisians storm the Bastille, the prison fortress that symbolised royal power: the French Revolution begins.",
+    "es": "El 14 de julio de 1789 los parisinos asaltan la Bastilla, la fortaleza-prisión símbolo del poder del rey: empieza la Revolución francesa.",
+    "fr": "Le 14 juillet 1789, les Parisiens prennent la Bastille, forteresse-prison symbole du pouvoir royal : la Révolution française commence.",
+    "de": "Am 14. Juli 1789 stürmen die Pariser die Bastille, die Festung und das Gefängnis als Symbol der königlichen Macht: Die Französische Revolution beginnt."
+   }
+  },
+  {
+   "year": 1804,
+   "md": "12-02",
+   "title": {
+    "it": "Napoleone si incorona imperatore",
+    "en": "Napoleon crowns himself emperor",
+    "es": "Napoleón se corona emperador",
+    "fr": "Napoléon se couronne empereur",
+    "de": "Napoleon krönt sich zum Kaiser"
+   },
+   "text": {
+    "it": "Il 2 dicembre 1804 a Notre-Dame Napoleone Bonaparte si incorona imperatore dei francesi, davanti al papa Pio VII.",
+    "en": "On 2 December 1804 at Notre-Dame Napoleon Bonaparte crowns himself Emperor of the French, in front of Pope Pius VII.",
+    "es": "El 2 de diciembre de 1804 en Notre-Dame Napoleón Bonaparte se corona emperador de los franceses ante el papa Pío VII.",
+    "fr": "Le 2 décembre 1804 à Notre-Dame, Napoléon Bonaparte se couronne empereur des Français devant le pape Pie VII.",
+    "de": "Am 2. Dezember 1804 krönt sich Napoleon Bonaparte in Notre-Dame vor Papst Pius VII. zum Kaiser der Franzosen."
+   }
+  },
+  {
+   "year": 1815,
+   "md": "06-18",
+   "title": {
+    "it": "La battaglia di Waterloo",
+    "en": "The Battle of Waterloo",
+    "es": "La batalla de Waterloo",
+    "fr": "La bataille de Waterloo",
+    "de": "Die Schlacht bei Waterloo"
+   },
+   "text": {
+    "it": "Il 18 giugno 1815 a Waterloo, in Belgio, Napoleone viene sconfitto da Wellington e Blücher: è la fine del suo impero.",
+    "en": "On 18 June 1815 at Waterloo, in Belgium, Napoleon is defeated by Wellington and Blücher: the end of his empire.",
+    "es": "El 18 de junio de 1815 en Waterloo, Bélgica, Napoleón es derrotado por Wellington y Blücher: es el fin de su imperio.",
+    "fr": "Le 18 juin 1815 à Waterloo, en Belgique, Napoléon est battu par Wellington et Blücher : c’est la fin de son empire.",
+    "de": "Am 18. Juni 1815 wird Napoleon bei Waterloo in Belgien von Wellington und Blücher besiegt: Das Ende seines Kaiserreichs."
+   }
+  },
+  {
+   "year": 1861,
+   "md": "03-17",
+   "title": {
+    "it": "Nasce il Regno d’Italia",
+    "en": "The Kingdom of Italy is born",
+    "es": "Nace el Reino de Italia",
+    "fr": "Naissance du royaume d’Italie",
+    "de": "Das Königreich Italien entsteht"
+   },
+   "text": {
+    "it": "Il 17 marzo 1861 il Parlamento proclama Vittorio Emanuele II re d’Italia: nasce il Regno d’Italia, con Torino capitale.",
+    "en": "On 17 March 1861 Parliament proclaims Victor Emmanuel II King of Italy: the Kingdom of Italy is born, with Turin as its capital.",
+    "es": "El 17 de marzo de 1861 el Parlamento proclama a Víctor Manuel II rey de Italia: nace el Reino de Italia, con Turín como capital.",
+    "fr": "Le 17 mars 1861, le Parlement proclame Victor-Emmanuel II roi d’Italie : le royaume d’Italie naît, avec Turin pour capitale.",
+    "de": "Am 17. März 1861 ruft das Parlament Viktor Emanuel II. zum König von Italien aus: Das Königreich Italien entsteht, mit Turin als Hauptstadt."
+   }
+  },
+  {
+   "year": 1914,
+   "md": "06-28",
+   "title": {
+    "it": "L’attentato di Sarajevo",
+    "en": "The Sarajevo assassination",
+    "es": "El atentado de Sarajevo",
+    "fr": "L’attentat de Sarajevo",
+    "de": "Das Attentat von Sarajevo"
+   },
+   "text": {
+    "it": "Il 28 giugno 1914 a Sarajevo viene ucciso l’arciduca Francesco Ferdinando d’Austria: un mese dopo inizia la Prima guerra mondiale.",
+    "en": "On 28 June 1914 in Sarajevo Archduke Franz Ferdinand of Austria is assassinated: a month later the First World War begins.",
+    "es": "El 28 de junio de 1914 en Sarajevo es asesinado el archiduque Francisco Fernando de Austria: un mes después empieza la Primera Guerra Mundial.",
+    "fr": "Le 28 juin 1914 à Sarajevo, l’archiduc François-Ferdinand d’Autriche est assassiné : un mois plus tard commence la Première Guerre mondiale.",
+    "de": "Am 28. Juni 1914 wird in Sarajevo Erzherzog Franz Ferdinand von Österreich ermordet: Einen Monat später beginnt der Erste Weltkrieg."
+   }
+  },
+  {
+   "year": 1945,
+   "md": "04-25",
+   "title": {
+    "it": "Il 25 aprile 1945",
+    "en": "25 April 1945",
+    "es": "El 25 de abril de 1945",
+    "fr": "Le 25 avril 1945",
+    "de": "Der 25. April 1945"
+   },
+   "text": {
+    "it": "Il 25 aprile 1945 il Comitato di Liberazione Nazionale Alta Italia proclama l’insurrezione generale contro l’occupazione nazista e la Repubblica Sociale: oggi è la festa della Liberazione.",
+    "en": "On 25 April 1945 the Italian resistance’s National Liberation Committee calls a general insurrection against the Nazi occupation and the Social Republic: today it is Italy’s Liberation Day.",
+    "es": "El 25 de abril de 1945 el Comité de Liberación Nacional de Alta Italia proclama la insurrección general contra la ocupación nazi y la República Social: hoy es la fiesta de la Liberación.",
+    "fr": "Le 25 avril 1945, le Comité de libération nationale de la Haute-Italie proclame l’insurrection générale contre l’occupation nazie et la République sociale : c’est aujourd’hui la fête de la Libération.",
+    "de": "Am 25. April 1945 ruft das Nationale Befreiungskomitee Norditaliens den Generalaufstand gegen die NS-Besatzung und die Sozialrepublik aus: Heute ist der Tag der Befreiung."
+   }
+  },
+  {
+   "year": 1969,
+   "md": "07-20",
+   "title": {
+    "it": "Il primo uomo sulla Luna",
+    "en": "The first man on the Moon",
+    "es": "El primer hombre en la Luna",
+    "fr": "Le premier homme sur la Lune",
+    "de": "Der erste Mensch auf dem Mond"
+   },
+   "text": {
+    "it": "Il 20 luglio 1969 Neil Armstrong e Buzz Aldrin, della missione Apollo 11, sono i primi esseri umani a camminare sulla Luna.",
+    "en": "On 20 July 1969 Neil Armstrong and Buzz Aldrin of the Apollo 11 mission become the first humans to walk on the Moon.",
+    "es": "El 20 de julio de 1969 Neil Armstrong y Buzz Aldrin, de la misión Apolo 11, son los primeros seres humanos que caminan sobre la Luna.",
+    "fr": "Le 20 juillet 1969, Neil Armstrong et Buzz Aldrin, de la mission Apollo 11, sont les premiers humains à marcher sur la Lune.",
+    "de": "Am 20. Juli 1969 betreten Neil Armstrong und Buzz Aldrin von der Mission Apollo 11 als erste Menschen den Mond."
+   }
+  },
+  {
+   "year": 1989,
+   "md": "11-09",
+   "title": {
+    "it": "Cade il Muro di Berlino",
+    "en": "The Berlin Wall falls",
+    "es": "Cae el Muro de Berlín",
+    "fr": "Chute du mur de Berlin",
+    "de": "Die Berliner Mauer fällt"
+   },
+   "text": {
+    "it": "Il 9 novembre 1989 la Germania Est apre i confini e i berlinesi attraversano il Muro, che divideva la città da 28 anni.",
+    "en": "On 9 November 1989 East Germany opens its borders and Berliners cross the Wall that had divided their city for 28 years.",
+    "es": "El 9 de noviembre de 1989 Alemania Oriental abre sus fronteras y los berlineses cruzan el Muro, que dividía la ciudad desde hacía 28 años.",
+    "fr": "Le 9 novembre 1989, l’Allemagne de l’Est ouvre ses frontières et les Berlinois franchissent le Mur qui divisait leur ville depuis 28 ans.",
+    "de": "Am 9. November 1989 öffnet die DDR ihre Grenzen und die Berliner überqueren die Mauer, die ihre Stadt 28 Jahre lang geteilt hatte."
+   }
+  }
+ ],
+ "daily": [
+  {
+   "id": "storia-03-15-44",
+   "category": "event",
+   "eventDate": "-0044-03-15",
+   "title": "Le idi di marzo",
+   "titleEn": "The Ides of March",
+   "description": "Il 15 marzo del 44 a.C. Giulio Cesare viene ucciso a Roma da un gruppo di senatori, davanti alla statua di Pompeo.",
+   "descriptionEn": "On 15 March 44 BC Julius Caesar is killed in Rome by a group of senators, in front of the statue of Pompey.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"
+  },
+  {
+   "id": "storia-12-25-800",
+   "category": "event",
+   "eventDate": "0800-12-25",
+   "title": "Carlo Magno imperatore",
+   "titleEn": "Charlemagne becomes emperor",
+   "description": "Il 25 dicembre dell’800 a Roma papa Leone III incorona Carlo Magno imperatore: rinasce un impero in Occidente.",
+   "descriptionEn": "On 25 December 800 in Rome Pope Leo III crowns Charlemagne emperor: an empire is revived in the West.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Coronation_of_Charlemagne"
+  },
+  {
+   "id": "storia-10-14-1066",
+   "category": "event",
+   "eventDate": "1066-10-14",
+   "title": "La battaglia di Hastings",
+   "titleEn": "The Battle of Hastings",
+   "description": "Il 14 ottobre 1066 Guglielmo il Conquistatore sconfigge il re Harold a Hastings e si prepara a diventare re d’Inghilterra.",
+   "descriptionEn": "On 14 October 1066 William the Conqueror defeats King Harold at Hastings and goes on to become King of England.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+  },
+  {
+   "id": "storia-06-15-1215",
+   "category": "event",
+   "eventDate": "1215-06-15",
+   "title": "La Magna Carta",
+   "titleEn": "Magna Carta",
+   "description": "Il 15 giugno 1215 re Giovanni d’Inghilterra accetta a Runnymede la Magna Carta: per la prima volta il potere del re ha dei limiti scritti.",
+   "descriptionEn": "On 15 June 1215 King John of England agrees to Magna Carta at Runnymede: for the first time the king’s power has written limits.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta"
+  },
+  {
+   "id": "storia-05-29-1453",
+   "category": "event",
+   "eventDate": "1453-05-29",
+   "title": "Cade Costantinopoli",
+   "titleEn": "Constantinople falls",
+   "description": "Il 29 maggio 1453 i Turchi di Maometto II conquistano Costantinopoli: finisce l’Impero romano d’Oriente, dopo oltre mille anni.",
+   "descriptionEn": "On 29 May 1453 the Ottoman Turks under Mehmed II take Constantinople: the Eastern Roman Empire ends after more than a thousand years.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  },
+  {
+   "id": "storia-10-12-1492",
+   "category": "event",
+   "eventDate": "1492-10-12",
+   "title": "Colombo approda alle Bahamas",
+   "titleEn": "Columbus lands in the Bahamas",
+   "description": "Il 12 ottobre 1492 Cristoforo Colombo sbarca su un’isola dei Caraibi: per gli europei iniziano i viaggi verso le Americhe.",
+   "descriptionEn": "On 12 October 1492 Christopher Columbus lands on a Caribbean island: for Europeans the voyages to the Americas begin.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus"
+  },
+  {
+   "id": "storia-10-31-1517",
+   "category": "event",
+   "eventDate": "1517-10-31",
+   "title": "Le tesi di Lutero",
+   "titleEn": "Luther’s theses",
+   "description": "Il 31 ottobre 1517, secondo la tradizione, Martin Lutero affigge a Wittenberg le sue 95 tesi: è l’inizio della Riforma protestante.",
+   "descriptionEn": "On 31 October 1517, according to tradition, Martin Luther posts his 95 theses in Wittenberg: the start of the Protestant Reformation.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Ninety-five_Theses"
+  },
+  {
+   "id": "storia-07-04-1776",
+   "category": "event",
+   "eventDate": "1776-07-04",
+   "title": "La Dichiarazione d’Indipendenza",
+   "titleEn": "The Declaration of Independence",
+   "description": "Il 4 luglio 1776 le tredici colonie americane approvano a Filadelfia la Dichiarazione d’Indipendenza dalla Gran Bretagna.",
+   "descriptionEn": "On 4 July 1776 the thirteen American colonies adopt the Declaration of Independence from Great Britain in Philadelphia.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+  },
+  {
+   "id": "storia-07-14-1789",
+   "category": "event",
+   "eventDate": "1789-07-14",
+   "title": "La presa della Bastiglia",
+   "titleEn": "The storming of the Bastille",
+   "description": "Il 14 luglio 1789 i parigini assaltano la Bastiglia, la fortezza-prigione simbolo del potere del re: inizia la Rivoluzione francese.",
+   "descriptionEn": "On 14 July 1789 Parisians storm the Bastille, the prison fortress that symbolised royal power: the French Revolution begins.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille"
+  },
+  {
+   "id": "storia-12-02-1804",
+   "category": "event",
+   "eventDate": "1804-12-02",
+   "title": "Napoleone si incorona imperatore",
+   "titleEn": "Napoleon crowns himself emperor",
+   "description": "Il 2 dicembre 1804 a Notre-Dame Napoleone Bonaparte si incorona imperatore dei francesi, davanti al papa Pio VII.",
+   "descriptionEn": "On 2 December 1804 at Notre-Dame Napoleon Bonaparte crowns himself Emperor of the French, in front of Pope Pius VII.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Coronation_of_Napoleon_I"
+  },
+  {
+   "id": "storia-06-18-1815",
+   "category": "event",
+   "eventDate": "1815-06-18",
+   "title": "La battaglia di Waterloo",
+   "titleEn": "The Battle of Waterloo",
+   "description": "Il 18 giugno 1815 a Waterloo, in Belgio, Napoleone viene sconfitto da Wellington e Blücher: è la fine del suo impero.",
+   "descriptionEn": "On 18 June 1815 at Waterloo, in Belgium, Napoleon is defeated by Wellington and Blücher: the end of his empire.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  },
+  {
+   "id": "storia-03-17-1861",
+   "category": "event",
+   "eventDate": "1861-03-17",
+   "title": "Nasce il Regno d’Italia",
+   "titleEn": "The Kingdom of Italy is born",
+   "description": "Il 17 marzo 1861 il Parlamento proclama Vittorio Emanuele II re d’Italia: nasce il Regno d’Italia, con Torino capitale.",
+   "descriptionEn": "On 17 March 1861 Parliament proclaims Victor Emmanuel II King of Italy: the Kingdom of Italy is born, with Turin as its capital.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Kingdom_of_Italy"
+  },
+  {
+   "id": "storia-06-28-1914",
+   "category": "event",
+   "eventDate": "1914-06-28",
+   "title": "L’attentato di Sarajevo",
+   "titleEn": "The Sarajevo assassination",
+   "description": "Il 28 giugno 1914 a Sarajevo viene ucciso l’arciduca Francesco Ferdinando d’Austria: un mese dopo inizia la Prima guerra mondiale.",
+   "descriptionEn": "On 28 June 1914 in Sarajevo Archduke Franz Ferdinand of Austria is assassinated: a month later the First World War begins.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
+  },
+  {
+   "id": "storia-04-25-1945",
+   "category": "event",
+   "eventDate": "1945-04-25",
+   "title": "Il 25 aprile 1945",
+   "titleEn": "25 April 1945",
+   "description": "Il 25 aprile 1945 il Comitato di Liberazione Nazionale Alta Italia proclama l’insurrezione generale contro l’occupazione nazista e la Repubblica Sociale: oggi è la festa della Liberazione.",
+   "descriptionEn": "On 25 April 1945 the Italian resistance’s National Liberation Committee calls a general insurrection against the Nazi occupation and the Social Republic: today it is Italy’s Liberation Day.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Liberation_Day_(Italy)"
+  },
+  {
+   "id": "storia-07-20-1969",
+   "category": "event",
+   "eventDate": "1969-07-20",
+   "title": "Il primo uomo sulla Luna",
+   "titleEn": "The first man on the Moon",
+   "description": "Il 20 luglio 1969 Neil Armstrong e Buzz Aldrin, della missione Apollo 11, sono i primi esseri umani a camminare sulla Luna.",
+   "descriptionEn": "On 20 July 1969 Neil Armstrong and Buzz Aldrin of the Apollo 11 mission become the first humans to walk on the Moon.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11"
+  },
+  {
+   "id": "storia-11-09-1989",
+   "category": "event",
+   "eventDate": "1989-11-09",
+   "title": "Cade il Muro di Berlino",
+   "titleEn": "The Berlin Wall falls",
+   "description": "Il 9 novembre 1989 la Germania Est apre i confini e i berlinesi attraversano il Muro, che divideva la città da 28 anni.",
+   "descriptionEn": "On 9 November 1989 East Germany opens its borders and Berliners cross the Wall that had divided their city for 28 years.",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+  }
+ ]
+}
