@@ -45,3 +45,13 @@ python tools/conta_storia.py --parziale
 ```
 
 La classe che fallisce viene saltata (con un avviso) e le altre vanno avanti. Poi si rilancia senza `--parziale` per completarla.
+
+## Accadde oggi (fase 2b)
+
+Dopo `estrai_storia.py`:
+
+```
+python tools/genera_oggi.py
+```
+
+Crea `oggi.json` con, per ogni giorno del calendario, i fatti piu' noti con data esatta (nascite e morti di personaggi, inizio di guerre ed eventi). Il file va copiato in `storia-app/src/data/oggi.json`. I giorni senza fatti usano il giorno piu' vicino.
