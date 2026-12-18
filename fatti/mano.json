@@ -18091,6 +18091,60 @@
    }
   },
   {
+   "year": 1640,
+   "md": "12-01",
+   "title": {
+    "it": "Il Portogallo torna indipendente",
+    "en": "Portugal regains independence",
+    "es": "Portugal recupera la independencia",
+    "fr": "Le Portugal retrouve son indépendance",
+    "de": "Portugal wird wieder unabhängig"
+   },
+   "text": {
+    "it": "Una rivolta a Lisbona pone fine a sessant’anni di unione con la Spagna e porta al trono la dinastia dei Braganza.",
+    "en": "A revolt in Lisbon ends sixty years of union with Spain and brings the House of Braganza to the throne.",
+    "es": "Una revuelta en Lisboa pone fin a sesenta años de unión con España y lleva al trono a la dinastía de Braganza.",
+    "fr": "Une révolte à Lisbonne met fin à soixante ans d’union avec l’Espagne et porte la dynastie de Bragance sur le trône.",
+    "de": "Ein Aufstand in Lissabon beendet sechzig Jahre Union mit Spanien und bringt das Haus Braganza auf den Thron."
+   }
+  },
+  {
+   "year": 1918,
+   "md": "12-01",
+   "title": {
+    "it": "Nasce il Regno d’Islanda",
+    "en": "The Kingdom of Iceland is born",
+    "es": "Nace el Reino de Islandia",
+    "fr": "Naissance du royaume d’Islande",
+    "de": "Das Königreich Island entsteht"
+   },
+   "text": {
+    "it": "L’Islanda diventa uno Stato sovrano in unione personale con la Danimarca, di cui condivide il re.",
+    "en": "Iceland becomes a sovereign state in personal union with Denmark, with which it shares a king.",
+    "es": "Islandia se convierte en un Estado soberano en unión personal con Dinamarca, de la que comparte el rey.",
+    "fr": "L’Islande devient un État souverain en union personnelle avec le Danemark, dont elle partage le roi.",
+    "de": "Island wird ein souveräner Staat in Personalunion mit Dänemark, mit dem es den König teilt."
+   }
+  },
+  {
+   "year": 1955,
+   "md": "12-01",
+   "title": {
+    "it": "Rosa Parks non cede il posto",
+    "en": "Rosa Parks keeps her seat",
+    "es": "Rosa Parks no cede su asiento",
+    "fr": "Rosa Parks refuse de céder sa place",
+    "de": "Rosa Parks bleibt sitzen"
+   },
+   "text": {
+    "it": "A Montgomery, in Alabama, rifiuta di lasciare il posto a un bianco su un autobus e viene arrestata: parte il boicottaggio dei bus.",
+    "en": "In Montgomery, Alabama, she refuses to give her bus seat to a white passenger and is arrested: the bus boycott begins.",
+    "es": "En Montgomery, Alabama, se niega a ceder su asiento en un autobús a un pasajero blanco y es detenida: comienza el boicot a los autobuses.",
+    "fr": "À Montgomery, en Alabama, elle refuse de céder sa place à un passager blanc dans un bus et est arrêtée : commence le boycott des bus.",
+    "de": "In Montgomery, Alabama, weigert sie sich, ihren Busplatz für einen Weißen zu räumen, und wird verhaftet: Der Busboykott beginnt."
+   }
+  },
+  {
    "year": 1804,
    "md": "12-02",
    "title": {
@@ -18109,6 +18163,1230 @@
    }
   },
   {
+   "year": 1805,
+   "md": "12-02",
+   "title": {
+    "it": "La battaglia di Austerlitz",
+    "en": "The Battle of Austerlitz",
+    "es": "La batalla de Austerlitz",
+    "fr": "La bataille d’Austerlitz",
+    "de": "Die Schlacht bei Austerlitz"
+   },
+   "text": {
+    "it": "Nel primo anniversario dell’incoronazione Napoleone sconfigge gli eserciti austriaco e russo: è la sua vittoria più celebre.",
+    "en": "On the first anniversary of his coronation Napoleon defeats the Austrian and Russian armies: his most famous victory.",
+    "es": "En el primer aniversario de su coronación Napoleón derrota a los ejércitos austríaco y ruso: es su victoria más famosa.",
+    "fr": "Pour le premier anniversaire de son sacre, Napoléon bat les armées autrichienne et russe : c’est sa victoire la plus célèbre.",
+    "de": "Am ersten Jahrestag seiner Krönung besiegt Napoleon die österreichischen und russischen Heere: sein berühmtester Sieg."
+   }
+  },
+  {
+   "year": 1823,
+   "md": "12-02",
+   "title": {
+    "it": "La dottrina Monroe",
+    "en": "The Monroe Doctrine",
+    "es": "La doctrina Monroe",
+    "fr": "La doctrine Monroe",
+    "de": "Die Monroe-Doktrin"
+   },
+   "text": {
+    "it": "Nel messaggio al Congresso il presidente James Monroe avverte le potenze europee di non interferire nelle Americhe.",
+    "en": "In his message to Congress President James Monroe warns the European powers not to interfere in the Americas.",
+    "es": "En su mensaje al Congreso el presidente James Monroe advierte a las potencias europeas que no interfieran en América.",
+    "fr": "Dans son message au Congrès, le président James Monroe avertit les puissances européennes de ne pas intervenir dans les Amériques.",
+    "de": "In seiner Botschaft an den Kongress warnt Präsident James Monroe die europäischen Mächte vor Einmischung in Amerika."
+   }
+  },
+  {
+   "year": 1967,
+   "md": "12-03",
+   "title": {
+    "it": "Il primo trapianto di cuore",
+    "en": "The first heart transplant",
+    "es": "El primer trasplante de corazón",
+    "fr": "La première greffe du cœur",
+    "de": "Die erste Herztransplantation"
+   },
+   "text": {
+    "it": "A Città del Capo il chirurgo Christiaan Barnard trapianta il cuore di una donatrice a Louis Washkansky: il paziente vive 18 giorni.",
+    "en": "In Cape Town surgeon Christiaan Barnard transplants a donor’s heart into Louis Washkansky: the patient lives 18 days.",
+    "es": "En Ciudad del Cabo el cirujano Christiaan Barnard trasplanta el corazón de una donante a Louis Washkansky: el paciente vive 18 días.",
+    "fr": "Au Cap, le chirurgien Christiaan Barnard greffe le cœur d’une donneuse à Louis Washkansky : le patient survit 18 jours.",
+    "de": "In Kapstadt verpflanzt der Chirurg Christiaan Barnard das Herz einer Spenderin in Louis Washkansky: Der Patient lebt noch 18 Tage."
+   }
+  },
+  {
+   "year": 1989,
+   "md": "12-03",
+   "title": {
+    "it": "Il vertice di Malta",
+    "en": "The Malta Summit",
+    "es": "La cumbre de Malta",
+    "fr": "Le sommet de Malte",
+    "de": "Der Gipfel von Malta"
+   },
+   "text": {
+    "it": "Bush e Gorbačëv si incontrano su una nave nel Mediterraneo e dichiarano chiusa la contrapposizione della Guerra fredda.",
+    "en": "Bush and Gorbachev meet aboard a ship in the Mediterranean and declare the Cold War confrontation over.",
+    "es": "Bush y Gorbachov se reúnen a bordo de un barco en el Mediterráneo y declaran terminada la confrontación de la Guerra Fría.",
+    "fr": "Bush et Gorbatchev se rencontrent à bord d’un navire en Méditerranée et déclarent révolue la confrontation de la guerre froide.",
+    "de": "Bush und Gorbatschow treffen sich an Bord eines Schiffes im Mittelmeer und erklären die Konfrontation des Kalten Krieges für beendet."
+   }
+  },
+  {
+   "year": 1992,
+   "md": "12-03",
+   "title": {
+    "it": "Il primo SMS",
+    "en": "The first text message",
+    "es": "El primer SMS",
+    "fr": "Le premier SMS",
+    "de": "Die erste SMS"
+   },
+   "text": {
+    "it": "L’ingegnere Neil Papworth invia da un computer a un telefono cellulare il messaggio «Merry Christmas».",
+    "en": "Engineer Neil Papworth sends the message “Merry Christmas” from a computer to a mobile phone.",
+    "es": "El ingeniero Neil Papworth envía desde un ordenador a un teléfono móvil el mensaje «Merry Christmas».",
+    "fr": "L’ingénieur Neil Papworth envoie d’un ordinateur à un téléphone portable le message « Merry Christmas ».",
+    "de": "Der Ingenieur Neil Papworth schickt von einem Computer an ein Mobiltelefon die Nachricht „Merry Christmas“."
+   }
+  },
+  {
+   "year": 1642,
+   "md": "12-04",
+   "title": {
+    "it": "Muore Richelieu",
+    "en": "Richelieu dies",
+    "es": "Muere Richelieu",
+    "fr": "Mort de Richelieu",
+    "de": "Richelieu stirbt"
+   },
+   "text": {
+    "it": "Muore il cardinale che per diciotto anni ha guidato la politica di Luigi XIII e rafforzato lo Stato francese.",
+    "en": "The cardinal who for eighteen years guided Louis XIII’s policy and strengthened the French state dies.",
+    "es": "Muere el cardenal que durante dieciocho años dirigió la política de Luis XIII y fortaleció el Estado francés.",
+    "fr": "Meurt le cardinal qui, pendant dix-huit ans, a dirigé la politique de Louis XIII et renforcé l’État français.",
+    "de": "Der Kardinal stirbt, der achtzehn Jahre lang die Politik Ludwigs XIII. lenkte und den französischen Staat stärkte."
+   }
+  },
+  {
+   "year": 1791,
+   "md": "12-04",
+   "title": {
+    "it": "Esce «The Observer»",
+    "en": "“The Observer” is first published",
+    "es": "Sale «The Observer»",
+    "fr": "Parution de « The Observer »",
+    "de": "„The Observer“ erscheint erstmals"
+   },
+   "text": {
+    "it": "A Londra esce il primo numero del più antico giornale domenicale del mondo.",
+    "en": "In London the first issue appears of the world’s oldest Sunday newspaper.",
+    "es": "En Londres sale el primer número del periódico dominical más antiguo del mundo.",
+    "fr": "À Londres paraît le premier numéro du plus ancien journal dominical du monde.",
+    "de": "In London erscheint die erste Ausgabe der ältesten Sonntagszeitung der Welt."
+   }
+  },
+  {
+   "year": 1872,
+   "md": "12-04",
+   "title": {
+    "it": "Il mistero della Mary Celeste",
+    "en": "The mystery of the Mary Celeste",
+    "es": "El misterio del Mary Celeste",
+    "fr": "Le mystère du Mary Celeste",
+    "de": "Das Rätsel der Mary Celeste"
+   },
+   "text": {
+    "it": "Il brigantino viene avvistato alla deriva nell’Atlantico, in buone condizioni ma senza nessuno a bordo: l’equipaggio non sarà mai ritrovato.",
+    "en": "The brigantine is sighted adrift in the Atlantic, in good condition but with nobody aboard: the crew will never be found.",
+    "es": "El bergantín es avistado a la deriva en el Atlántico, en buen estado pero sin nadie a bordo: la tripulación nunca será encontrada.",
+    "fr": "Le brigantin est aperçu à la dérive dans l’Atlantique, en bon état mais sans personne à bord : l’équipage ne sera jamais retrouvé.",
+    "de": "Die Brigantine wird im Atlantik treibend gesichtet, in gutem Zustand, aber ohne Menschen an Bord: Die Besatzung wird nie gefunden."
+   }
+  },
+  {
+   "year": 1791,
+   "md": "12-05",
+   "title": {
+    "it": "Muore Wolfgang Amadeus Mozart",
+    "en": "Wolfgang Amadeus Mozart dies",
+    "es": "Muere Wolfgang Amadeus Mozart",
+    "fr": "Mort de Wolfgang Amadeus Mozart",
+    "de": "Wolfgang Amadeus Mozart stirbt"
+   },
+   "text": {
+    "it": "Muore a Vienna, a soli 35 anni, il compositore del «Flauto magico»: lascia incompiuto il «Requiem».",
+    "en": "The composer of “The Magic Flute” dies in Vienna at just 35, leaving his “Requiem” unfinished.",
+    "es": "Muere en Viena, con solo 35 años, el compositor de «La flauta mágica»: deja inconcluso su «Réquiem».",
+    "fr": "Meurt à Vienne, à 35 ans seulement, le compositeur de « La Flûte enchantée » : il laisse son « Requiem » inachevé.",
+    "de": "Der Komponist der „Zauberflöte“ stirbt mit nur 35 Jahren in Wien und hinterlässt sein „Requiem“ unvollendet."
+   }
+  },
+  {
+   "year": 1901,
+   "md": "12-05",
+   "title": {
+    "it": "Nasce Walt Disney",
+    "en": "Walt Disney is born",
+    "es": "Nace Walt Disney",
+    "fr": "Naissance de Walt Disney",
+    "de": "Walt Disney wird geboren"
+   },
+   "text": {
+    "it": "Nasce a Chicago il creatore di Topolino e fondatore di uno dei più grandi imperi dell’intrattenimento.",
+    "en": "The creator of Mickey Mouse and founder of one of the greatest entertainment empires is born in Chicago.",
+    "es": "Nace en Chicago el creador de Mickey Mouse y fundador de uno de los mayores imperios del entretenimiento.",
+    "fr": "Naît à Chicago le créateur de Mickey et fondateur de l’un des plus grands empires du divertissement.",
+    "de": "In Chicago wird der Schöpfer von Micky Maus und Gründer eines der größten Unterhaltungsimperien geboren."
+   }
+  },
+  {
+   "year": 1933,
+   "md": "12-05",
+   "title": {
+    "it": "Finisce il proibizionismo",
+    "en": "Prohibition ends",
+    "es": "Termina la ley seca",
+    "fr": "Fin de la prohibition",
+    "de": "Das Alkoholverbot endet"
+   },
+   "text": {
+    "it": "Con la ratifica del XXI emendamento gli Stati Uniti abrogano il divieto nazionale di produrre e vendere alcolici, in vigore dal 1920.",
+    "en": "With ratification of the 21st Amendment the United States repeals the nationwide ban on making and selling alcohol, in force since 1920.",
+    "es": "Con la ratificación de la Enmienda XXI Estados Unidos deroga la prohibición nacional de producir y vender alcohol, vigente desde 1920.",
+    "fr": "Avec la ratification du XXIe amendement, les États-Unis abrogent l’interdiction nationale de produire et de vendre de l’alcool, en vigueur depuis 1920.",
+    "de": "Mit der Ratifizierung des 21. Verfassungszusatzes heben die USA das landesweite Verbot von Herstellung und Verkauf alkoholischer Getränke auf, das seit 1920 galt."
+   }
+  },
+  {
+   "year": 1865,
+   "md": "12-06",
+   "title": {
+    "it": "Ratificato il XIII emendamento",
+    "en": "The 13th Amendment is ratified",
+    "es": "Se ratifica la Enmienda XIII",
+    "fr": "Ratification du XIIIe amendement",
+    "de": "Der 13. Verfassungszusatz wird ratifiziert"
+   },
+   "text": {
+    "it": "Con il voto della Georgia raggiunge i tre quarti degli Stati l’emendamento che abolisce la schiavitù negli Stati Uniti.",
+    "en": "With Georgia’s vote the amendment abolishing slavery in the United States reaches three-quarters of the states.",
+    "es": "Con el voto de Georgia la enmienda que abole la esclavitud en Estados Unidos alcanza las tres cuartas partes de los estados.",
+    "fr": "Avec le vote de la Géorgie, l’amendement qui abolit l’esclavage aux États-Unis atteint les trois quarts des États.",
+    "de": "Mit der Zustimmung Georgias erreicht der Verfassungszusatz zur Abschaffung der Sklaverei die Dreiviertelmehrheit der Bundesstaaten."
+   }
+  },
+  {
+   "year": 1917,
+   "md": "12-06",
+   "title": {
+    "it": "La Finlandia proclama l’indipendenza",
+    "en": "Finland declares independence",
+    "es": "Finlandia proclama su independencia",
+    "fr": "La Finlande proclame son indépendance",
+    "de": "Finnland erklärt seine Unabhängigkeit"
+   },
+   "text": {
+    "it": "Dopo la rivoluzione in Russia il parlamento finlandese dichiara l’indipendenza dall’ex impero.",
+    "en": "After the revolution in Russia the Finnish parliament declares independence from the former empire.",
+    "es": "Tras la revolución en Rusia el parlamento finlandés declara la independencia del antiguo imperio.",
+    "fr": "Après la révolution en Russie, le parlement finlandais déclare l’indépendance vis-à-vis de l’ancien empire.",
+    "de": "Nach der Revolution in Russland erklärt das finnische Parlament die Unabhängigkeit vom ehemaligen Kaiserreich."
+   }
+  },
+  {
+   "year": 1921,
+   "md": "12-06",
+   "title": {
+    "it": "Il trattato anglo-irlandese",
+    "en": "The Anglo-Irish Treaty",
+    "es": "El Tratado angloirlandés",
+    "fr": "Le traité anglo-irlandais",
+    "de": "Der Anglo-Irische Vertrag"
+   },
+   "text": {
+    "it": "Londra e i rappresentanti irlandesi firmano l’accordo che crea lo Stato Libero d’Irlanda ma divide gli indipendentisti e porta alla guerra civile.",
+    "en": "London and Irish representatives sign the agreement creating the Irish Free State, which divides the nationalists and leads to civil war.",
+    "es": "Londres y los representantes irlandeses firman el acuerdo que crea el Estado Libre de Irlanda, pero divide a los independentistas y conduce a la guerra civil.",
+    "fr": "Londres et les représentants irlandais signent l’accord créant l’État libre d’Irlande, qui divise les indépendantistes et mène à la guerre civile.",
+    "de": "London und irische Vertreter unterzeichnen das Abkommen über den Irischen Freistaat, das die Nationalisten spaltet und in den Bürgerkrieg führt."
+   }
+  },
+  {
+   "year": 1598,
+   "md": "12-07",
+   "title": {
+    "it": "Nasce Gian Lorenzo Bernini",
+    "en": "Gian Lorenzo Bernini is born",
+    "es": "Nace Gian Lorenzo Bernini",
+    "fr": "Naissance de Gian Lorenzo Bernini",
+    "de": "Gian Lorenzo Bernini wird geboren"
+   },
+   "text": {
+    "it": "Nasce a Napoli lo scultore e architetto che darà al Barocco romano i suoi capolavori, dal baldacchino di San Pietro al colonnato.",
+    "en": "The sculptor and architect who will give Roman Baroque its masterpieces, from the baldachin of St Peter’s to the colonnade, is born in Naples.",
+    "es": "Nace en Nápoles el escultor y arquitecto que dará al barroco romano sus obras maestras, del baldaquino de San Pedro a la columnata.",
+    "fr": "Naît à Naples le sculpteur et architecte qui donnera au baroque romain ses chefs-d’œuvre, du baldaquin de Saint-Pierre à la colonnade.",
+    "de": "In Neapel wird der Bildhauer und Architekt geboren, der dem römischen Barock seine Meisterwerke schenken wird, vom Baldachin des Petersdoms bis zur Kolonnade."
+   }
+  },
+  {
+   "year": 1941,
+   "md": "12-07",
+   "title": {
+    "it": "L’attacco a Pearl Harbor",
+    "en": "The attack on Pearl Harbor",
+    "es": "El ataque a Pearl Harbor",
+    "fr": "L’attaque de Pearl Harbor",
+    "de": "Der Angriff auf Pearl Harbor"
+   },
+   "text": {
+    "it": "L’aviazione giapponese attacca di sorpresa la flotta americana alle Hawaii: gli Stati Uniti entrano nella Seconda guerra mondiale.",
+    "en": "Japanese aircraft launch a surprise attack on the American fleet in Hawaii: the United States enters the Second World War.",
+    "es": "La aviación japonesa ataca por sorpresa a la flota estadounidense en Hawái: Estados Unidos entra en la Segunda Guerra Mundial.",
+    "fr": "L’aviation japonaise attaque par surprise la flotte américaine à Hawaï : les États-Unis entrent dans la Seconde Guerre mondiale.",
+    "de": "Japanische Flugzeuge greifen die amerikanische Flotte auf Hawaii überraschend an: Die USA treten in den Zweiten Weltkrieg ein."
+   }
+  },
+  {
+   "year": 1972,
+   "md": "12-07",
+   "title": {
+    "it": "Parte Apollo 17",
+    "en": "Apollo 17 launches",
+    "es": "Despega el Apolo 17",
+    "fr": "Lancement d’Apollo 17",
+    "de": "Apollo 17 startet"
+   },
+   "text": {
+    "it": "Parte l’ultima missione lunare con equipaggio: nessun essere umano è più andato sulla Luna.",
+    "en": "The last crewed lunar mission launches: no human has been to the Moon since.",
+    "es": "Despega la última misión lunar tripulada: ningún ser humano ha vuelto a la Luna desde entonces.",
+    "fr": "Part la dernière mission lunaire habitée : aucun être humain n’est retourné sur la Lune depuis.",
+    "de": "Die letzte bemannte Mondmission startet: Seither war kein Mensch mehr auf dem Mond."
+   }
+  },
+  {
+   "year": 1941,
+   "md": "12-08",
+   "title": {
+    "it": "Gli USA dichiarano guerra al Giappone",
+    "en": "The US declares war on Japan",
+    "es": "Estados Unidos declara la guerra a Japón",
+    "fr": "Les États-Unis déclarent la guerre au Japon",
+    "de": "Die USA erklären Japan den Krieg"
+   },
+   "text": {
+    "it": "Il giorno dopo Pearl Harbor Roosevelt chiede al Congresso la dichiarazione di guerra, approvata quasi all’unanimità.",
+    "en": "The day after Pearl Harbor Roosevelt asks Congress to declare war, which passes almost unanimously.",
+    "es": "Un día después de Pearl Harbor Roosevelt pide al Congreso la declaración de guerra, aprobada casi por unanimidad.",
+    "fr": "Au lendemain de Pearl Harbor, Roosevelt demande au Congrès la déclaration de guerre, adoptée presque à l’unanimité.",
+    "de": "Am Tag nach Pearl Harbor bittet Roosevelt den Kongress um die Kriegserklärung, die fast einstimmig beschlossen wird."
+   }
+  },
+  {
+   "year": 1980,
+   "md": "12-08",
+   "title": {
+    "it": "Muore John Lennon",
+    "en": "John Lennon dies",
+    "es": "Muere John Lennon",
+    "fr": "Mort de John Lennon",
+    "de": "John Lennon stirbt"
+   },
+   "text": {
+    "it": "Muore a New York, davanti al suo palazzo, ucciso a colpi di pistola, l’ex Beatle.",
+    "en": "The former Beatle dies in New York, shot outside his building.",
+    "es": "Muere en Nueva York, tiroteado frente a su edificio, el exbeatle.",
+    "fr": "Meurt à New York, abattu devant son immeuble, l’ancien Beatle.",
+    "de": "Der frühere Beatle stirbt in New York, vor seinem Wohnhaus erschossen."
+   }
+  },
+  {
+   "year": 1987,
+   "md": "12-08",
+   "title": {
+    "it": "Il trattato INF",
+    "en": "The INF Treaty",
+    "es": "El Tratado INF",
+    "fr": "Le traité INF",
+    "de": "Der INF-Vertrag"
+   },
+   "text": {
+    "it": "Reagan e Gorbačëv firmano a Washington il trattato che elimina i missili nucleari a raggio intermedio: è il primo vero disarmo.",
+    "en": "Reagan and Gorbachev sign in Washington the treaty eliminating intermediate-range nuclear missiles: the first real disarmament.",
+    "es": "Reagan y Gorbachov firman en Washington el tratado que elimina los misiles nucleares de alcance intermedio: es el primer desarme real.",
+    "fr": "Reagan et Gorbatchev signent à Washington le traité qui élimine les missiles nucléaires de portée intermédiaire : c’est le premier vrai désarmement.",
+    "de": "Reagan und Gorbatschow unterzeichnen in Washington den Vertrag zur Beseitigung nuklearer Mittelstreckenraketen: die erste echte Abrüstung."
+   }
+  },
+  {
+   "year": 1824,
+   "md": "12-09",
+   "title": {
+    "it": "La battaglia di Ayacucho",
+    "en": "The Battle of Ayacucho",
+    "es": "La batalla de Ayacucho",
+    "fr": "La bataille d’Ayacucho",
+    "de": "Die Schlacht von Ayacucho"
+   },
+   "text": {
+    "it": "In Perù le truppe di Sucre sconfiggono l’esercito spagnolo: finisce il dominio coloniale di Madrid sull’America del Sud.",
+    "en": "In Peru Sucre’s troops defeat the Spanish army: Madrid’s colonial rule over South America ends.",
+    "es": "En Perú las tropas de Sucre derrotan al ejército español: termina el dominio colonial de Madrid en Sudamérica.",
+    "fr": "Au Pérou, les troupes de Sucre battent l’armée espagnole : prend fin la domination coloniale de Madrid sur l’Amérique du Sud.",
+    "de": "In Peru besiegen Sucres Truppen das spanische Heer: Madrids Kolonialherrschaft über Südamerika endet."
+   }
+  },
+  {
+   "year": 1905,
+   "md": "12-09",
+   "title": {
+    "it": "La legge francese di separazione",
+    "en": "The French law of separation",
+    "es": "La ley francesa de separación",
+    "fr": "La loi française de séparation",
+    "de": "Das französische Trennungsgesetz"
+   },
+   "text": {
+    "it": "La Francia separa Chiesa e Stato: lo Stato non riconosce né finanzia più alcun culto, base della laicità repubblicana.",
+    "en": "France separates Church and State: the state no longer recognizes or funds any religion, the basis of republican secularism.",
+    "es": "Francia separa Iglesia y Estado: el Estado deja de reconocer y financiar cualquier culto, base de la laicidad republicana.",
+    "fr": "La France sépare l’Église et l’État : l’État ne reconnaît ni ne subventionne plus aucun culte, base de la laïcité républicaine.",
+    "de": "Frankreich trennt Kirche und Staat: Der Staat erkennt und finanziert keine Religion mehr, die Grundlage des republikanischen Laizismus."
+   }
+  },
+  {
+   "year": 1961,
+   "md": "12-09",
+   "title": {
+    "it": "Il Tanganica è indipendente",
+    "en": "Tanganyika becomes independent",
+    "es": "Tanganica se independiza",
+    "fr": "Le Tanganyika devient indépendant",
+    "de": "Tanganjika wird unabhängig"
+   },
+   "text": {
+    "it": "Il territorio dell’Africa orientale ottiene l’indipendenza dal Regno Unito e nel 1964 si unirà a Zanzibar nella Tanzania.",
+    "en": "The East African territory gains independence from the United Kingdom and in 1964 will join Zanzibar to form Tanzania.",
+    "es": "El territorio de África oriental obtiene la independencia del Reino Unido y en 1964 se unirá a Zanzíbar para formar Tanzania.",
+    "fr": "Le territoire d’Afrique de l’Est obtient son indépendance du Royaume-Uni et s’unira en 1964 à Zanzibar pour former la Tanzanie.",
+    "de": "Das ostafrikanische Gebiet erlangt die Unabhängigkeit vom Vereinigten Königreich und bildet 1964 mit Sansibar Tansania."
+   }
+  },
+  {
+   "year": 1898,
+   "md": "12-10",
+   "title": {
+    "it": "Il trattato di Parigi",
+    "en": "The Treaty of Paris",
+    "es": "El Tratado de París",
+    "fr": "Le traité de Paris",
+    "de": "Der Vertrag von Paris"
+   },
+   "text": {
+    "it": "Spagna e Stati Uniti firmano la pace: Madrid cede Porto Rico, Guam e Filippine e rinuncia a Cuba.",
+    "en": "Spain and the United States sign peace: Madrid cedes Puerto Rico, Guam and the Philippines and gives up Cuba.",
+    "es": "España y Estados Unidos firman la paz: Madrid cede Puerto Rico, Guam y Filipinas y renuncia a Cuba.",
+    "fr": "L’Espagne et les États-Unis signent la paix : Madrid cède Porto Rico, Guam et les Philippines et renonce à Cuba.",
+    "de": "Spanien und die USA schließen Frieden: Madrid tritt Puerto Rico, Guam und die Philippinen ab und verzichtet auf Kuba."
+   }
+  },
+  {
+   "year": 1901,
+   "md": "12-10",
+   "title": {
+    "it": "Il primo Premio Nobel",
+    "en": "The first Nobel Prizes",
+    "es": "Los primeros Premios Nobel",
+    "fr": "Les premiers prix Nobel",
+    "de": "Die ersten Nobelpreise"
+   },
+   "text": {
+    "it": "Nel quinto anniversario della morte di Alfred Nobel si svolge a Stoccolma la prima cerimonia di consegna dei premi.",
+    "en": "On the fifth anniversary of Alfred Nobel’s death the first prize ceremony takes place in Stockholm.",
+    "es": "En el quinto aniversario de la muerte de Alfred Nobel se celebra en Estocolmo la primera ceremonia de entrega de los premios.",
+    "fr": "Au cinquième anniversaire de la mort d’Alfred Nobel a lieu à Stockholm la première cérémonie de remise des prix.",
+    "de": "Zum fünften Todestag Alfred Nobels findet in Stockholm die erste Preisverleihung statt."
+   }
+  },
+  {
+   "year": 1948,
+   "md": "12-10",
+   "title": {
+    "it": "La Dichiarazione universale dei diritti umani",
+    "en": "The Universal Declaration of Human Rights",
+    "es": "La Declaración Universal de Derechos Humanos",
+    "fr": "La Déclaration universelle des droits de l’homme",
+    "de": "Die Allgemeine Erklärung der Menschenrechte"
+   },
+   "text": {
+    "it": "L’Assemblea generale dell’ONU, riunita a Parigi, adotta il primo testo che fissa i diritti di ogni persona.",
+    "en": "The UN General Assembly, meeting in Paris, adopts the first text setting out the rights of every person.",
+    "es": "La Asamblea General de la ONU, reunida en París, adopta el primer texto que establece los derechos de toda persona.",
+    "fr": "L’Assemblée générale de l’ONU, réunie à Paris, adopte le premier texte énonçant les droits de chaque personne.",
+    "de": "Die UN-Generalversammlung nimmt in Paris den ersten Text an, der die Rechte jedes Menschen festschreibt."
+   }
+  },
+  {
+   "year": 1931,
+   "md": "12-11",
+   "title": {
+    "it": "Lo Statuto di Westminster",
+    "en": "The Statute of Westminster",
+    "es": "El Estatuto de Westminster",
+    "fr": "Le statut de Westminster",
+    "de": "Das Statut von Westminster"
+   },
+   "text": {
+    "it": "Il Parlamento britannico riconosce piena autonomia legislativa ai dominion, da cui nascerà il Commonwealth.",
+    "en": "The British Parliament grants the dominions full legislative independence, from which the Commonwealth will emerge.",
+    "es": "El Parlamento británico reconoce plena autonomía legislativa a los dominios, de los que surgirá la Commonwealth.",
+    "fr": "Le Parlement britannique reconnaît l’entière autonomie législative des dominions, d’où naîtra le Commonwealth.",
+    "de": "Das britische Parlament erkennt den Dominions volle gesetzgeberische Unabhängigkeit zu, aus der das Commonwealth hervorgeht."
+   }
+  },
+  {
+   "year": 1941,
+   "md": "12-11",
+   "title": {
+    "it": "Germania e Italia dichiarano guerra agli USA",
+    "en": "Germany and Italy declare war on the US",
+    "es": "Alemania e Italia declaran la guerra a Estados Unidos",
+    "fr": "L’Allemagne et l’Italie déclarent la guerre aux États-Unis",
+    "de": "Deutschland und Italien erklären den USA den Krieg"
+   },
+   "text": {
+    "it": "Quattro giorni dopo Pearl Harbor Hitler e Mussolini dichiarano guerra agli Stati Uniti: il conflitto è davvero mondiale.",
+    "en": "Four days after Pearl Harbor Hitler and Mussolini declare war on the United States: the conflict is truly global.",
+    "es": "Cuatro días después de Pearl Harbor, Hitler y Mussolini declaran la guerra a Estados Unidos: el conflicto es verdaderamente mundial.",
+    "fr": "Quatre jours après Pearl Harbor, Hitler et Mussolini déclarent la guerre aux États-Unis : le conflit est vraiment mondial.",
+    "de": "Vier Tage nach Pearl Harbor erklären Hitler und Mussolini den USA den Krieg: Der Konflikt ist nun wirklich global."
+   }
+  },
+  {
+   "year": 1946,
+   "md": "12-11",
+   "title": {
+    "it": "Nasce l’UNICEF",
+    "en": "UNICEF is created",
+    "es": "Nace UNICEF",
+    "fr": "Naissance de l’UNICEF",
+    "de": "Die UNICEF wird gegründet"
+   },
+   "text": {
+    "it": "L’ONU istituisce il Fondo per l’infanzia per aiutare i bambini colpiti dalla guerra in Europa e in Asia.",
+    "en": "The UN sets up the Children’s Fund to help children hit by war in Europe and Asia.",
+    "es": "La ONU crea el Fondo para la Infancia para ayudar a los niños afectados por la guerra en Europa y Asia.",
+    "fr": "L’ONU crée le Fonds pour l’enfance afin d’aider les enfants touchés par la guerre en Europe et en Asie.",
+    "de": "Die UNO gründet das Kinderhilfswerk, um den vom Krieg betroffenen Kindern in Europa und Asien zu helfen."
+   }
+  },
+  {
+   "year": 1901,
+   "md": "12-12",
+   "title": {
+    "it": "Marconi riceve il segnale transatlantico",
+    "en": "Marconi receives the transatlantic signal",
+    "es": "Marconi recibe la señal transatlántica",
+    "fr": "Marconi reçoit le signal transatlantique",
+    "de": "Marconi empfängt das Transatlantiksignal"
+   },
+   "text": {
+    "it": "A Terranova Guglielmo Marconi capta la lettera «S» trasmessa dalla Cornovaglia: la radio supera l’Oceano Atlantico.",
+    "en": "In Newfoundland Guglielmo Marconi picks up the letter “S” transmitted from Cornwall: radio crosses the Atlantic Ocean.",
+    "es": "En Terranova Guglielmo Marconi capta la letra «S» transmitida desde Cornualles: la radio cruza el océano Atlántico.",
+    "fr": "À Terre-Neuve, Guglielmo Marconi capte la lettre « S » transmise depuis les Cornouailles : la radio traverse l’océan Atlantique.",
+    "de": "In Neufundland empfängt Guglielmo Marconi den aus Cornwall gesendeten Buchstaben „S“: Der Funk überquert den Atlantik."
+   }
+  },
+  {
+   "year": 1963,
+   "md": "12-12",
+   "title": {
+    "it": "Il Kenya è indipendente",
+    "en": "Kenya becomes independent",
+    "es": "Kenia se independiza",
+    "fr": "Le Kenya devient indépendant",
+    "de": "Kenia wird unabhängig"
+   },
+   "text": {
+    "it": "Dopo anni di rivolta Mau Mau il Paese ottiene l’indipendenza dal Regno Unito, con Jomo Kenyatta alla guida del governo.",
+    "en": "After years of Mau Mau revolt the country gains independence from the United Kingdom, with Jomo Kenyatta leading the government.",
+    "es": "Tras años de rebelión Mau Mau, el país obtiene la independencia del Reino Unido, con Jomo Kenyatta al frente del gobierno.",
+    "fr": "Après des années de révolte Mau Mau, le pays obtient son indépendance du Royaume-Uni, avec Jomo Kenyatta à la tête du gouvernement.",
+    "de": "Nach Jahren des Mau-Mau-Aufstands erlangt das Land die Unabhängigkeit vom Vereinigten Königreich, mit Jomo Kenyatta an der Spitze der Regierung."
+   }
+  },
+  {
+   "year": 2000,
+   "md": "12-12",
+   "title": {
+    "it": "La sentenza Bush contro Gore",
+    "en": "Bush v. Gore is decided",
+    "es": "Se dicta Bush contra Gore",
+    "fr": "L’arrêt Bush contre Gore",
+    "de": "Das Urteil Bush gegen Gore"
+   },
+   "text": {
+    "it": "La Corte Suprema ferma il riconteggio dei voti in Florida: George W. Bush diventa presidente.",
+    "en": "The Supreme Court halts the recount of votes in Florida: George W. Bush becomes president.",
+    "es": "El Tribunal Supremo detiene el recuento de votos en Florida: George W. Bush se convierte en presidente.",
+    "fr": "La Cour suprême arrête le recomptage des voix en Floride : George W. Bush devient président.",
+    "de": "Der Oberste Gerichtshof stoppt die Neuauszählung in Florida: George W. Bush wird Präsident."
+   }
+  },
+  {
+   "year": 1577,
+   "md": "12-13",
+   "title": {
+    "it": "Drake parte da Plymouth",
+    "en": "Drake sails from Plymouth",
+    "es": "Drake zarpa de Plymouth",
+    "fr": "Drake quitte Plymouth",
+    "de": "Drake sticht in Plymouth in See"
+   },
+   "text": {
+    "it": "Francis Drake salpa con cinque navi: al ritorno, tre anni dopo, sarà il primo inglese a circumnavigare il globo.",
+    "en": "Francis Drake sails with five ships: on his return three years later he will be the first Englishman to circumnavigate the globe.",
+    "es": "Francis Drake zarpa con cinco naves: a su regreso, tres años después, será el primer inglés en circunnavegar el globo.",
+    "fr": "Francis Drake appareille avec cinq navires : à son retour, trois ans plus tard, il sera le premier Anglais à faire le tour du monde.",
+    "de": "Francis Drake sticht mit fünf Schiffen in See: Bei seiner Rückkehr drei Jahre später ist er der erste Engländer, der die Welt umsegelt hat."
+   }
+  },
+  {
+   "year": 1937,
+   "md": "12-13",
+   "title": {
+    "it": "La caduta di Nanchino",
+    "en": "The fall of Nanjing",
+    "es": "La caída de Nankín",
+    "fr": "La chute de Nankin",
+    "de": "Der Fall von Nanjing"
+   },
+   "text": {
+    "it": "Le truppe giapponesi entrano nella capitale cinese: seguono sei settimane di massacri e violenze contro la popolazione civile.",
+    "en": "Japanese troops enter the Chinese capital: six weeks of massacres and violence against civilians follow.",
+    "es": "Las tropas japonesas entran en la capital china: siguen seis semanas de masacres y violencia contra la población civil.",
+    "fr": "Les troupes japonaises entrent dans la capitale chinoise : suivent six semaines de massacres et de violences contre la population civile.",
+    "de": "Japanische Truppen dringen in die chinesische Hauptstadt ein: Es folgen sechs Wochen voller Massaker und Gewalt gegen die Zivilbevölkerung."
+   }
+  },
+  {
+   "year": 2003,
+   "md": "12-13",
+   "title": {
+    "it": "Catturato Saddam Hussein",
+    "en": "Saddam Hussein is captured",
+    "es": "Capturan a Sadam Huseín",
+    "fr": "Saddam Hussein est capturé",
+    "de": "Saddam Hussein wird gefasst"
+   },
+   "text": {
+    "it": "L’ex dittatore iracheno viene trovato dalle truppe americane in un nascondiglio sotterraneo vicino a Tikrit.",
+    "en": "The former Iraqi dictator is found by American troops in an underground hideout near Tikrit.",
+    "es": "El antiguo dictador iraquí es hallado por las tropas estadounidenses en un escondite subterráneo cerca de Tikrit.",
+    "fr": "L’ancien dictateur irakien est trouvé par les troupes américaines dans une cachette souterraine près de Tikrit.",
+    "de": "Der frühere irakische Diktator wird von US-Truppen in einem unterirdischen Versteck bei Tikrit aufgespürt."
+   }
+  },
+  {
+   "year": 1799,
+   "md": "12-14",
+   "title": {
+    "it": "Muore George Washington",
+    "en": "George Washington dies",
+    "es": "Muere George Washington",
+    "fr": "Mort de George Washington",
+    "de": "George Washington stirbt"
+   },
+   "text": {
+    "it": "Muore nella sua tenuta di Mount Vernon il generale che ha guidato la guerra d’indipendenza ed è stato il primo presidente degli Stati Uniti.",
+    "en": "The general who led the War of Independence and was the first president of the United States dies at his Mount Vernon estate.",
+    "es": "Muere en su finca de Mount Vernon el general que dirigió la guerra de independencia y fue el primer presidente de Estados Unidos.",
+    "fr": "Meurt dans son domaine de Mount Vernon le général qui a mené la guerre d’indépendance et a été le premier président des États-Unis.",
+    "de": "Auf seinem Anwesen Mount Vernon stirbt der General, der den Unabhängigkeitskrieg anführte und der erste Präsident der USA war."
+   }
+  },
+  {
+   "year": 1911,
+   "md": "12-14",
+   "title": {
+    "it": "Amundsen al Polo Sud",
+    "en": "Amundsen reaches the South Pole",
+    "es": "Amundsen llega al Polo Sur",
+    "fr": "Amundsen atteint le pôle Sud",
+    "de": "Amundsen erreicht den Südpol"
+   },
+   "text": {
+    "it": "La spedizione norvegese è la prima a raggiungere il Polo Sud, cinque settimane prima di quella britannica di Scott.",
+    "en": "The Norwegian expedition is the first to reach the South Pole, five weeks before Scott’s British party.",
+    "es": "La expedición noruega es la primera en llegar al Polo Sur, cinco semanas antes que la británica de Scott.",
+    "fr": "L’expédition norvégienne est la première à atteindre le pôle Sud, cinq semaines avant celle de Scott.",
+    "de": "Die norwegische Expedition erreicht als erste den Südpol, fünf Wochen vor Scotts britischer Gruppe."
+   }
+  },
+  {
+   "year": 1962,
+   "md": "12-14",
+   "title": {
+    "it": "Mariner 2 sorvola Venere",
+    "en": "Mariner 2 flies by Venus",
+    "es": "El Mariner 2 sobrevuela Venus",
+    "fr": "Mariner 2 survole Vénus",
+    "de": "Mariner 2 fliegt an der Venus vorbei"
+   },
+   "text": {
+    "it": "È la prima sonda a trasmettere dati da un altro pianeta: scopre che Venere è rovente e senza campo magnetico.",
+    "en": "It is the first probe to send back data from another planet: it finds Venus scorching hot and without a magnetic field.",
+    "es": "Es la primera sonda en transmitir datos desde otro planeta: descubre que Venus es abrasador y no tiene campo magnético.",
+    "fr": "C’est la première sonde à transmettre des données depuis une autre planète : elle découvre que Vénus est brûlante et sans champ magnétique.",
+    "de": "Es ist die erste Sonde, die Daten von einem anderen Planeten übermittelt: Sie entdeckt, dass die Venus glühend heiß ist und kein Magnetfeld besitzt."
+   }
+  },
+  {
+   "year": 1791,
+   "md": "12-15",
+   "title": {
+    "it": "Ratificata la Carta dei diritti",
+    "en": "The Bill of Rights is ratified",
+    "es": "Se ratifica la Carta de Derechos",
+    "fr": "Ratification de la Déclaration des droits",
+    "de": "Die Bill of Rights wird ratifiziert"
+   },
+   "text": {
+    "it": "Con il voto della Virginia entrano in vigore i primi dieci emendamenti alla Costituzione americana, a garanzia delle libertà fondamentali.",
+    "en": "With Virginia’s vote the first ten amendments to the American Constitution take effect, guaranteeing basic freedoms.",
+    "es": "Con el voto de Virginia entran en vigor las diez primeras enmiendas a la Constitución estadounidense, garantía de las libertades fundamentales.",
+    "fr": "Avec le vote de la Virginie entrent en vigueur les dix premiers amendements à la Constitution américaine, garants des libertés fondamentales.",
+    "de": "Mit der Zustimmung Virginias treten die ersten zehn Zusatzartikel zur amerikanischen Verfassung in Kraft, die die Grundfreiheiten garantieren."
+   }
+  },
+  {
+   "year": 1939,
+   "md": "12-15",
+   "title": {
+    "it": "«Via col vento» ad Atlanta",
+    "en": "“Gone with the Wind” premieres in Atlanta",
+    "es": "«Lo que el viento se llevó» en Atlanta",
+    "fr": "« Autant en emporte le vent » à Atlanta",
+    "de": "„Vom Winde verweht“ in Atlanta"
+   },
+   "text": {
+    "it": "Il kolossal di quasi quattro ore, tratto dal romanzo di Margaret Mitchell, ha la prima mondiale nella città in cui è ambientato.",
+    "en": "The nearly four-hour epic based on Margaret Mitchell’s novel has its world premiere in the city where it is set.",
+    "es": "La superproducción de casi cuatro horas, basada en la novela de Margaret Mitchell, tiene su estreno mundial en la ciudad en la que se ambienta.",
+    "fr": "Le film-fleuve de près de quatre heures, tiré du roman de Margaret Mitchell, est présenté en première mondiale dans la ville où se déroule l’histoire.",
+    "de": "Der fast vierstündige Monumentalfilm nach Margaret Mitchells Roman wird in der Stadt uraufgeführt, in der er spielt."
+   }
+  },
+  {
+   "year": 1965,
+   "md": "12-15",
+   "title": {
+    "it": "Il primo incontro nello spazio",
+    "en": "The first space rendezvous",
+    "es": "El primer encuentro en el espacio",
+    "fr": "Le premier rendez-vous spatial",
+    "de": "Das erste Rendezvous im All"
+   },
+   "text": {
+    "it": "Gemini 6A si avvicina a Gemini 7 fino a pochi decimetri: è la prima manovra di incontro tra due veicoli con equipaggio.",
+    "en": "Gemini 6A approaches Gemini 7 to within a few decimetres: the first rendezvous between two crewed spacecraft.",
+    "es": "El Gemini 6A se acerca al Gemini 7 hasta unos pocos decímetros: es la primera maniobra de encuentro entre dos naves tripuladas.",
+    "fr": "Gemini 6A s’approche de Gemini 7 à quelques décimètres : c’est la première manœuvre de rendez-vous entre deux vaisseaux habités.",
+    "de": "Gemini 6A nähert sich Gemini 7 bis auf wenige Dezimeter: das erste Rendezvous zweier bemannter Raumschiffe."
+   }
+  },
+  {
+   "year": 1773,
+   "md": "12-16",
+   "title": {
+    "it": "Il Boston Tea Party",
+    "en": "The Boston Tea Party",
+    "es": "El motín del té de Boston",
+    "fr": "La Boston Tea Party",
+    "de": "Die Boston Tea Party"
+   },
+   "text": {
+    "it": "Coloni travestiti da nativi gettano in mare 342 casse di tè britannico per protestare contro le tasse: la rivoluzione americana si avvicina.",
+    "en": "Colonists disguised as Native Americans dump 342 chests of British tea into the sea to protest taxes: the American Revolution draws near.",
+    "es": "Colonos disfrazados de nativos arrojan al mar 342 cajas de té británico en protesta por los impuestos: la revolución americana se acerca.",
+    "fr": "Des colons déguisés en Amérindiens jettent à la mer 342 caisses de thé britannique pour protester contre les taxes : la Révolution américaine approche.",
+    "de": "Als Indianer verkleidete Kolonisten werfen aus Protest gegen die Steuern 342 Kisten britischen Tee ins Meer: Die amerikanische Revolution rückt näher."
+   }
+  },
+  {
+   "year": 1944,
+   "md": "12-16",
+   "title": {
+    "it": "Inizia la battaglia delle Ardenne",
+    "en": "The Battle of the Bulge begins",
+    "es": "Comienza la batalla de las Ardenas",
+    "fr": "Début de la bataille des Ardennes",
+    "de": "Die Ardennenoffensive beginnt"
+   },
+   "text": {
+    "it": "In pieno inverno la Germania lancia l’ultima grande offensiva sul fronte occidentale: la più sanguinosa battaglia americana della guerra.",
+    "en": "In midwinter Germany launches its last great offensive on the Western Front: the bloodiest battle for the Americans in the war.",
+    "es": "En pleno invierno Alemania lanza su última gran ofensiva en el frente occidental: la batalla más sangrienta para los estadounidenses en la guerra.",
+    "fr": "En plein hiver, l’Allemagne lance sa dernière grande offensive sur le front de l’Ouest : la bataille la plus meurtrière de la guerre pour les Américains.",
+    "de": "Mitten im Winter startet Deutschland seine letzte große Offensive an der Westfront: die für die Amerikaner blutigste Schlacht des Krieges."
+   }
+  },
+  {
+   "year": 1971,
+   "md": "12-16",
+   "title": {
+    "it": "Nasce il Bangladesh",
+    "en": "Bangladesh is born",
+    "es": "Nace Bangladés",
+    "fr": "Naissance du Bangladesh",
+    "de": "Bangladesch entsteht"
+   },
+   "text": {
+    "it": "A Dacca le forze pakistane si arrendono all’India e ai ribelli: dopo nove mesi di guerra il Pakistan orientale diventa uno Stato indipendente.",
+    "en": "In Dhaka Pakistani forces surrender to India and the rebels: after nine months of war East Pakistan becomes an independent state.",
+    "es": "En Daca las fuerzas paquistaníes se rinden a la India y a los rebeldes: tras nueve meses de guerra, Pakistán Oriental se convierte en un Estado independiente.",
+    "fr": "À Dacca, les forces pakistanaises se rendent à l’Inde et aux rebelles : après neuf mois de guerre, le Pakistan oriental devient un État indépendant.",
+    "de": "In Dhaka kapitulieren die pakistanischen Truppen vor Indien und den Rebellen: Nach neun Monaten Krieg wird Ostpakistan ein unabhängiger Staat."
+   }
+  },
+  {
+   "year": 1903,
+   "md": "12-17",
+   "title": {
+    "it": "Il primo volo dei fratelli Wright",
+    "en": "The Wright brothers’ first flight",
+    "es": "El primer vuelo de los hermanos Wright",
+    "fr": "Le premier vol des frères Wright",
+    "de": "Der erste Flug der Brüder Wright"
+   },
+   "text": {
+    "it": "A Kitty Hawk, in Carolina del Nord, Orville Wright vola per 12 secondi: è il primo volo controllato di un aereo a motore.",
+    "en": "At Kitty Hawk, North Carolina, Orville Wright flies for 12 seconds: the first controlled flight of a powered airplane.",
+    "es": "En Kitty Hawk, Carolina del Norte, Orville Wright vuela durante 12 segundos: es el primer vuelo controlado de un avión a motor.",
+    "fr": "À Kitty Hawk, en Caroline du Nord, Orville Wright vole pendant 12 secondes : c’est le premier vol contrôlé d’un avion à moteur.",
+    "de": "In Kitty Hawk, North Carolina, fliegt Orville Wright 12 Sekunden lang: der erste gesteuerte Motorflug eines Flugzeugs."
+   }
+  },
+  {
+   "year": 1989,
+   "md": "12-17",
+   "title": {
+    "it": "Debuttano «I Simpson»",
+    "en": "“The Simpsons” debuts",
+    "es": "Debutan «Los Simpson»",
+    "fr": "Débuts des « Simpson »",
+    "de": "„Die Simpsons“ feiern Premiere"
+   },
+   "text": {
+    "it": "Va in onda il primo episodio della serie di Matt Groening, che diventerà la sitcom animata più longeva della televisione americana.",
+    "en": "The first episode of Matt Groening’s series airs, destined to become the longest-running animated sitcom on American television.",
+    "es": "Se emite el primer episodio de la serie de Matt Groening, que se convertirá en la comedia animada más longeva de la televisión estadounidense.",
+    "fr": "Est diffusé le premier épisode de la série de Matt Groening, qui deviendra la sitcom animée la plus longue de la télévision américaine.",
+    "de": "Die erste Folge von Matt Groenings Serie läuft, die zur langlebigsten Zeichentrick-Sitcom des amerikanischen Fernsehens wird."
+   }
+  },
+  {
+   "year": 2014,
+   "md": "12-17",
+   "title": {
+    "it": "Disgelo tra Stati Uniti e Cuba",
+    "en": "The thaw between the US and Cuba",
+    "es": "Deshielo entre Estados Unidos y Cuba",
+    "fr": "Le dégel entre les États-Unis et Cuba",
+    "de": "Tauwetter zwischen den USA und Kuba"
+   },
+   "text": {
+    "it": "Obama e Raúl Castro annunciano la ripresa dei rapporti diplomatici, interrotti da oltre mezzo secolo.",
+    "en": "Obama and Raúl Castro announce the resumption of diplomatic relations, broken for over half a century.",
+    "es": "Obama y Raúl Castro anuncian el restablecimiento de relaciones diplomáticas, rotas desde hacía más de medio siglo.",
+    "fr": "Obama et Raúl Castro annoncent la reprise des relations diplomatiques, rompues depuis plus d’un demi-siècle.",
+    "de": "Obama und Raúl Castro kündigen die Wiederaufnahme der diplomatischen Beziehungen an, die über ein halbes Jahrhundert unterbrochen waren."
+   }
+  },
+  {
+   "year": 1865,
+   "md": "12-18",
+   "title": {
+    "it": "Proclamato il XIII emendamento",
+    "en": "The 13th Amendment is proclaimed",
+    "es": "Se proclama la Enmienda XIII",
+    "fr": "Proclamation du XIIIe amendement",
+    "de": "Der 13. Verfassungszusatz wird verkündet"
+   },
+   "text": {
+    "it": "Il segretario di Stato Seward dichiara ufficialmente in vigore l’emendamento che abolisce la schiavitù negli Stati Uniti.",
+    "en": "Secretary of State Seward formally declares in force the amendment abolishing slavery in the United States.",
+    "es": "El secretario de Estado Seward declara oficialmente en vigor la enmienda que abole la esclavitud en Estados Unidos.",
+    "fr": "Le secrétaire d’État Seward déclare officiellement en vigueur l’amendement qui abolit l’esclavage aux États-Unis.",
+    "de": "Außenminister Seward erklärt den Verfassungszusatz zur Abschaffung der Sklaverei in den USA offiziell für in Kraft getreten."
+   }
+  },
+  {
+   "year": 1892,
+   "md": "12-18",
+   "title": {
+    "it": "Debutta «Lo schiaccianoci»",
+    "en": "“The Nutcracker” premieres",
+    "es": "Se estrena «El cascanueces»",
+    "fr": "Création du « Casse-noisette »",
+    "de": "„Der Nussknacker“ wird uraufgeführt"
+   },
+   "text": {
+    "it": "Al teatro Mariinskij di San Pietroburgo va in scena il balletto di Čajkovskij, oggi un classico delle feste di Natale.",
+    "en": "At the Mariinsky Theatre in St Petersburg Tchaikovsky’s ballet is staged, now a Christmas classic.",
+    "es": "En el teatro Mariinski de San Petersburgo se estrena el ballet de Chaikovski, hoy un clásico de las fiestas navideñas.",
+    "fr": "Au théâtre Mariinsky de Saint-Pétersbourg est créé le ballet de Tchaïkovski, devenu un classique des fêtes de Noël.",
+    "de": "Im Mariinski-Theater in Sankt Petersburg wird Tschaikowskis Ballett uraufgeführt, heute ein Klassiker der Weihnachtszeit."
+   }
+  },
+  {
+   "year": 1972,
+   "md": "12-18",
+   "title": {
+    "it": "Operazione Linebacker II",
+    "en": "Operation Linebacker II",
+    "es": "Operación Linebacker II",
+    "fr": "Opération Linebacker II",
+    "de": "Operation Linebacker II"
+   },
+   "text": {
+    "it": "Gli Stati Uniti avviano undici giorni di massicci bombardamenti su Hanoi e Haiphong, in Vietnam del Nord.",
+    "en": "The United States begins eleven days of massive bombing of Hanoi and Haiphong in North Vietnam.",
+    "es": "Estados Unidos inicia once días de bombardeos masivos sobre Hanói y Haiphong, en Vietnam del Norte.",
+    "fr": "Les États-Unis lancent onze jours de bombardements massifs sur Hanoï et Haïphong, au Nord-Vietnam.",
+    "de": "Die USA beginnen elf Tage massiver Bombardierungen von Hanoi und Haiphong in Nordvietnam."
+   }
+  },
+  {
+   "year": 1843,
+   "md": "12-19",
+   "title": {
+    "it": "Esce «Canto di Natale»",
+    "en": "“A Christmas Carol” is published",
+    "es": "Se publica «Canción de Navidad»",
+    "fr": "Parution de « Un chant de Noël »",
+    "de": "„Eine Weihnachtsgeschichte“ erscheint"
+   },
+   "text": {
+    "it": "Charles Dickens pubblica il racconto di Scrooge e dei tre spiriti: la prima edizione va esaurita prima di Natale.",
+    "en": "Charles Dickens publishes the tale of Scrooge and the three spirits: the first edition sells out before Christmas.",
+    "es": "Charles Dickens publica el cuento de Scrooge y los tres espíritus: la primera edición se agota antes de Navidad.",
+    "fr": "Charles Dickens publie le conte de Scrooge et des trois esprits : la première édition est épuisée avant Noël.",
+    "de": "Charles Dickens veröffentlicht die Geschichte von Scrooge und den drei Geistern: Die erste Auflage ist vor Weihnachten vergriffen."
+   }
+  },
+  {
+   "year": 1984,
+   "md": "12-19",
+   "title": {
+    "it": "Londra restituirà Hong Kong alla Cina",
+    "en": "London will return Hong Kong to China",
+    "es": "Londres devolverá Hong Kong a China",
+    "fr": "Londres rendra Hong Kong à la Chine",
+    "de": "London gibt Hongkong an China zurück"
+   },
+   "text": {
+    "it": "Thatcher e Zhao Ziyang firmano a Pechino la dichiarazione congiunta: Hong Kong tornerà alla Cina nel 1997 con il principio «un Paese, due sistemi».",
+    "en": "Thatcher and Zhao Ziyang sign the joint declaration in Beijing: Hong Kong will return to China in 1997 under “one country, two systems”.",
+    "es": "Thatcher y Zhao Ziyang firman en Pekín la declaración conjunta: Hong Kong volverá a China en 1997 con el principio de «un país, dos sistemas».",
+    "fr": "Thatcher et Zhao Ziyang signent à Pékin la déclaration conjointe : Hong Kong reviendra à la Chine en 1997 selon le principe « un pays, deux systèmes ».",
+    "de": "Thatcher und Zhao Ziyang unterzeichnen in Peking die gemeinsame Erklärung: Hongkong kehrt 1997 nach dem Prinzip „Ein Land, zwei Systeme“ zu China zurück."
+   }
+  },
+  {
+   "year": 1998,
+   "md": "12-19",
+   "title": {
+    "it": "Clinton messo in stato d’accusa",
+    "en": "Clinton is impeached",
+    "es": "Clinton es sometido a juicio político",
+    "fr": "Clinton fait l’objet d’une mise en accusation",
+    "de": "Clinton wird angeklagt"
+   },
+   "text": {
+    "it": "La Camera dei rappresentanti vota l’impeachment del presidente; il Senato lo assolverà nel febbraio successivo.",
+    "en": "The House of Representatives votes to impeach the president; the Senate will acquit him the following February.",
+    "es": "La Cámara de Representantes vota el juicio político contra el presidente; el Senado lo absolverá en febrero siguiente.",
+    "fr": "La Chambre des représentants vote la mise en accusation du président ; le Sénat l’acquittera en février suivant.",
+    "de": "Das Repräsentantenhaus stimmt für die Anklage gegen den Präsidenten; der Senat spricht ihn im folgenden Februar frei."
+   }
+  },
+  {
+   "year": 1803,
+   "md": "12-20",
+   "title": {
+    "it": "La Louisiana passa agli Stati Uniti",
+    "en": "Louisiana passes to the United States",
+    "es": "Luisiana pasa a Estados Unidos",
+    "fr": "La Louisiane passe aux États-Unis",
+    "de": "Louisiana geht an die USA über"
+   },
+   "text": {
+    "it": "A New Orleans si celebra il passaggio ufficiale del vasto territorio, acquistato da Napoleone: gli Stati Uniti raddoppiano di estensione.",
+    "en": "In New Orleans the formal handover is celebrated of the vast territory bought from Napoleon: the United States doubles in size.",
+    "es": "En Nueva Orleans se celebra el traspaso oficial del vasto territorio comprado a Napoleón: Estados Unidos duplica su extensión.",
+    "fr": "À La Nouvelle-Orléans est célébré le transfert officiel du vaste territoire acheté à Napoléon : les États-Unis doublent de superficie.",
+    "de": "In New Orleans wird die offizielle Übergabe des von Napoleon erworbenen riesigen Gebiets gefeiert: Die USA verdoppeln ihre Fläche."
+   }
+  },
+  {
+   "year": 1989,
+   "md": "12-20",
+   "title": {
+    "it": "L’invasione di Panama",
+    "en": "The invasion of Panama",
+    "es": "La invasión de Panamá",
+    "fr": "L’invasion du Panama",
+    "de": "Die Invasion Panamas"
+   },
+   "text": {
+    "it": "Gli Stati Uniti attaccano Panama per deporre il generale Manuel Noriega, che sarà catturato pochi giorni dopo.",
+    "en": "The United States attacks Panama to depose General Manuel Noriega, who will be captured a few days later.",
+    "es": "Estados Unidos ataca Panamá para deponer al general Manuel Noriega, que será capturado pocos días después.",
+    "fr": "Les États-Unis attaquent le Panama pour déposer le général Manuel Noriega, qui sera capturé quelques jours plus tard.",
+    "de": "Die USA greifen Panama an, um General Manuel Noriega zu stürzen, der wenige Tage später gefasst wird."
+   }
+  },
+  {
+   "year": 1999,
+   "md": "12-20",
+   "title": {
+    "it": "Macao torna alla Cina",
+    "en": "Macau returns to China",
+    "es": "Macao regresa a China",
+    "fr": "Macao revient à la Chine",
+    "de": "Macau kehrt zu China zurück"
+   },
+   "text": {
+    "it": "Dopo più di quattrocento anni di amministrazione portoghese l’ultima colonia europea in Asia passa alla sovranità cinese.",
+    "en": "After over four hundred years of Portuguese administration Europe’s last colony in Asia passes to Chinese sovereignty.",
+    "es": "Tras más de cuatrocientos años de administración portuguesa, la última colonia europea en Asia pasa a soberanía china.",
+    "fr": "Après plus de quatre cents ans d’administration portugaise, la dernière colonie européenne en Asie passe sous souveraineté chinoise.",
+    "de": "Nach über vierhundert Jahren portugiesischer Verwaltung geht die letzte europäische Kolonie in Asien an China über."
+   }
+  },
+  {
+   "year": 1937,
+   "md": "12-21",
+   "title": {
+    "it": "Esce «Biancaneve e i sette nani»",
+    "en": "“Snow White and the Seven Dwarfs” premieres",
+    "es": "Se estrena «Blancanieves y los siete enanitos»",
+    "fr": "Sortie de « Blanche-Neige et les Sept Nains »",
+    "de": "„Schneewittchen und die sieben Zwerge“ feiert Premiere"
+   },
+   "text": {
+    "it": "A Los Angeles debutta il primo lungometraggio d’animazione a colori della storia del cinema, scommessa di Walt Disney.",
+    "en": "In Los Angeles premieres the first full-length cel-animated feature in film history, Walt Disney’s gamble.",
+    "es": "En Los Ángeles se estrena el primer largometraje de animación a todo color de la historia del cine, apuesta de Walt Disney.",
+    "fr": "À Los Angeles est présenté le premier long métrage d’animation en couleurs de l’histoire du cinéma, pari de Walt Disney.",
+    "de": "In Los Angeles feiert der erste abendfüllende Farbzeichentrickfilm der Filmgeschichte Premiere, Walt Disneys große Wette."
+   }
+  },
+  {
+   "year": 1968,
+   "md": "12-21",
+   "title": {
+    "it": "Parte Apollo 8",
+    "en": "Apollo 8 launches",
+    "es": "Despega el Apolo 8",
+    "fr": "Lancement d’Apollo 8",
+    "de": "Apollo 8 startet"
+   },
+   "text": {
+    "it": "Frank Borman, Jim Lovell e William Anders partono per la prima missione umana verso la Luna: orbiteranno attorno ad essa senza scendere.",
+    "en": "Frank Borman, Jim Lovell and William Anders set off on the first human mission to the Moon: they will orbit it without landing.",
+    "es": "Frank Borman, Jim Lovell y William Anders parten en la primera misión humana a la Luna: la orbitarán sin descender.",
+    "fr": "Frank Borman, Jim Lovell et William Anders partent pour la première mission humaine vers la Lune : ils la mettront en orbite sans y descendre.",
+    "de": "Frank Borman, Jim Lovell und William Anders brechen zur ersten bemannten Mondmission auf: Sie umkreisen den Mond, ohne zu landen."
+   }
+  },
+  {
+   "year": 1988,
+   "md": "12-21",
+   "title": {
+    "it": "L’attentato di Lockerbie",
+    "en": "The Lockerbie bombing",
+    "es": "El atentado de Lockerbie",
+    "fr": "L’attentat de Lockerbie",
+    "de": "Der Anschlag von Lockerbie"
+   },
+   "text": {
+    "it": "Una bomba distrugge in volo il Boeing 747 Pan Am 103 sopra la Scozia: muoiono 270 persone, tra passeggeri, equipaggio e abitanti del paese.",
+    "en": "A bomb destroys Pan Am Flight 103, a Boeing 747, over Scotland: 270 people die, passengers, crew and residents of the town.",
+    "es": "Una bomba destruye en vuelo el Boeing 747 de Pan Am 103 sobre Escocia: mueren 270 personas, entre pasajeros, tripulación y habitantes del pueblo.",
+    "fr": "Une bombe détruit en vol le Boeing 747 du vol Pan Am 103 au-dessus de l’Écosse : 270 personnes meurent, passagers, équipage et habitants de la ville.",
+    "de": "Eine Bombe zerstört die Boeing 747 des Pan-Am-Flugs 103 über Schottland: 270 Menschen sterben, Passagiere, Besatzung und Bewohner des Ortes."
+   }
+  },
+  {
+   "year": 1808,
+   "md": "12-22",
+   "title": {
+    "it": "Il concerto-fiume di Beethoven",
+    "en": "Beethoven’s marathon concert",
+    "es": "El concierto maratoniano de Beethoven",
+    "fr": "Le concert-fleuve de Beethoven",
+    "de": "Beethovens Mammutkonzert"
+   },
+   "text": {
+    "it": "A Vienna, in un teatro gelido e in quattro ore di musica, Beethoven presenta per la prima volta la Quinta e la Sesta Sinfonia.",
+    "en": "In Vienna, in a freezing theatre and over four hours of music, Beethoven premieres his Fifth and Sixth Symphonies.",
+    "es": "En Viena, en un teatro helado y a lo largo de cuatro horas de música, Beethoven estrena su Quinta y su Sexta Sinfonía.",
+    "fr": "À Vienne, dans un théâtre glacial et au cours de quatre heures de musique, Beethoven crée ses Cinquième et Sixième Symphonies.",
+    "de": "In Wien präsentiert Beethoven in einem eiskalten Theater und in vier Stunden Musik erstmals seine Fünfte und Sechste Sinfonie."
+   }
+  },
+  {
+   "year": 1944,
+   "md": "12-22",
+   "title": {
+    "it": "«Nuts!» a Bastogne",
+    "en": "“Nuts!” at Bastogne",
+    "es": "«¡Nuts!» en Bastoña",
+    "fr": "« Nuts ! » à Bastogne",
+    "de": "„Nuts!“ in Bastogne"
+   },
+   "text": {
+    "it": "Circondati nelle Ardenne, gli americani rifiutano l’ultimatum tedesco di resa con una sola parola: «Nuts!», cioè «Matti!».",
+    "en": "Surrounded in the Ardennes, the Americans reject the German surrender ultimatum with a single word: “Nuts!”",
+    "es": "Rodeados en las Ardenas, los estadounidenses rechazan el ultimátum alemán de rendición con una sola palabra: «Nuts!», es decir, «¡Locos!».",
+    "fr": "Encerclés dans les Ardennes, les Américains rejettent l’ultimatum allemand de reddition d’un seul mot : « Nuts ! », soit « Des noix ! ».",
+    "de": "In den Ardennen eingeschlossen, lehnen die Amerikaner das deutsche Kapitulationsultimatum mit einem einzigen Wort ab: „Nuts!“, also „Spinner!“."
+   }
+  },
+  {
+   "year": 1989,
+   "md": "12-22",
+   "title": {
+    "it": "Riaperta la Porta di Brandeburgo",
+    "en": "The Brandenburg Gate reopens",
+    "es": "Reabren la Puerta de Brandeburgo",
+    "fr": "Réouverture de la porte de Brandebourg",
+    "de": "Das Brandenburger Tor wird geöffnet"
+   },
+   "text": {
+    "it": "Quarantatré giorni dopo la caduta del Muro, i leader delle due Germanie aprono il simbolo di Berlino, chiuso dal 1961.",
+    "en": "Forty-three days after the fall of the Wall, the leaders of the two Germanys open Berlin’s symbol, closed since 1961.",
+    "es": "Cuarenta y tres días después de la caída del Muro, los líderes de las dos Alemanias abren el símbolo de Berlín, cerrado desde 1961.",
+    "fr": "Quarante-trois jours après la chute du Mur, les dirigeants des deux Allemagnes ouvrent le symbole de Berlin, fermé depuis 1961.",
+    "de": "Dreiundvierzig Tage nach dem Fall der Mauer öffnen die Regierungschefs beider deutscher Staaten das seit 1961 geschlossene Wahrzeichen Berlins."
+   }
+  },
+  {
+   "year": 1888,
+   "md": "12-23",
+   "title": {
+    "it": "Van Gogh si taglia l’orecchio",
+    "en": "Van Gogh cuts his ear",
+    "es": "Van Gogh se corta la oreja",
+    "fr": "Van Gogh se coupe l’oreille",
+    "de": "Van Gogh schneidet sich das Ohr ab"
+   },
+   "text": {
+    "it": "Ad Arles, dopo una lite con Gauguin, il pittore si ferisce all’orecchio sinistro in un episodio di crisi mentale.",
+    "en": "In Arles, after a quarrel with Gauguin, the painter injures his left ear in an episode of mental crisis.",
+    "es": "En Arlés, tras una discusión con Gauguin, el pintor se hiere la oreja izquierda en un episodio de crisis mental.",
+    "fr": "À Arles, après une dispute avec Gauguin, le peintre se blesse à l’oreille gauche lors d’une crise mentale.",
+    "de": "In Arles verletzt sich der Maler nach einem Streit mit Gauguin in einer seelischen Krise am linken Ohr."
+   }
+  },
+  {
+   "year": 1954,
+   "md": "12-23",
+   "title": {
+    "it": "Il primo trapianto di rene riuscito",
+    "en": "The first successful kidney transplant",
+    "es": "El primer trasplante de riñón con éxito",
+    "fr": "La première greffe de rein réussie",
+    "de": "Die erste erfolgreiche Nierentransplantation"
+   },
+   "text": {
+    "it": "A Boston un rene viene trapiantato tra due gemelli identici: l’assenza di rigetto apre l’era dei trapianti d’organo.",
+    "en": "In Boston a kidney is transplanted between identical twins: the absence of rejection opens the age of organ transplants.",
+    "es": "En Boston se trasplanta un riñón entre dos gemelos idénticos: la ausencia de rechazo abre la era de los trasplantes de órganos.",
+    "fr": "À Boston, un rein est greffé entre deux jumeaux identiques : l’absence de rejet ouvre l’ère des greffes d’organes.",
+    "de": "In Boston wird eine Niere zwischen eineiigen Zwillingen verpflanzt: Die ausbleibende Abstoßung eröffnet das Zeitalter der Organtransplantation."
+   }
+  },
+  {
+   "year": 1968,
+   "md": "12-23",
+   "title": {
+    "it": "Liberati i marinai della USS Pueblo",
+    "en": "The USS Pueblo crew is freed",
+    "es": "Liberan a la tripulación del USS Pueblo",
+    "fr": "Libération de l’équipage de l’USS Pueblo",
+    "de": "Die Besatzung der USS Pueblo kommt frei"
+   },
+   "text": {
+    "it": "La Corea del Nord rilascia i 82 membri dell’equipaggio della nave spia americana, catturata undici mesi prima.",
+    "en": "North Korea releases the 82 crew members of the American spy ship, captured eleven months earlier.",
+    "es": "Corea del Norte libera a los 82 miembros de la tripulación del buque espía estadounidense, capturado once meses antes.",
+    "fr": "La Corée du Nord libère les 82 membres d’équipage du navire espion américain, capturé onze mois plus tôt.",
+    "de": "Nordkorea lässt die 82 Besatzungsmitglieder des amerikanischen Spionageschiffs frei, das elf Monate zuvor aufgebracht worden war."
+   }
+  },
+  {
+   "year": 1818,
+   "md": "12-24",
+   "title": {
+    "it": "Il primo «Astro del ciel»",
+    "en": "The first “Silent Night”",
+    "es": "La primera «Noche de paz»",
+    "fr": "Le premier « Douce nuit »",
+    "de": "Das erste „Stille Nacht“"
+   },
+   "text": {
+    "it": "Nella chiesa di San Nicola a Oberndorf, in Austria, viene eseguito per la prima volta il canto natalizio composto da Gruber su testo di Mohr.",
+    "en": "In St Nicholas church in Oberndorf, Austria, the carol composed by Gruber to words by Mohr is performed for the first time.",
+    "es": "En la iglesia de San Nicolás de Oberndorf, en Austria, se interpreta por primera vez el villancico compuesto por Gruber sobre texto de Mohr.",
+    "fr": "Dans l’église Saint-Nicolas d’Oberndorf, en Autriche, est interprété pour la première fois le chant de Noël composé par Gruber sur un texte de Mohr.",
+    "de": "In der St.-Nikolaus-Kirche in Oberndorf in Österreich wird das von Gruber vertonte Weihnachtslied nach einem Text von Mohr erstmals aufgeführt."
+   }
+  },
+  {
+   "year": 1914,
+   "md": "12-24",
+   "title": {
+    "it": "La tregua di Natale",
+    "en": "The Christmas Truce",
+    "es": "La tregua de Navidad",
+    "fr": "La trêve de Noël",
+    "de": "Der Weihnachtsfrieden"
+   },
+   "text": {
+    "it": "Sul fronte occidentale soldati tedeschi e britannici interrompono spontaneamente i combattimenti e si incontrano nella terra di nessuno.",
+    "en": "On the Western Front German and British soldiers spontaneously stop fighting and meet in no man’s land.",
+    "es": "En el frente occidental, soldados alemanes y británicos interrumpen espontáneamente los combates y se encuentran en tierra de nadie.",
+    "fr": "Sur le front de l’Ouest, soldats allemands et britanniques cessent spontanément le combat et se rencontrent dans le no man’s land.",
+    "de": "An der Westfront stellen deutsche und britische Soldaten spontan die Kämpfe ein und treffen sich im Niemandsland."
+   }
+  },
+  {
+   "year": 1968,
+   "md": "12-24",
+   "title": {
+    "it": "La foto «Earthrise»",
+    "en": "The “Earthrise” photograph",
+    "es": "La foto «Earthrise»",
+    "fr": "La photo « Earthrise »",
+    "de": "Das Foto „Earthrise“"
+   },
+   "text": {
+    "it": "Dall’orbita lunare l’astronauta William Anders scatta la celebre immagine della Terra che sorge sopra l’orizzonte della Luna.",
+    "en": "From lunar orbit astronaut William Anders takes the famous image of the Earth rising above the Moon’s horizon.",
+    "es": "Desde la órbita lunar el astronauta William Anders toma la célebre imagen de la Tierra saliendo sobre el horizonte de la Luna.",
+    "fr": "Depuis l’orbite lunaire, l’astronaute William Anders prend la célèbre image de la Terre se levant au-dessus de l’horizon lunaire.",
+    "de": "Aus der Mondumlaufbahn macht Astronaut William Anders das berühmte Bild der über dem Mondhorizont aufgehenden Erde."
+   }
+  },
+  {
    "year": 800,
    "md": "12-25",
    "title": {
@@ -18124,6 +19402,366 @@
     "es": "El 25 de diciembre del 800 en Roma el papa León III corona emperador a Carlomagno: renace un imperio en Occidente.",
     "fr": "Le 25 décembre 800 à Rome, le pape Léon III couronne Charlemagne empereur : un empire renaît en Occident.",
     "de": "Am 25. Dezember 800 krönt Papst Leo III. in Rom Karl den Großen zum Kaiser: Im Westen entsteht wieder ein Kaiserreich."
+   }
+  },
+  {
+   "year": 1989,
+   "md": "12-25",
+   "title": {
+    "it": "Ceaușescu viene giustiziato",
+    "en": "Ceaușescu is executed",
+    "es": "Ceaușescu es ejecutado",
+    "fr": "Ceaușescu est exécuté",
+    "de": "Ceaușescu wird hingerichtet"
+   },
+   "text": {
+    "it": "Nicolae Ceaușescu e sua moglie Elena sono processati e fucilati: la rivoluzione romena pone fine al regime comunista.",
+    "en": "Nicolae Ceaușescu and his wife Elena are tried and shot: the Romanian revolution ends the communist regime.",
+    "es": "Nicolae Ceaușescu y su esposa Elena son juzgados y fusilados: la revolución rumana pone fin al régimen comunista.",
+    "fr": "Nicolae Ceaușescu et son épouse Elena sont jugés et fusillés : la révolution roumaine met fin au régime communiste.",
+    "de": "Nicolae Ceaușescu und seine Frau Elena werden abgeurteilt und erschossen: Die rumänische Revolution beendet das kommunistische Regime."
+   }
+  },
+  {
+   "year": 1991,
+   "md": "12-25",
+   "title": {
+    "it": "Gorbačëv si dimette",
+    "en": "Gorbachev resigns",
+    "es": "Gorbachov dimite",
+    "fr": "Gorbatchev démissionne",
+    "de": "Gorbatschow tritt zurück"
+   },
+   "text": {
+    "it": "Michail Gorbačëv lascia la presidenza dell’Unione Sovietica: la bandiera rossa viene ammainata dal Cremlino.",
+    "en": "Mikhail Gorbachev steps down as president of the Soviet Union: the red flag is lowered over the Kremlin.",
+    "es": "Mijaíl Gorbachov deja la presidencia de la Unión Soviética: la bandera roja es arriada en el Kremlin.",
+    "fr": "Mikhaïl Gorbatchev quitte la présidence de l’Union soviétique : le drapeau rouge est amené au Kremlin.",
+    "de": "Michail Gorbatschow tritt als Präsident der Sowjetunion zurück: Die rote Fahne wird über dem Kreml eingeholt."
+   }
+  },
+  {
+   "year": 1898,
+   "md": "12-26",
+   "title": {
+    "it": "Annunciato il radio",
+    "en": "Radium is announced",
+    "es": "Se anuncia el radio",
+    "fr": "Annonce du radium",
+    "de": "Das Radium wird bekannt gegeben"
+   },
+   "text": {
+    "it": "Marie e Pierre Curie annunciano all’Accademia delle Scienze di Parigi la scoperta di un nuovo, potentissimo elemento radioattivo.",
+    "en": "Marie and Pierre Curie announce to the Paris Academy of Sciences the discovery of a powerful new radioactive element.",
+    "es": "Marie y Pierre Curie anuncian a la Academia de Ciencias de París el descubrimiento de un nuevo y potentísimo elemento radiactivo.",
+    "fr": "Marie et Pierre Curie annoncent à l’Académie des sciences de Paris la découverte d’un nouvel élément radioactif très puissant.",
+    "de": "Marie und Pierre Curie geben der Pariser Akademie der Wissenschaften die Entdeckung eines neuen, äußerst starken radioaktiven Elements bekannt."
+   }
+  },
+  {
+   "year": 1991,
+   "md": "12-26",
+   "title": {
+    "it": "Si scioglie l’Unione Sovietica",
+    "en": "The Soviet Union is dissolved",
+    "es": "Se disuelve la Unión Soviética",
+    "fr": "L’Union soviétique est dissoute",
+    "de": "Die Sowjetunion löst sich auf"
+   },
+   "text": {
+    "it": "Il giorno dopo le dimissioni di Gorbačëv il Soviet delle Repubbliche dichiara che l’URSS ha cessato di esistere.",
+    "en": "The day after Gorbachev’s resignation the Soviet of the Republics declares that the USSR has ceased to exist.",
+    "es": "Un día después de la dimisión de Gorbachov, el Soviet de las Repúblicas declara que la URSS ha dejado de existir.",
+    "fr": "Le lendemain de la démission de Gorbatchev, le Soviet des républiques déclare que l’URSS a cessé d’exister.",
+    "de": "Einen Tag nach Gorbatschows Rücktritt erklärt der Sowjet der Republiken, dass die UdSSR aufgehört hat zu existieren."
+   }
+  },
+  {
+   "year": 2004,
+   "md": "12-26",
+   "title": {
+    "it": "Lo tsunami dell’Oceano Indiano",
+    "en": "The Indian Ocean tsunami",
+    "es": "El tsunami del océano Índico",
+    "fr": "Le tsunami de l’océan Indien",
+    "de": "Der Tsunami im Indischen Ozean"
+   },
+   "text": {
+    "it": "Un sisma di magnitudo 9,1 al largo di Sumatra scatena onde che devastano le coste di quattordici Paesi: oltre 220.000 morti.",
+    "en": "A magnitude 9.1 earthquake off Sumatra triggers waves that devastate the coasts of fourteen countries: over 220,000 dead.",
+    "es": "Un terremoto de magnitud 9,1 frente a Sumatra desata olas que devastan las costas de catorce países: más de 220.000 muertos.",
+    "fr": "Un séisme de magnitude 9,1 au large de Sumatra déclenche des vagues qui dévastent les côtes de quatorze pays : plus de 220 000 morts.",
+    "de": "Ein Erdbeben der Stärke 9,1 vor Sumatra löst Wellen aus, die die Küsten von vierzehn Ländern verwüsten: über 220.000 Tote."
+   }
+  },
+  {
+   "year": 1831,
+   "md": "12-27",
+   "title": {
+    "it": "Il Beagle salpa con Darwin",
+    "en": "The Beagle sails with Darwin",
+    "es": "El Beagle zarpa con Darwin",
+    "fr": "Le Beagle appareille avec Darwin",
+    "de": "Die Beagle sticht mit Darwin in See"
+   },
+   "text": {
+    "it": "Dopo due partenze rinviate, la nave parte da Plymouth per un viaggio di cinque anni: il giovane naturalista Charles Darwin è a bordo.",
+    "en": "After two postponed departures the ship leaves Plymouth for a five-year voyage: the young naturalist Charles Darwin is aboard.",
+    "es": "Tras dos salidas aplazadas, el barco parte de Plymouth para un viaje de cinco años: a bordo va el joven naturalista Charles Darwin.",
+    "fr": "Après deux départs reportés, le navire quitte Plymouth pour un voyage de cinq ans : le jeune naturaliste Charles Darwin est à bord.",
+    "de": "Nach zwei verschobenen Abfahrten verlässt das Schiff Plymouth zu einer fünfjährigen Reise: Der junge Naturforscher Charles Darwin ist an Bord."
+   }
+  },
+  {
+   "year": 1979,
+   "md": "12-27",
+   "title": {
+    "it": "I sovietici a Kabul",
+    "en": "The Soviets in Kabul",
+    "es": "Los soviéticos en Kabul",
+    "fr": "Les Soviétiques à Kaboul",
+    "de": "Die Sowjets in Kabul"
+   },
+   "text": {
+    "it": "Le truppe speciali sovietiche assaltano il palazzo presidenziale e uccidono Hafizullah Amin: inizia la guerra in Afghanistan.",
+    "en": "Soviet special forces storm the presidential palace and kill Hafizullah Amin: the war in Afghanistan begins.",
+    "es": "Las fuerzas especiales soviéticas asaltan el palacio presidencial y matan a Hafizullah Amin: comienza la guerra de Afganistán.",
+    "fr": "Les forces spéciales soviétiques prennent d’assaut le palais présidentiel et tuent Hafizullah Amin : commence la guerre d’Afghanistan.",
+    "de": "Sowjetische Spezialeinheiten stürmen den Präsidentenpalast und töten Hafizullah Amin: Der Afghanistankrieg beginnt."
+   }
+  },
+  {
+   "year": 2007,
+   "md": "12-27",
+   "title": {
+    "it": "Muore Benazir Bhutto",
+    "en": "Benazir Bhutto dies",
+    "es": "Muere Benazir Bhutto",
+    "fr": "Mort de Benazir Bhutto",
+    "de": "Benazir Bhutto stirbt"
+   },
+   "text": {
+    "it": "L’ex primo ministro del Pakistan viene uccisa a Rawalpindi in un attentato al termine di un comizio elettorale.",
+    "en": "The former prime minister of Pakistan is killed in Rawalpindi in an attack at the end of an election rally.",
+    "es": "La ex primera ministra de Pakistán es asesinada en Rawalpindi en un atentado al final de un mitin electoral.",
+    "fr": "L’ancienne Première ministre du Pakistan est tuée à Rawalpindi dans un attentat à la fin d’un meeting électoral.",
+    "de": "Pakistans frühere Premierministerin wird in Rawalpindi bei einem Anschlag am Ende einer Wahlkampfveranstaltung getötet."
+   }
+  },
+  {
+   "year": 1895,
+   "md": "12-28",
+   "title": {
+    "it": "La prima proiezione a pagamento dei Lumière",
+    "en": "The Lumières’ first paid screening",
+    "es": "La primera proyección de pago de los Lumière",
+    "fr": "La première séance payante des Lumière",
+    "de": "Die erste öffentliche Vorführung der Lumières"
+   },
+   "text": {
+    "it": "Nel seminterrato del Grand Café di Parigi i fratelli Lumière presentano il cinematografo a un pubblico pagante: nasce il cinema.",
+    "en": "In the basement of the Grand Café in Paris the Lumière brothers show the cinématographe to a paying audience: cinema is born.",
+    "es": "En el sótano del Grand Café de París los hermanos Lumière presentan el cinematógrafo a un público de pago: nace el cine.",
+    "fr": "Dans le sous-sol du Grand Café à Paris, les frères Lumière présentent le cinématographe à un public payant : le cinéma est né.",
+    "de": "Im Keller des Pariser Grand Café zeigen die Brüder Lumière ihren Kinematographen einem zahlenden Publikum: Das Kino ist geboren."
+   }
+  },
+  {
+   "year": 1908,
+   "md": "12-28",
+   "title": {
+    "it": "Il terremoto di Messina",
+    "en": "The Messina earthquake",
+    "es": "El terremoto de Mesina",
+    "fr": "Le séisme de Messine",
+    "de": "Das Erdbeben von Messina"
+   },
+   "text": {
+    "it": "Alle 5:20 un sisma di magnitudo 7,1 e il successivo maremoto distruggono Messina e Reggio Calabria: decine di migliaia le vittime.",
+    "en": "At 5:20 a.m. a magnitude 7.1 earthquake and the tsunami that follows destroy Messina and Reggio Calabria: tens of thousands die.",
+    "es": "A las 5:20 un terremoto de magnitud 7,1 y el maremoto posterior destruyen Mesina y Reggio Calabria: decenas de miles de víctimas.",
+    "fr": "À 5 h 20, un séisme de magnitude 7,1 suivi d’un raz-de-marée détruit Messine et Reggio de Calabre : des dizaines de milliers de victimes.",
+    "de": "Um 5:20 Uhr zerstören ein Erdbeben der Stärke 7,1 und der folgende Tsunami Messina und Reggio Calabria: Zehntausende sterben."
+   }
+  },
+  {
+   "year": 1973,
+   "md": "12-28",
+   "title": {
+    "it": "La legge sulle specie in pericolo",
+    "en": "The Endangered Species Act",
+    "es": "La Ley de Especies en Peligro",
+    "fr": "La loi sur les espèces en danger",
+    "de": "Das Gesetz zum Schutz gefährdeter Arten"
+   },
+   "text": {
+    "it": "Il presidente Nixon firma l’Endangered Species Act, una delle più incisive leggi americane per proteggere animali e piante a rischio di estinzione.",
+    "en": "President Nixon signs the Endangered Species Act, one of America’s most far-reaching laws to protect animals and plants at risk of extinction.",
+    "es": "El presidente Nixon firma la Ley de Especies en Peligro, una de las leyes estadounidenses más contundentes para proteger animales y plantas en riesgo de extinción.",
+    "fr": "Le président Nixon signe l’Endangered Species Act, l’une des lois américaines les plus ambitieuses pour protéger les animaux et plantes menacés d’extinction.",
+    "de": "Präsident Nixon unterzeichnet den Endangered Species Act, eines der weitreichendsten US-Gesetze zum Schutz vom Aussterben bedrohter Tiere und Pflanzen."
+   }
+  },
+  {
+   "year": 1845,
+   "md": "12-29",
+   "title": {
+    "it": "Il Texas entra negli Stati Uniti",
+    "en": "Texas joins the United States",
+    "es": "Texas entra en Estados Unidos",
+    "fr": "Le Texas rejoint les États-Unis",
+    "de": "Texas tritt den USA bei"
+   },
+   "text": {
+    "it": "Dopo nove anni da repubblica indipendente il Texas diventa il ventottesimo Stato dell’Unione, preludio alla guerra col Messico.",
+    "en": "After nine years as an independent republic Texas becomes the 28th state of the Union, a prelude to war with Mexico.",
+    "es": "Tras nueve años como república independiente, Texas se convierte en el estado número 28 de la Unión, preludio de la guerra con México.",
+    "fr": "Après neuf ans comme république indépendante, le Texas devient le 28e État de l’Union, prélude à la guerre avec le Mexique.",
+    "de": "Nach neun Jahren als unabhängige Republik wird Texas der 28. Bundesstaat der Union, ein Vorspiel zum Krieg mit Mexiko."
+   }
+  },
+  {
+   "year": 1937,
+   "md": "12-29",
+   "title": {
+    "it": "Entra in vigore la Costituzione irlandese",
+    "en": "The Irish Constitution takes effect",
+    "es": "Entra en vigor la Constitución irlandesa",
+    "fr": "Entrée en vigueur de la Constitution irlandaise",
+    "de": "Die irische Verfassung tritt in Kraft"
+   },
+   "text": {
+    "it": "Approvata per referendum, la nuova Costituzione sostituisce quella dello Stato Libero e dà al Paese il nome di Irlanda (Éire).",
+    "en": "Approved by referendum, the new constitution replaces that of the Free State and gives the country the name Ireland (Éire).",
+    "es": "Aprobada por referéndum, la nueva Constitución sustituye a la del Estado Libre y da al país el nombre de Irlanda (Éire).",
+    "fr": "Approuvée par référendum, la nouvelle Constitution remplace celle de l’État libre et donne au pays le nom d’Irlande (Éire).",
+    "de": "Per Volksabstimmung angenommen, ersetzt die neue Verfassung die des Freistaats und gibt dem Land den Namen Irland (Éire)."
+   }
+  },
+  {
+   "year": 1996,
+   "md": "12-29",
+   "title": {
+    "it": "La pace in Guatemala",
+    "en": "Peace in Guatemala",
+    "es": "La paz en Guatemala",
+    "fr": "La paix au Guatemala",
+    "de": "Frieden in Guatemala"
+   },
+   "text": {
+    "it": "Governo e guerriglia firmano gli accordi che chiudono trentasei anni di guerra civile, la più lunga dell’America centrale.",
+    "en": "The government and the guerrillas sign the accords ending thirty-six years of civil war, the longest in Central America.",
+    "es": "Gobierno y guerrilla firman los acuerdos que ponen fin a treinta y seis años de guerra civil, la más larga de Centroamérica.",
+    "fr": "Le gouvernement et la guérilla signent les accords qui mettent fin à trente-six ans de guerre civile, la plus longue d’Amérique centrale.",
+    "de": "Regierung und Guerilla unterzeichnen die Abkommen, die 36 Jahre Bürgerkrieg beenden, den längsten in Mittelamerika."
+   }
+  },
+  {
+   "year": 1903,
+   "md": "12-30",
+   "title": {
+    "it": "L’incendio dell’Iroquois Theatre",
+    "en": "The Iroquois Theatre fire",
+    "es": "El incendio del Iroquois Theatre",
+    "fr": "L’incendie de l’Iroquois Theatre",
+    "de": "Der Brand des Iroquois Theatre"
+   },
+   "text": {
+    "it": "A Chicago un incendio durante uno spettacolo uccide oltre seicento persone: la tragedia porta a nuove norme antincendio per i teatri.",
+    "en": "In Chicago a fire during a performance kills over six hundred people: the tragedy leads to new fire codes for theatres.",
+    "es": "En Chicago un incendio durante una función mata a más de seiscientas personas: la tragedia lleva a nuevas normas contra incendios en los teatros.",
+    "fr": "À Chicago, un incendie pendant un spectacle fait plus de six cents morts : la tragédie conduit à de nouvelles normes anti-incendie pour les théâtres.",
+    "de": "In Chicago tötet ein Feuer während einer Vorstellung über sechshundert Menschen: Die Tragödie führt zu neuen Brandschutzvorschriften für Theater."
+   }
+  },
+  {
+   "year": 1922,
+   "md": "12-30",
+   "title": {
+    "it": "Nasce l’Unione Sovietica",
+    "en": "The Soviet Union is founded",
+    "es": "Nace la Unión Soviética",
+    "fr": "Naissance de l’Union soviétique",
+    "de": "Die Sowjetunion wird gegründet"
+   },
+   "text": {
+    "it": "Russia, Ucraina, Bielorussia e Transcaucasia firmano il trattato che crea l’URSS, destinata a durare quasi settant’anni.",
+    "en": "Russia, Ukraine, Belarus and Transcaucasia sign the treaty creating the USSR, which will last almost seventy years.",
+    "es": "Rusia, Ucrania, Bielorrusia y Transcaucasia firman el tratado que crea la URSS, destinada a durar casi setenta años.",
+    "fr": "La Russie, l’Ukraine, la Biélorussie et la Transcaucasie signent le traité qui crée l’URSS, appelée à durer près de soixante-dix ans.",
+    "de": "Russland, die Ukraine, Weißrussland und Transkaukasien unterzeichnen den Vertrag zur Gründung der UdSSR, die fast siebzig Jahre bestehen wird."
+   }
+  },
+  {
+   "year": 2006,
+   "md": "12-30",
+   "title": {
+    "it": "Saddam Hussein è giustiziato",
+    "en": "Saddam Hussein is executed",
+    "es": "Sadam Huseín es ejecutado",
+    "fr": "Saddam Hussein est exécuté",
+    "de": "Saddam Hussein wird hingerichtet"
+   },
+   "text": {
+    "it": "L’ex presidente iracheno viene impiccato a Baghdad dopo la condanna a morte per crimini contro l’umanità.",
+    "en": "The former Iraqi president is hanged in Baghdad after being sentenced to death for crimes against humanity.",
+    "es": "El expresidente iraquí es ahorcado en Bagdad tras ser condenado a muerte por crímenes contra la humanidad.",
+    "fr": "L’ancien président irakien est pendu à Bagdad après sa condamnation à mort pour crimes contre l’humanité.",
+    "de": "Der frühere irakische Präsident wird in Bagdad gehängt, nachdem er wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt worden war."
+   }
+  },
+  {
+   "year": 1600,
+   "md": "12-31",
+   "title": {
+    "it": "Nasce la Compagnia delle Indie orientali",
+    "en": "The East India Company is chartered",
+    "es": "Nace la Compañía de las Indias Orientales",
+    "fr": "Naissance de la Compagnie des Indes orientales",
+    "de": "Die Ostindien-Kompanie wird gegründet"
+   },
+   "text": {
+    "it": "La regina Elisabetta I concede la carta reale a una compagnia di mercanti londinesi: diventerà la più potente società commerciale del mondo.",
+    "en": "Queen Elizabeth I grants a royal charter to a company of London merchants: it will become the most powerful trading company in the world.",
+    "es": "La reina Isabel I concede la carta real a una compañía de mercaderes londinenses: se convertirá en la compañía comercial más poderosa del mundo.",
+    "fr": "La reine Élisabeth Ire accorde une charte royale à une compagnie de marchands londoniens : elle deviendra la compagnie commerciale la plus puissante du monde.",
+    "de": "Königin Elisabeth I. erteilt einer Gesellschaft Londoner Kaufleute den königlichen Freibrief: Sie wird zur mächtigsten Handelsgesellschaft der Welt."
+   }
+  },
+  {
+   "year": 1879,
+   "md": "12-31",
+   "title": {
+    "it": "La luce elettrica a Menlo Park",
+    "en": "Electric light at Menlo Park",
+    "es": "La luz eléctrica en Menlo Park",
+    "fr": "La lumière électrique à Menlo Park",
+    "de": "Elektrisches Licht in Menlo Park"
+   },
+   "text": {
+    "it": "Thomas Edison illumina con lampade a incandescenza il suo laboratorio del New Jersey davanti a una folla di visitatori.",
+    "en": "Thomas Edison lights his New Jersey laboratory with incandescent lamps before a crowd of visitors.",
+    "es": "Thomas Edison ilumina con lámparas incandescentes su laboratorio de Nueva Jersey ante una multitud de visitantes.",
+    "fr": "Thomas Edison éclaire de lampes à incandescence son laboratoire du New Jersey devant une foule de visiteurs.",
+    "de": "Thomas Edison beleuchtet sein Labor in New Jersey vor einer Menge von Besuchern mit Glühlampen."
+   }
+  },
+  {
+   "year": 1999,
+   "md": "12-31",
+   "title": {
+    "it": "Il Canale di Panama passa a Panama",
+    "en": "The Panama Canal passes to Panama",
+    "es": "El canal de Panamá pasa a Panamá",
+    "fr": "Le canal de Panama passe au Panama",
+    "de": "Der Panamakanal geht an Panama"
+   },
+   "text": {
+    "it": "In base ai trattati del 1977 gli Stati Uniti restituiscono il controllo della via d’acqua al Paese in cui si trova.",
+    "en": "Under the treaties of 1977 the United States hands control of the waterway back to the country where it lies.",
+    "es": "En virtud de los tratados de 1977, Estados Unidos devuelve el control de la vía fluvial al país en el que se encuentra.",
+    "fr": "En vertu des traités de 1977, les États-Unis rendent le contrôle de la voie d’eau au pays où elle se trouve.",
+    "de": "Gemäß den Verträgen von 1977 geben die USA die Kontrolle über die Wasserstraße an das Land zurück, in dem sie liegt."
    }
   }
  ],
