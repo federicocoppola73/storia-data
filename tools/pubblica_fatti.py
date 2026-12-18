@@ -4,7 +4,7 @@
 Le app scaricano questi file all'avvio: per aggiungere fatti non serve una nuova versione negli store.
 
   fatti/mano.json   i fatti scritti a mano: {"hand": [...], "daily": [...]}  (si modifica a mano o con Claude)
-  oggi.json         i fatti automatici per ogni giorno (creato da genera_oggi.py); se manca si usano solo quelli a mano
+  fatti/oggi.json   (oppure oggi.json) i fatti automatici per ogni giorno (creato da genera_oggi.py); se manca si usano solo quelli a mano
 
 Uso:  python tools/pubblica_fatti.py            poi: git add -A && git commit && git push
       python tools/pubblica_fatti.py --selftest
@@ -80,7 +80,8 @@ def main():
     if a.selftest:
         return selftest()
     mano = json.load(open(os.path.join('fatti', 'mano.json'), encoding='utf-8'))
-    auto = json.load(open('oggi.json', encoding='utf-8')) if os.path.exists('oggi.json') else {}
+    percorso = next((p for p in (os.path.join('fatti', 'oggi.json'), 'oggi.json') if os.path.exists(p)), None)
+    auto = json.load(open(percorso, encoding='utf-8')) if percorso else {}
     errori = controlla(mano, auto)
     if errori:
         print('Da correggere prima di pubblicare:')
