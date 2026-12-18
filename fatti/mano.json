@@ -2287,6 +2287,24 @@
    }
   },
   {
+   "year": 1809,
+   "md": "02-12",
+   "title": {
+    "it": "Nasce Abraham Lincoln",
+    "en": "Abraham Lincoln is born",
+    "es": "Nace Abraham Lincoln",
+    "fr": "Naissance d’Abraham Lincoln",
+    "de": "Abraham Lincoln wird geboren"
+   },
+   "text": {
+    "it": "Il futuro presidente che guiderà gli Stati Uniti nella guerra civile nasce in una capanna del Kentucky.",
+    "en": "The future president who will lead the United States through the Civil War is born in a Kentucky log cabin.",
+    "es": "El futuro presidente que guiará a Estados Unidos en la guerra civil nace en una cabaña de Kentucky.",
+    "fr": "Le futur président qui conduira les États-Unis durant la guerre de Sécession naît dans une cabane du Kentucky.",
+    "de": "Der spätere Präsident, der die USA durch den Bürgerkrieg führen wird, wird in einer Blockhütte in Kentucky geboren."
+   }
+  },
+  {
    "year": 1912,
    "md": "02-12",
    "title": {
@@ -3223,6 +3241,762 @@
    }
   },
   {
+   "year": 1815,
+   "md": "03-01",
+   "title": {
+    "it": "Napoleone sbarca in Francia",
+    "en": "Napoleon lands in France",
+    "es": "Napoleón desembarca en Francia",
+    "fr": "Napoléon débarque en France",
+    "de": "Napoleon landet in Frankreich"
+   },
+   "text": {
+    "it": "Fuggito dall’Elba, sbarca a Golfe-Juan con un migliaio di uomini: iniziano i Cento giorni.",
+    "en": "Escaped from Elba, he lands at Golfe-Juan with about a thousand men: the Hundred Days begin.",
+    "es": "Evadido de Elba, desembarca en Golfe-Juan con unos mil hombres: comienzan los Cien Días.",
+    "fr": "Évadé de l’île d’Elbe, il débarque à Golfe-Juan avec un millier d’hommes : les Cent-Jours commencent.",
+    "de": "Von Elba geflohen, landet er mit rund tausend Mann in Golfe-Juan: Die Hundert Tage beginnen."
+   }
+  },
+  {
+   "year": 1872,
+   "md": "03-01",
+   "title": {
+    "it": "Nasce Yellowstone",
+    "en": "Yellowstone is established",
+    "es": "Nace Yellowstone",
+    "fr": "Création de Yellowstone",
+    "de": "Yellowstone wird gegründet"
+   },
+   "text": {
+    "it": "Il presidente Grant firma la legge che istituisce il primo parco nazionale del mondo.",
+    "en": "President Grant signs the law creating the world’s first national park.",
+    "es": "El presidente Grant firma la ley que crea el primer parque nacional del mundo.",
+    "fr": "Le président Grant signe la loi qui crée le premier parc national du monde.",
+    "de": "Präsident Grant unterzeichnet das Gesetz, das den ersten Nationalpark der Welt schafft."
+   }
+  },
+  {
+   "year": 1919,
+   "md": "03-01",
+   "title": {
+    "it": "Il Movimento del Primo Marzo",
+    "en": "The March 1st Movement",
+    "es": "El Movimiento del Primero de Marzo",
+    "fr": "Le Mouvement du 1er mars",
+    "de": "Die Märzbewegung"
+   },
+   "text": {
+    "it": "In Corea una grande mobilitazione popolare pacifica rivendica l’indipendenza dal dominio giapponese.",
+    "en": "In Korea a great peaceful popular mobilization demands independence from Japanese rule.",
+    "es": "En Corea una gran movilización popular pacífica reclama la independencia del dominio japonés.",
+    "fr": "En Corée, une grande mobilisation populaire pacifique réclame l’indépendance face à la domination japonaise.",
+    "de": "In Korea fordert eine große friedliche Volksbewegung die Unabhängigkeit von der japanischen Herrschaft."
+   }
+  },
+  {
+   "year": 1836,
+   "md": "03-02",
+   "title": {
+    "it": "Il Texas dichiara l’indipendenza",
+    "en": "Texas declares independence",
+    "es": "Texas declara su independencia",
+    "fr": "Le Texas déclare son indépendance",
+    "de": "Texas erklärt seine Unabhängigkeit"
+   },
+   "text": {
+    "it": "I delegati texani proclamano la separazione dal Messico e fondano la Repubblica del Texas.",
+    "en": "Texan delegates proclaim separation from Mexico and found the Republic of Texas.",
+    "es": "Los delegados texanos proclaman la separación de México y fundan la República de Texas.",
+    "fr": "Les délégués texans proclament la séparation d’avec le Mexique et fondent la République du Texas.",
+    "de": "Texanische Delegierte erklären die Trennung von Mexiko und gründen die Republik Texas."
+   }
+  },
+  {
+   "year": 1904,
+   "md": "03-02",
+   "title": {
+    "it": "Nasce Dr. Seuss",
+    "en": "Dr. Seuss is born",
+    "es": "Nace Dr. Seuss",
+    "fr": "Naissance de Dr. Seuss",
+    "de": "Dr. Seuss wird geboren"
+   },
+   "text": {
+    "it": "L’autore e illustratore americano di Il gatto con il cappello, all’anagrafe Theodor Geisel, nasce a Springfield.",
+    "en": "The American author and illustrator of The Cat in the Hat, born Theodor Geisel, is born in Springfield.",
+    "es": "El autor e ilustrador estadounidense de El gato en el sombrero, de nombre Theodor Geisel, nace en Springfield.",
+    "fr": "L’auteur et illustrateur américain du Chat chapeauté, de son vrai nom Theodor Geisel, naît à Springfield.",
+    "de": "Der amerikanische Autor und Illustrator von Der Kater mit Hut, mit bürgerlichem Namen Theodor Geisel, wird in Springfield geboren."
+   }
+  },
+  {
+   "year": 1933,
+   "md": "03-02",
+   "title": {
+    "it": "Debutta «King Kong»",
+    "en": "King Kong premieres",
+    "es": "Se estrena «King Kong»",
+    "fr": "Sortie de « King Kong »",
+    "de": "„King Kong“ feiert Premiere"
+   },
+   "text": {
+    "it": "A New York esce il film con il gorilla gigante che segna una svolta negli effetti speciali.",
+    "en": "In New York the film with the giant gorilla opens, a milestone in special effects.",
+    "es": "En Nueva York se estrena la película del gorila gigante, un hito en los efectos especiales.",
+    "fr": "À New York sort le film du gorille géant, jalon des effets spéciaux.",
+    "de": "In New York startet der Film mit dem Riesengorilla, ein Meilenstein der Spezialeffekte."
+   }
+  },
+  {
+   "year": 1847,
+   "md": "03-03",
+   "title": {
+    "it": "Nasce Alexander Graham Bell",
+    "en": "Alexander Graham Bell is born",
+    "es": "Nace Alexander Graham Bell",
+    "fr": "Naissance d’Alexander Graham Bell",
+    "de": "Alexander Graham Bell wird geboren"
+   },
+   "text": {
+    "it": "L’inventore scozzese, che brevetterà il telefono, nasce a Edimburgo.",
+    "en": "The Scottish inventor, who will patent the telephone, is born in Edinburgh.",
+    "es": "El inventor escocés, que patentará el teléfono, nace en Edimburgo.",
+    "fr": "L’inventeur écossais, qui brevètera le téléphone, naît à Édimbourg.",
+    "de": "Der schottische Erfinder, der das Telefon patentieren wird, wird in Edinburgh geboren."
+   }
+  },
+  {
+   "year": 1875,
+   "md": "03-03",
+   "title": {
+    "it": "Debutta «Carmen»",
+    "en": "Carmen premieres",
+    "es": "Se estrena «Carmen»",
+    "fr": "Création de « Carmen »",
+    "de": "Uraufführung von „Carmen“"
+   },
+   "text": {
+    "it": "All’Opéra-Comique di Parigi va in scena l’opera di Bizet, inizialmente accolta con freddezza.",
+    "en": "At the Opéra-Comique in Paris Bizet’s opera is staged, at first received coolly.",
+    "es": "En la Opéra-Comique de París se estrena la ópera de Bizet, recibida al principio con frialdad.",
+    "fr": "À l’Opéra-Comique de Paris est donné l’opéra de Bizet, d’abord accueilli avec froideur.",
+    "de": "An der Pariser Opéra-Comique wird Bizets Oper uraufgeführt, anfangs kühl aufgenommen."
+   }
+  },
+  {
+   "year": 1913,
+   "md": "03-03",
+   "title": {
+    "it": "Il corteo per il voto alle donne",
+    "en": "Women’s suffrage parade",
+    "es": "El desfile por el voto femenino",
+    "fr": "Le défilé pour le droit de vote des femmes",
+    "de": "Der Frauenwahlrechtsmarsch"
+   },
+   "text": {
+    "it": "A Washington migliaia di donne sfilano per chiedere il suffragio, il giorno prima dell’insediamento di Wilson.",
+    "en": "In Washington thousands of women march to demand suffrage, the day before Wilson’s inauguration.",
+    "es": "En Washington miles de mujeres desfilan para exigir el sufragio, el día antes de la investidura de Wilson.",
+    "fr": "À Washington, des milliers de femmes défilent pour réclamer le suffrage, la veille de l’investiture de Wilson.",
+    "de": "In Washington ziehen Tausende Frauen für das Wahlrecht durch die Stadt, am Tag vor Wilsons Amtseinführung."
+   }
+  },
+  {
+   "year": 1678,
+   "md": "03-04",
+   "title": {
+    "it": "Nasce Antonio Vivaldi",
+    "en": "Antonio Vivaldi is born",
+    "es": "Nace Antonio Vivaldi",
+    "fr": "Naissance d’Antonio Vivaldi",
+    "de": "Antonio Vivaldi wird geboren"
+   },
+   "text": {
+    "it": "Il compositore e violinista veneziano delle Quattro stagioni nasce a Venezia.",
+    "en": "The Venetian composer and violinist of The Four Seasons is born in Venice.",
+    "es": "El compositor y violinista veneciano de Las cuatro estaciones nace en Venecia.",
+    "fr": "Le compositeur et violoniste vénitien des Quatre Saisons naît à Venise.",
+    "de": "Der venezianische Komponist und Geiger der Vier Jahreszeiten wird in Venedig geboren."
+   }
+  },
+  {
+   "year": 1789,
+   "md": "03-04",
+   "title": {
+    "it": "Si riunisce il primo Congresso USA",
+    "en": "The first US Congress convenes",
+    "es": "Se reúne el primer Congreso de EE. UU.",
+    "fr": "Le premier Congrès américain se réunit",
+    "de": "Der erste US-Kongress tritt zusammen"
+   },
+   "text": {
+    "it": "A New York inizia l’attività del primo Congresso previsto dalla nuova Costituzione.",
+    "en": "In New York the first Congress under the new Constitution begins its work.",
+    "es": "En Nueva York comienza su actividad el primer Congreso previsto por la nueva Constitución.",
+    "fr": "À New York, le premier Congrès prévu par la nouvelle Constitution commence ses travaux.",
+    "de": "In New York nimmt der erste Kongress unter der neuen Verfassung seine Arbeit auf."
+   }
+  },
+  {
+   "year": 1861,
+   "md": "03-04",
+   "title": {
+    "it": "Lincoln giura come presidente",
+    "en": "Lincoln is inaugurated",
+    "es": "Lincoln jura como presidente",
+    "fr": "Lincoln prête serment",
+    "de": "Lincoln wird vereidigt"
+   },
+   "text": {
+    "it": "Abraham Lincoln assume la presidenza alla vigilia della guerra civile, con sette Stati già separati.",
+    "en": "Abraham Lincoln takes office on the eve of the Civil War, with seven states already seceded.",
+    "es": "Abraham Lincoln asume la presidencia en vísperas de la guerra civil, con siete estados ya separados.",
+    "fr": "Abraham Lincoln prend ses fonctions à la veille de la guerre de Sécession, avec sept États déjà sécessionnistes.",
+    "de": "Abraham Lincoln tritt sein Amt am Vorabend des Bürgerkriegs an, sieben Staaten haben sich bereits abgespalten."
+   }
+  },
+  {
+   "year": 1770,
+   "md": "03-05",
+   "title": {
+    "it": "Il massacro di Boston",
+    "en": "The Boston Massacre",
+    "es": "La masacre de Boston",
+    "fr": "Le massacre de Boston",
+    "de": "Das Boston-Massaker"
+   },
+   "text": {
+    "it": "I soldati britannici sparano su una folla di coloni e ne uccidono cinque: la tensione verso la rivoluzione cresce.",
+    "en": "British soldiers fire on a crowd of colonists and kill five: tension toward revolution grows.",
+    "es": "Los soldados británicos disparan contra una multitud de colonos y matan a cinco: crece la tensión hacia la revolución.",
+    "fr": "Des soldats britanniques tirent sur une foule de colons et en tuent cinq : la tension vers la révolution monte.",
+    "de": "Britische Soldaten schießen auf eine Menge von Siedlern und töten fünf: Die Spannung vor der Revolution wächst."
+   }
+  },
+  {
+   "year": 1946,
+   "md": "03-05",
+   "title": {
+    "it": "La «cortina di ferro» di Churchill",
+    "en": "Churchill’s “Iron Curtain” speech",
+    "es": "El discurso de la «cortina de hierro»",
+    "fr": "Le discours du « rideau de fer »",
+    "de": "Churchills „Eiserner Vorhang“"
+   },
+   "text": {
+    "it": "A Fulton, nel Missouri, Churchill denuncia la divisione dell’Europa da una «cortina di ferro».",
+    "en": "At Fulton, Missouri, Churchill denounces Europe’s division by an “iron curtain”.",
+    "es": "En Fulton, Misuri, Churchill denuncia la división de Europa por un «telón de acero».",
+    "fr": "À Fulton, dans le Missouri, Churchill dénonce la division de l’Europe par un « rideau de fer ».",
+    "de": "In Fulton, Missouri, prangert Churchill die Teilung Europas durch einen „Eisernen Vorhang“ an."
+   }
+  },
+  {
+   "year": 1953,
+   "md": "03-05",
+   "title": {
+    "it": "Muore Iosif Stalin",
+    "en": "Iosif Stalin dies",
+    "es": "Muere Iosif Stalin",
+    "fr": "Mort d’Iosif Stalin",
+    "de": "Iosif Stalin stirbt"
+   },
+   "text": {
+    "it": "Il dittatore sovietico muore a Mosca dopo quasi trent’anni di potere assoluto.",
+    "en": "The Soviet dictator dies in Moscow after nearly thirty years of absolute power.",
+    "es": "El dictador soviético muere en Moscú tras casi treinta años de poder absoluto.",
+    "fr": "Le dictateur soviétique meurt à Moscou après près de trente ans de pouvoir absolu.",
+    "de": "Der sowjetische Diktator stirbt in Moskau nach fast dreißig Jahren uneingeschränkter Macht."
+   }
+  },
+  {
+   "year": 1836,
+   "md": "03-06",
+   "title": {
+    "it": "Cade Alamo",
+    "en": "The Alamo falls",
+    "es": "Cae El Álamo",
+    "fr": "Chute de Fort Alamo",
+    "de": "Alamo fällt"
+   },
+   "text": {
+    "it": "Dopo tredici giorni di assedio le truppe messicane conquistano la missione; muoiono Davy Crockett e Jim Bowie.",
+    "en": "After thirteen days of siege Mexican troops take the mission; Davy Crockett and Jim Bowie die.",
+    "es": "Tras trece días de asedio las tropas mexicanas toman la misión; mueren Davy Crockett y Jim Bowie.",
+    "fr": "Après treize jours de siège, les troupes mexicaines prennent la mission ; Davy Crockett et Jim Bowie meurent.",
+    "de": "Nach dreizehn Tagen Belagerung nehmen mexikanische Truppen die Mission ein; Davy Crockett und Jim Bowie fallen."
+   }
+  },
+  {
+   "year": 1899,
+   "md": "03-06",
+   "title": {
+    "it": "Bayer registra l’Aspirina",
+    "en": "Bayer registers Aspirin",
+    "es": "Bayer registra la Aspirina",
+    "fr": "Bayer dépose Aspirine",
+    "de": "Bayer meldet Aspirin an"
+   },
+   "text": {
+    "it": "In Germania viene registrato il marchio Aspirin per il farmaco a base di acido acetilsalicilico.",
+    "en": "In Germany the Aspirin trademark is registered for the acetylsalicylic acid drug.",
+    "es": "En Alemania se registra la marca Aspirin para el fármaco de ácido acetilsalicílico.",
+    "fr": "En Allemagne est déposée la marque Aspirin pour le médicament à base d’acide acétylsalicylique.",
+    "de": "In Deutschland wird die Marke Aspirin für das Medikament mit Acetylsalicylsäure eingetragen."
+   }
+  },
+  {
+   "year": 1957,
+   "md": "03-06",
+   "title": {
+    "it": "Il Ghana è indipendente",
+    "en": "Ghana becomes independent",
+    "es": "Ghana se independiza",
+    "fr": "Le Ghana devient indépendant",
+    "de": "Ghana wird unabhängig"
+   },
+   "text": {
+    "it": "Guidato da Kwame Nkrumah, è il primo Paese dell’Africa subsahariana a ottenere l’indipendenza dal dominio coloniale.",
+    "en": "Led by Kwame Nkrumah, it is the first sub-Saharan African country to win independence from colonial rule.",
+    "es": "Dirigido por Kwame Nkrumah, es el primer país del África subsahariana en lograr la independencia del dominio colonial.",
+    "fr": "Dirigé par Kwame Nkrumah, c’est le premier pays d’Afrique subsaharienne à obtenir son indépendance coloniale.",
+    "de": "Unter Kwame Nkrumah wird es das erste Land Subsahara-Afrikas, das sich von der Kolonialherrschaft befreit."
+   }
+  },
+  {
+   "year": 1876,
+   "md": "03-07",
+   "title": {
+    "it": "Brevetto del telefono",
+    "en": "The telephone patent",
+    "es": "La patente del teléfono",
+    "fr": "Le brevet du téléphone",
+    "de": "Das Telefonpatent"
+   },
+   "text": {
+    "it": "Alexander Graham Bell ottiene il brevetto americano per la trasmissione della voce con segnali elettrici.",
+    "en": "Alexander Graham Bell is granted the US patent for transmitting speech by electrical signals.",
+    "es": "Alexander Graham Bell obtiene la patente estadounidense para transmitir la voz mediante señales eléctricas.",
+    "fr": "Alexander Graham Bell obtient le brevet américain pour la transmission de la voix par signaux électriques.",
+    "de": "Alexander Graham Bell erhält das US-Patent für die Übertragung von Sprache durch elektrische Signale."
+   }
+  },
+  {
+   "year": 1936,
+   "md": "03-07",
+   "title": {
+    "it": "La Germania rimilitarizza la Renania",
+    "en": "Germany remilitarizes the Rhineland",
+    "es": "Alemania remilitariza Renania",
+    "fr": "L’Allemagne remilitarise la Rhénanie",
+    "de": "Deutschland remilitarisiert das Rheinland"
+   },
+   "text": {
+    "it": "Hitler manda truppe nella zona smilitarizzata, violando Versailles e Locarno: nessuno reagisce.",
+    "en": "Hitler sends troops into the demilitarized zone, breaking Versailles and Locarno: nobody reacts.",
+    "es": "Hitler envía tropas a la zona desmilitarizada, violando Versalles y Locarno: nadie reacciona.",
+    "fr": "Hitler envoie des troupes dans la zone démilitarisée, violant Versailles et Locarno : personne ne réagit.",
+    "de": "Hitler schickt Truppen in die entmilitarisierte Zone und verletzt Versailles und Locarno: Niemand reagiert."
+   }
+  },
+  {
+   "year": 1965,
+   "md": "03-07",
+   "title": {
+    "it": "La domenica di sangue a Selma",
+    "en": "Bloody Sunday in Selma",
+    "es": "El Domingo Sangriento de Selma",
+    "fr": "Le Dimanche sanglant de Selma",
+    "de": "Der Blutige Sonntag von Selma"
+   },
+   "text": {
+    "it": "In Alabama la polizia carica con violenza i manifestanti per i diritti civili sul ponte Edmund Pettus.",
+    "en": "In Alabama police violently attack civil rights marchers on the Edmund Pettus Bridge.",
+    "es": "En Alabama la policía carga con violencia contra los manifestantes por los derechos civiles en el puente Edmund Pettus.",
+    "fr": "En Alabama, la police charge violemment les manifestants pour les droits civiques sur le pont Edmund Pettus.",
+    "de": "In Alabama gehen Polizisten auf der Edmund-Pettus-Brücke brutal gegen Bürgerrechtsmarschierer vor."
+   }
+  },
+  {
+   "year": 1917,
+   "md": "03-08",
+   "title": {
+    "it": "Inizia la Rivoluzione di febbraio",
+    "en": "The February Revolution begins",
+    "es": "Comienza la Revolución de Febrero",
+    "fr": "Début de la révolution de Février",
+    "de": "Beginn der Februarrevolution"
+   },
+   "text": {
+    "it": "A Pietrogrado donne e operai scendono in piazza contro la fame e la guerra: crollerà lo zarismo (23 febbraio nel calendario giuliano).",
+    "en": "In Petrograd women and workers take to the streets against hunger and war: tsarism will fall (23 February in the Julian calendar).",
+    "es": "En Petrogrado mujeres y obreros salen a la calle contra el hambre y la guerra: caerá el zarismo (23 de febrero en el calendario juliano).",
+    "fr": "À Petrograd, femmes et ouvriers descendent dans la rue contre la faim et la guerre : le tsarisme tombera (23 février dans le calendrier julien).",
+    "de": "In Petrograd gehen Frauen und Arbeiter gegen Hunger und Krieg auf die Straße: Der Zarismus wird fallen (23. Februar nach julianischem Kalender)."
+   }
+  },
+  {
+   "year": 1942,
+   "md": "03-08",
+   "title": {
+    "it": "Il Giappone occupa Rangoon",
+    "en": "Japan takes Rangoon",
+    "es": "Japón ocupa Rangún",
+    "fr": "Le Japon occupe Rangoun",
+    "de": "Japan besetzt Rangun"
+   },
+   "text": {
+    "it": "La capitale birmana cade in mano giapponese, aprendo la strada all’invasione dell’intera Birmania.",
+    "en": "The Burmese capital falls to the Japanese, opening the way to the conquest of all Burma.",
+    "es": "La capital birmana cae en manos japonesas, abriendo el camino a la conquista de toda Birmania.",
+    "fr": "La capitale birmane tombe aux mains des Japonais, ouvrant la voie à la conquête de toute la Birmanie.",
+    "de": "Die birmanische Hauptstadt fällt an Japan und öffnet den Weg zur Eroberung ganz Birmas."
+   }
+  },
+  {
+   "year": 1971,
+   "md": "03-08",
+   "title": {
+    "it": "Ali contro Frazier",
+    "en": "Ali vs. Frazier",
+    "es": "Ali contra Frazier",
+    "fr": "Ali contre Frazier",
+    "de": "Ali gegen Frazier"
+   },
+   "text": {
+    "it": "Al Madison Square Garden va in scena il «Combattimento del secolo»: vince Joe Frazier ai punti.",
+    "en": "At Madison Square Garden the “Fight of the Century” takes place: Joe Frazier wins on points.",
+    "es": "En el Madison Square Garden se disputa el «Combate del Siglo»: Joe Frazier gana por puntos.",
+    "fr": "Au Madison Square Garden se déroule le « Combat du siècle » : Joe Frazier gagne aux points.",
+    "de": "Im Madison Square Garden steigt der „Kampf des Jahrhunderts“: Joe Frazier gewinnt nach Punkten."
+   }
+  },
+  {
+   "year": 1796,
+   "md": "03-09",
+   "title": {
+    "it": "Napoleone sposa Giuseppina",
+    "en": "Napoleon marries Joséphine",
+    "es": "Napoleón se casa con Josefina",
+    "fr": "Napoléon épouse Joséphine",
+    "de": "Napoleon heiratet Joséphine"
+   },
+   "text": {
+    "it": "Il giovane generale sposa la vedova Joséphine de Beauharnais, pochi giorni prima di partire per la campagna d’Italia.",
+    "en": "The young general marries the widow Joséphine de Beauharnais, days before leaving for the Italian campaign.",
+    "es": "El joven general se casa con la viuda Joséphine de Beauharnais, pocos días antes de partir hacia la campaña de Italia.",
+    "fr": "Le jeune général épouse la veuve Joséphine de Beauharnais, quelques jours avant de partir pour la campagne d’Italie.",
+    "de": "Der junge General heiratet die Witwe Joséphine de Beauharnais, wenige Tage vor dem Aufbruch zum Italienfeldzug."
+   }
+  },
+  {
+   "year": 1916,
+   "md": "03-09",
+   "title": {
+    "it": "Pancho Villa attacca Columbus",
+    "en": "Pancho Villa raids Columbus",
+    "es": "Pancho Villa ataca Columbus",
+    "fr": "Pancho Villa attaque Columbus",
+    "de": "Pancho Villa überfällt Columbus"
+   },
+   "text": {
+    "it": "I rivoluzionari messicani attaccano una cittadina del Nuovo Messico: gli USA rispondono con una spedizione punitiva.",
+    "en": "Mexican revolutionaries raid a New Mexico town: the US responds with a punitive expedition.",
+    "es": "Revolucionarios mexicanos atacan un pueblo de Nuevo México: EE. UU. responde con una expedición punitiva.",
+    "fr": "Des révolutionnaires mexicains attaquent une ville du Nouveau-Mexique : les États-Unis répondent par une expédition punitive.",
+    "de": "Mexikanische Revolutionäre überfallen eine Stadt in New Mexico: Die USA antworten mit einer Strafexpedition."
+   }
+  },
+  {
+   "year": 1959,
+   "md": "03-09",
+   "title": {
+    "it": "Debutta la bambola Barbie",
+    "en": "Barbie debuts",
+    "es": "Debuta la muñeca Barbie",
+    "fr": "Débuts de la poupée Barbie",
+    "de": "Barbie feiert Debüt"
+   },
+   "text": {
+    "it": "Alla fiera del giocattolo di New York la Mattel presenta la bambola destinata a diventare un’icona.",
+    "en": "At the New York Toy Fair Mattel unveils the doll destined to become an icon.",
+    "es": "En la feria del juguete de Nueva York Mattel presenta la muñeca destinada a convertirse en un icono.",
+    "fr": "À la foire du jouet de New York, Mattel présente la poupée destinée à devenir une icône.",
+    "de": "Auf der Spielwarenmesse in New York stellt Mattel die Puppe vor, die zur Ikone werden wird."
+   }
+  },
+  {
+   "year": 1876,
+   "md": "03-10",
+   "title": {
+    "it": "La prima telefonata",
+    "en": "The first telephone call",
+    "es": "La primera llamada telefónica",
+    "fr": "Le premier appel téléphonique",
+    "de": "Das erste Telefongespräch"
+   },
+   "text": {
+    "it": "Bell chiama il suo assistente: «Signor Watson, venga qui, ho bisogno di lei».",
+    "en": "Bell calls his assistant: “Mr. Watson, come here, I want to see you.”",
+    "es": "Bell llama a su ayudante: «Señor Watson, venga aquí, quiero verle».",
+    "fr": "Bell appelle son assistant : « Monsieur Watson, venez ici, je veux vous voir ».",
+    "de": "Bell ruft seinen Assistenten: „Mr. Watson, kommen Sie her, ich will Sie sehen.“"
+   }
+  },
+  {
+   "year": 1945,
+   "md": "03-10",
+   "title": {
+    "it": "Il bombardamento di Tokyo",
+    "en": "The bombing of Tokyo",
+    "es": "El bombardeo de Tokio",
+    "fr": "Le bombardement de Tokyo",
+    "de": "Die Bombardierung Tokios"
+   },
+   "text": {
+    "it": "Un’incursione notturna di bombardieri americani incendia gran parte della capitale giapponese.",
+    "en": "A night raid by American bombers sets much of the Japanese capital ablaze.",
+    "es": "Una incursión nocturna de bombarderos estadounidenses incendia gran parte de la capital japonesa.",
+    "fr": "Un raid nocturne de bombardiers américains embrase une grande partie de la capitale japonaise.",
+    "de": "Ein nächtlicher Angriff amerikanischer Bomber setzt große Teile der japanischen Hauptstadt in Brand."
+   }
+  },
+  {
+   "year": 1969,
+   "md": "03-10",
+   "title": {
+    "it": "Ray si dichiara colpevole",
+    "en": "Ray pleads guilty",
+    "es": "Ray se declara culpable",
+    "fr": "Ray plaide coupable",
+    "de": "Ray bekennt sich schuldig"
+   },
+   "text": {
+    "it": "James Earl Ray ammette in tribunale di aver ucciso Martin Luther King.",
+    "en": "James Earl Ray admits in court to the killing of Martin Luther King.",
+    "es": "James Earl Ray admite ante el tribunal haber matado a Martin Luther King.",
+    "fr": "James Earl Ray reconnaît devant le tribunal avoir tué Martin Luther King.",
+    "de": "James Earl Ray gesteht vor Gericht die Ermordung Martin Luther Kings."
+   }
+  },
+  {
+   "year": 1702,
+   "md": "03-11",
+   "title": {
+    "it": "Esce il primo quotidiano inglese",
+    "en": "The first English daily appears",
+    "es": "Aparece el primer diario inglés",
+    "fr": "Parution du premier quotidien anglais",
+    "de": "Die erste englische Tageszeitung erscheint"
+   },
+   "text": {
+    "it": "A Londra viene pubblicato il primo numero del Daily Courant, il primo quotidiano britannico.",
+    "en": "In London the first issue of the Daily Courant, Britain’s first daily newspaper, is published.",
+    "es": "En Londres se publica el primer número del Daily Courant, el primer diario británico.",
+    "fr": "À Londres paraît le premier numéro du Daily Courant, premier quotidien britannique.",
+    "de": "In London erscheint die erste Ausgabe des Daily Courant, der ersten britischen Tageszeitung."
+   }
+  },
+  {
+   "year": 1990,
+   "md": "03-11",
+   "title": {
+    "it": "La Lituania ripristina l’indipendenza",
+    "en": "Lithuania restores independence",
+    "es": "Lituania restablece su independencia",
+    "fr": "La Lituanie rétablit son indépendance",
+    "de": "Litauen stellt seine Unabhängigkeit wieder her"
+   },
+   "text": {
+    "it": "È la prima repubblica sovietica a dichiararsi indipendente: l’URSS comincia a sgretolarsi.",
+    "en": "It is the first Soviet republic to declare independence: the USSR begins to crumble.",
+    "es": "Es la primera república soviética en declararse independiente: la URSS empieza a desmoronarse.",
+    "fr": "C’est la première république soviétique à proclamer son indépendance : l’URSS commence à s’effriter.",
+    "de": "Es ist die erste Sowjetrepublik, die ihre Unabhängigkeit erklärt: Die UdSSR beginnt zu bröckeln."
+   }
+  },
+  {
+   "year": 2011,
+   "md": "03-11",
+   "title": {
+    "it": "Terremoto e tsunami in Giappone",
+    "en": "Japan’s earthquake and tsunami",
+    "es": "Terremoto y tsunami en Japón",
+    "fr": "Séisme et tsunami au Japon",
+    "de": "Erdbeben und Tsunami in Japan"
+   },
+   "text": {
+    "it": "Un sisma di magnitudo 9 e un enorme tsunami colpiscono il Tōhoku e causano il disastro nucleare di Fukushima.",
+    "en": "A magnitude 9 quake and a huge tsunami strike Tōhoku and cause the Fukushima nuclear disaster.",
+    "es": "Un sismo de magnitud 9 y un enorme tsunami golpean Tōhoku y provocan el desastre nuclear de Fukushima.",
+    "fr": "Un séisme de magnitude 9 et un énorme tsunami frappent le Tōhoku et provoquent la catastrophe nucléaire de Fukushima.",
+    "de": "Ein Beben der Stärke 9 und ein riesiger Tsunami treffen Tōhoku und lösen die Atomkatastrophe von Fukushima aus."
+   }
+  },
+  {
+   "year": 1912,
+   "md": "03-12",
+   "title": {
+    "it": "Nascono le Girl Scouts americane",
+    "en": "The Girl Scouts of the USA are founded",
+    "es": "Nacen las Girl Scouts de EE. UU.",
+    "fr": "Fondation des Girl Scouts des États-Unis",
+    "de": "Gründung der Girl Scouts der USA"
+   },
+   "text": {
+    "it": "A Savannah Juliette Gordon Low fonda il movimento scout femminile americano.",
+    "en": "In Savannah Juliette Gordon Low founds the American girls’ scouting movement.",
+    "es": "En Savannah Juliette Gordon Low funda el movimiento scout femenino estadounidense.",
+    "fr": "À Savannah, Juliette Gordon Low fonde le mouvement scout féminin américain.",
+    "de": "In Savannah gründet Juliette Gordon Low die amerikanische Pfadfinderinnenbewegung."
+   }
+  },
+  {
+   "year": 1930,
+   "md": "03-12",
+   "title": {
+    "it": "La Marcia del sale di Gandhi",
+    "en": "Gandhi’s Salt March",
+    "es": "La Marcha de la Sal de Gandhi",
+    "fr": "La marche du sel de Gandhi",
+    "de": "Gandhis Salzmarsch"
+   },
+   "text": {
+    "it": "Gandhi parte da Sabarmati verso il mare in protesta contro il monopolio britannico sul sale.",
+    "en": "Gandhi sets out from Sabarmati toward the sea to protest the British salt monopoly.",
+    "es": "Gandhi parte de Sabarmati hacia el mar en protesta por el monopolio británico de la sal.",
+    "fr": "Gandhi part de Sabarmati vers la mer pour protester contre le monopole britannique du sel.",
+    "de": "Gandhi bricht aus Sabarmati zum Meer auf, um gegen das britische Salzmonopol zu protestieren."
+   }
+  },
+  {
+   "year": 1968,
+   "md": "03-12",
+   "title": {
+    "it": "Mauritius indipendente",
+    "en": "Mauritius becomes independent",
+    "es": "Mauricio se independiza",
+    "fr": "L’île Maurice devient indépendante",
+    "de": "Mauritius wird unabhängig"
+   },
+   "text": {
+    "it": "L’isola dell’Oceano Indiano ottiene l’indipendenza dal Regno Unito.",
+    "en": "The Indian Ocean island gains independence from the United Kingdom.",
+    "es": "La isla del océano Índico obtiene la independencia del Reino Unido.",
+    "fr": "L’île de l’océan Indien obtient son indépendance du Royaume-Uni.",
+    "de": "Die Insel im Indischen Ozean erlangt die Unabhängigkeit vom Vereinigten Königreich."
+   }
+  },
+  {
+   "year": 1781,
+   "md": "03-13",
+   "title": {
+    "it": "Herschel scopre Urano",
+    "en": "Herschel discovers Uranus",
+    "es": "Herschel descubre Urano",
+    "fr": "Herschel découvre Uranus",
+    "de": "Herschel entdeckt Uranus"
+   },
+   "text": {
+    "it": "L’astronomo William Herschel individua il primo pianeta scoperto in epoca moderna.",
+    "en": "Astronomer William Herschel finds the first planet discovered in modern times.",
+    "es": "El astrónomo William Herschel descubre el primer planeta hallado en la época moderna.",
+    "fr": "L’astronome William Herschel découvre la première planète trouvée à l’époque moderne.",
+    "de": "Der Astronom William Herschel entdeckt den ersten in der Neuzeit gefundenen Planeten."
+   }
+  },
+  {
+   "year": 1881,
+   "md": "03-13",
+   "title": {
+    "it": "Muore Alessandro II di Russia",
+    "en": "Alessandro II di Russia dies",
+    "es": "Muere Alessandro II di Russia",
+    "fr": "Mort d’Alessandro II di Russia",
+    "de": "Alessandro II di Russia stirbt"
+   },
+   "text": {
+    "it": "Lo zar riformatore, che aveva abolito la servitù della gleba, muore a San Pietroburgo in un attentato.",
+    "en": "The reforming tsar who abolished serfdom is killed in an assassination in St. Petersburg.",
+    "es": "El zar reformador que abolió la servidumbre muere en un atentado en San Petersburgo.",
+    "fr": "Le tsar réformateur qui avait aboli le servage meurt dans un attentat à Saint-Pétersbourg.",
+    "de": "Der reformerische Zar, der die Leibeigenschaft abschaffte, kommt bei einem Attentat in Sankt Petersburg ums Leben."
+   }
+  },
+  {
+   "year": 2013,
+   "md": "03-13",
+   "title": {
+    "it": "Papa Francesco",
+    "en": "Pope Francis is elected",
+    "es": "Elegido el papa Francisco",
+    "fr": "Élection du pape François",
+    "de": "Papst Franziskus wird gewählt"
+   },
+   "text": {
+    "it": "Il cardinale argentino Jorge Mario Bergoglio è eletto papa: è il primo pontefice dell’America Latina.",
+    "en": "Argentine cardinal Jorge Mario Bergoglio is elected pope, the first from Latin America.",
+    "es": "El cardenal argentino Jorge Mario Bergoglio es elegido papa, el primero de América Latina.",
+    "fr": "Le cardinal argentin Jorge Mario Bergoglio est élu pape, le premier venu d’Amérique latine.",
+    "de": "Der argentinische Kardinal Jorge Mario Bergoglio wird zum Papst gewählt, dem ersten aus Lateinamerika."
+   }
+  },
+  {
+   "year": 1879,
+   "md": "03-14",
+   "title": {
+    "it": "Nasce Albert Einstein",
+    "en": "Albert Einstein is born",
+    "es": "Nace Albert Einstein",
+    "fr": "Naissance d’Albert Einstein",
+    "de": "Albert Einstein wird geboren"
+   },
+   "text": {
+    "it": "Il fisico della relatività nasce a Ulm, in Germania.",
+    "en": "The physicist of relativity is born in Ulm, Germany.",
+    "es": "El físico de la relatividad nace en Ulm, Alemania.",
+    "fr": "Le physicien de la relativité naît à Ulm, en Allemagne.",
+    "de": "Der Physiker der Relativitätstheorie wird in Ulm geboren."
+   }
+  },
+  {
+   "year": 1883,
+   "md": "03-14",
+   "title": {
+    "it": "Muore Karl Marx",
+    "en": "Karl Marx dies",
+    "es": "Muere Karl Marx",
+    "fr": "Mort de Karl Marx",
+    "de": "Karl Marx stirbt"
+   },
+   "text": {
+    "it": "Il filosofo ed economista tedesco, autore del Capitale, muore a Londra.",
+    "en": "The German philosopher and economist, author of Capital, dies in London.",
+    "es": "El filósofo y economista alemán, autor de El capital, muere en Londres.",
+    "fr": "Le philosophe et économiste allemand, auteur du Capital, meurt à Londres.",
+    "de": "Der deutsche Philosoph und Ökonom, Autor des Kapitals, stirbt in London."
+   }
+  },
+  {
+   "year": 1951,
+   "md": "03-14",
+   "title": {
+    "it": "Seul riconquistata dall’ONU",
+    "en": "Seoul is retaken by UN forces",
+    "es": "Seúl es reconquistada por la ONU",
+    "fr": "Séoul reprise par les forces de l’ONU",
+    "de": "Seoul von UN-Truppen zurückerobert"
+   },
+   "text": {
+    "it": "Nella guerra di Corea le truppe alleate riprendono la capitale sudcoreana.",
+    "en": "In the Korean War Allied troops retake the South Korean capital.",
+    "es": "En la guerra de Corea las tropas aliadas recuperan la capital surcoreana.",
+    "fr": "Pendant la guerre de Corée, les troupes alliées reprennent la capitale sud-coréenne.",
+    "de": "Im Koreakrieg erobern alliierte Truppen die südkoreanische Hauptstadt zurück."
+   }
+  },
+  {
    "year": -44,
    "md": "03-15",
    "title": {
@@ -3241,6 +4015,114 @@
    }
   },
   {
+   "year": 1493,
+   "md": "03-15",
+   "title": {
+    "it": "Colombo torna dal Nuovo Mondo",
+    "en": "Columbus returns from the New World",
+    "es": "Colón regresa del Nuevo Mundo",
+    "fr": "Colomb revient du Nouveau Monde",
+    "de": "Kolumbus kehrt aus der Neuen Welt zurück"
+   },
+   "text": {
+    "it": "Dopo il primo viaggio transatlantico la spedizione approda a Palos de la Frontera, in Spagna.",
+    "en": "After the first transatlantic voyage the expedition lands at Palos de la Frontera in Spain.",
+    "es": "Tras el primer viaje transatlántico la expedición arriba a Palos de la Frontera, en España.",
+    "fr": "Après le premier voyage transatlantique, l’expédition accoste à Palos de la Frontera, en Espagne.",
+    "de": "Nach der ersten Atlantiküberquerung läuft die Expedition in Palos de la Frontera in Spanien ein."
+   }
+  },
+  {
+   "year": 1917,
+   "md": "03-15",
+   "title": {
+    "it": "Abdica lo zar Nicola II",
+    "en": "Tsar Nicholas II abdicates",
+    "es": "Abdica el zar Nicolás II",
+    "fr": "Abdication du tsar Nicolas II",
+    "de": "Zar Nikolaus II. dankt ab"
+   },
+   "text": {
+    "it": "Con la rinuncia al trono finisce la dinastia dei Romanov e con essa l’impero russo (2 marzo nel calendario giuliano).",
+    "en": "His abdication ends the Romanov dynasty and the Russian Empire (2 March in the Julian calendar).",
+    "es": "Con su renuncia al trono termina la dinastía Románov y con ella el Imperio ruso (2 de marzo en el calendario juliano).",
+    "fr": "Avec son abdication s’achèvent la dynastie des Romanov et l’Empire russe (2 mars dans le calendrier julien).",
+    "de": "Mit seinem Thronverzicht enden die Romanow-Dynastie und das Russische Reich (2. März nach julianischem Kalender)."
+   }
+  },
+  {
+   "year": 1802,
+   "md": "03-16",
+   "title": {
+    "it": "Nasce il Corpo degli ingegneri USA",
+    "en": "The US Army Corps of Engineers is founded",
+    "es": "Nace el Cuerpo de Ingenieros de EE. UU.",
+    "fr": "Création du Corps des ingénieurs de l’armée américaine",
+    "de": "Gründung des US Army Corps of Engineers"
+   },
+   "text": {
+    "it": "Il Congresso istituisce il corpo ingegneristico dell’esercito e l’accademia militare di West Point.",
+    "en": "Congress establishes the Army’s engineering corps and the military academy at West Point.",
+    "es": "El Congreso crea el cuerpo de ingenieros del ejército y la academia militar de West Point.",
+    "fr": "Le Congrès crée le corps du génie de l’armée et l’académie militaire de West Point.",
+    "de": "Der Kongress gründet das Pionierkorps der Armee und die Militärakademie West Point."
+   }
+  },
+  {
+   "year": 1926,
+   "md": "03-16",
+   "title": {
+    "it": "Il primo razzo a combustibile liquido",
+    "en": "First liquid-fueled rocket",
+    "es": "El primer cohete de combustible líquido",
+    "fr": "Premier fusée à propergol liquide",
+    "de": "Die erste Flüssigtreibstoffrakete"
+   },
+   "text": {
+    "it": "Robert Goddard lancia in Massachusetts il primo razzo a propellente liquido della storia.",
+    "en": "Robert Goddard launches in Massachusetts the first liquid-propellant rocket in history.",
+    "es": "Robert Goddard lanza en Massachusetts el primer cohete de propulsante líquido de la historia.",
+    "fr": "Robert Goddard lance au Massachusetts la première fusée à propergol liquide de l’histoire.",
+    "de": "Robert Goddard startet in Massachusetts die erste Flüssigkeitsrakete der Geschichte."
+   }
+  },
+  {
+   "year": 1978,
+   "md": "03-16",
+   "title": {
+    "it": "Rapito Aldo Moro",
+    "en": "Aldo Moro is kidnapped",
+    "es": "Secuestro de Aldo Moro",
+    "fr": "Enlèvement d’Aldo Moro",
+    "de": "Aldo Moro wird entführt"
+   },
+   "text": {
+    "it": "A Roma le Brigate Rosse sequestrano il presidente della Democrazia Cristiana e uccidono la sua scorta.",
+    "en": "In Rome the Red Brigades kidnap the Christian Democracy president and kill his escort.",
+    "es": "En Roma las Brigadas Rojas secuestran al presidente de la Democracia Cristiana y matan a su escolta.",
+    "fr": "À Rome, les Brigades rouges enlèvent le président de la Démocratie chrétienne et tuent son escorte.",
+    "de": "In Rom entführen die Roten Brigaden den Vorsitzenden der Democrazia Cristiana und töten seine Eskorte."
+   }
+  },
+  {
+   "year": 1776,
+   "md": "03-17",
+   "title": {
+    "it": "Gli inglesi evacuano Boston",
+    "en": "The British evacuate Boston",
+    "es": "Los británicos evacúan Boston",
+    "fr": "Les Britanniques évacuent Boston",
+    "de": "Die Briten räumen Boston"
+   },
+   "text": {
+    "it": "Dopo mesi di assedio le truppe di Washington costringono i britannici a lasciare la città.",
+    "en": "After months of siege Washington’s troops force the British to leave the city.",
+    "es": "Tras meses de asedio las tropas de Washington obligan a los británicos a abandonar la ciudad.",
+    "fr": "Après des mois de siège, les troupes de Washington forcent les Britanniques à quitter la ville.",
+    "de": "Nach monatelanger Belagerung zwingen Washingtons Truppen die Briten zum Abzug aus der Stadt."
+   }
+  },
+  {
    "year": 1861,
    "md": "03-17",
    "title": {
@@ -3256,6 +4138,780 @@
     "es": "El 17 de marzo de 1861 el Parlamento proclama a Víctor Manuel II rey de Italia: nace el Reino de Italia, con Turín como capital.",
     "fr": "Le 17 mars 1861, le Parlement proclame Victor-Emmanuel II roi d’Italie : le royaume d’Italie naît, avec Turin pour capitale.",
     "de": "Am 17. März 1861 ruft das Parlament Viktor Emanuel II. zum König von Italien aus: Das Königreich Italien entsteht, mit Turin als Hauptstadt."
+   }
+  },
+  {
+   "year": 1959,
+   "md": "03-17",
+   "title": {
+    "it": "Il Dalai Lama fugge dal Tibet",
+    "en": "The Dalai Lama flees Tibet",
+    "es": "El Dalái Lama huye del Tíbet",
+    "fr": "Le dalaï-lama fuit le Tibet",
+    "de": "Der Dalai Lama flieht aus Tibet"
+   },
+   "text": {
+    "it": "Durante la rivolta contro il dominio cinese Tenzin Gyatso lascia Lhasa e trova rifugio in India.",
+    "en": "During the uprising against Chinese rule Tenzin Gyatso leaves Lhasa and finds refuge in India.",
+    "es": "Durante la revuelta contra el dominio chino Tenzin Gyatso abandona Lhasa y encuentra refugio en la India.",
+    "fr": "Pendant le soulèvement contre la domination chinoise, Tenzin Gyatso quitte Lhassa et trouve refuge en Inde.",
+    "de": "Während des Aufstands gegen die chinesische Herrschaft verlässt Tenzin Gyatso Lhasa und findet Zuflucht in Indien."
+   }
+  },
+  {
+   "year": 1871,
+   "md": "03-18",
+   "title": {
+    "it": "Inizia la Comune di Parigi",
+    "en": "The Paris Commune begins",
+    "es": "Comienza la Comuna de París",
+    "fr": "Début de la Commune de Paris",
+    "de": "Beginn der Pariser Kommune"
+   },
+   "text": {
+    "it": "Dopo l’insurrezione popolare nella capitale francese nasce un governo rivoluzionario che durerà due mesi.",
+    "en": "After a popular uprising in the French capital a revolutionary government arises that will last two months.",
+    "es": "Tras la insurrección popular en la capital francesa nace un gobierno revolucionario que durará dos meses.",
+    "fr": "Après l’insurrection populaire dans la capitale française naît un gouvernement révolutionnaire qui durera deux mois.",
+    "de": "Nach dem Volksaufstand in der französischen Hauptstadt entsteht eine Revolutionsregierung, die zwei Monate bestehen wird."
+   }
+  },
+  {
+   "year": 1921,
+   "md": "03-18",
+   "title": {
+    "it": "La pace di Riga",
+    "en": "The Peace of Riga",
+    "es": "La paz de Riga",
+    "fr": "La paix de Riga",
+    "de": "Der Friede von Riga"
+   },
+   "text": {
+    "it": "Polonia e Russia sovietica chiudono la guerra e fissano i confini orientali polacchi fino al 1939.",
+    "en": "Poland and Soviet Russia end their war and fix Poland’s eastern borders until 1939.",
+    "es": "Polonia y la Rusia soviética ponen fin a la guerra y fijan las fronteras orientales polacas hasta 1939.",
+    "fr": "La Pologne et la Russie soviétique mettent fin à la guerre et fixent les frontières orientales polonaises jusqu’en 1939.",
+    "de": "Polen und Sowjetrussland beenden den Krieg und legen Polens Ostgrenze bis 1939 fest."
+   }
+  },
+  {
+   "year": 1965,
+   "md": "03-18",
+   "title": {
+    "it": "La prima passeggiata spaziale",
+    "en": "The first spacewalk",
+    "es": "El primer paseo espacial",
+    "fr": "La première sortie dans l’espace",
+    "de": "Der erste Weltraumspaziergang"
+   },
+   "text": {
+    "it": "Alexei Leonov esce dalla Voschod 2 e fluttua nello spazio per dodici minuti.",
+    "en": "Alexei Leonov leaves Voskhod 2 and floats in space for twelve minutes.",
+    "es": "Alexei Leonov sale de la Vosjod 2 y flota en el espacio durante doce minutos.",
+    "fr": "Alexeï Leonov sort de Voskhod 2 et flotte dans l’espace pendant douze minutes.",
+    "de": "Alexei Leonow verlässt die Woschod 2 und schwebt zwölf Minuten im Weltraum."
+   }
+  },
+  {
+   "year": 1279,
+   "md": "03-19",
+   "title": {
+    "it": "La battaglia di Yamen",
+    "en": "The Battle of Yamen",
+    "es": "La batalla de Yamen",
+    "fr": "La bataille de Yamen",
+    "de": "Die Schlacht von Yamen"
+   },
+   "text": {
+    "it": "La flotta mongola degli Yuan sconfigge le ultime forze Song: finisce la dinastia Song.",
+    "en": "The Mongol Yuan fleet defeats the last Song forces: the Song dynasty ends.",
+    "es": "La flota mongola de los Yuan derrota a las últimas fuerzas Song: termina la dinastía Song.",
+    "fr": "La flotte mongole des Yuan bat les dernières forces Song : la dynastie Song prend fin.",
+    "de": "Die mongolische Yuan-Flotte besiegt die letzten Song-Truppen: Die Song-Dynastie endet."
+   }
+  },
+  {
+   "year": 1915,
+   "md": "03-19",
+   "title": {
+    "it": "Plutone fotografato senza saperlo",
+    "en": "Pluto is photographed unknowingly",
+    "es": "Plutón fotografiado sin saberlo",
+    "fr": "Pluton photographié sans le savoir",
+    "de": "Pluto wird unwissentlich fotografiert"
+   },
+   "text": {
+    "it": "L’Osservatorio Lowell registra su lastra il futuro pianeta nano quindici anni prima della sua scoperta.",
+    "en": "Lowell Observatory records the future dwarf planet on a plate fifteen years before its discovery.",
+    "es": "El Observatorio Lowell registra en una placa el futuro planeta enano quince años antes de su descubrimiento.",
+    "fr": "L’observatoire Lowell enregistre sur une plaque la future planète naine quinze ans avant sa découverte.",
+    "de": "Das Lowell-Observatorium bildet den späteren Zwergplaneten fünfzehn Jahre vor seiner Entdeckung auf einer Platte ab."
+   }
+  },
+  {
+   "year": 2003,
+   "md": "03-19",
+   "title": {
+    "it": "Inizia l’invasione dell’Iraq",
+    "en": "The invasion of Iraq begins",
+    "es": "Comienza la invasión de Irak",
+    "fr": "Début de l’invasion de l’Irak",
+    "de": "Beginn der Invasion des Irak"
+   },
+   "text": {
+    "it": "Una coalizione guidata dagli Stati Uniti attacca l’Iraq di Saddam Hussein (20 marzo in Iraq e in Europa).",
+    "en": "A US-led coalition attacks Saddam Hussein’s Iraq (20 March in Iraq and Europe).",
+    "es": "Una coalición liderada por EE. UU. ataca el Irak de Sadam Huseín (20 de marzo en Irak y Europa).",
+    "fr": "Une coalition menée par les États-Unis attaque l’Irak de Saddam Hussein (20 mars en Irak et en Europe).",
+    "de": "Eine von den USA geführte Koalition greift den Irak Saddam Husseins an (20. März im Irak und in Europa)."
+   }
+  },
+  {
+   "year": 1602,
+   "md": "03-20",
+   "title": {
+    "it": "Nasce la VOC olandese",
+    "en": "The Dutch East India Company is founded",
+    "es": "Nace la Compañía Neerlandesa de las Indias Orientales",
+    "fr": "Fondation de la Compagnie néerlandaise des Indes orientales",
+    "de": "Gründung der Niederländischen Ostindien-Kompanie"
+   },
+   "text": {
+    "it": "Viene fondata la VOC, tra le prime società per azioni e una delle più potenti compagnie commerciali della storia.",
+    "en": "The VOC is founded, among the first joint-stock companies and one of history’s most powerful trading firms.",
+    "es": "Se funda la VOC, una de las primeras sociedades por acciones y una de las compañías comerciales más poderosas de la historia.",
+    "fr": "La VOC est fondée, parmi les premières sociétés par actions et l’une des plus puissantes compagnies commerciales de l’histoire.",
+    "de": "Die VOC wird gegründet, eine der ersten Aktiengesellschaften und eine der mächtigsten Handelsgesellschaften der Geschichte."
+   }
+  },
+  {
+   "year": 1815,
+   "md": "03-20",
+   "title": {
+    "it": "Napoleone rientra a Parigi",
+    "en": "Napoleon returns to Paris",
+    "es": "Napoleón regresa a París",
+    "fr": "Napoléon rentre à Paris",
+    "de": "Napoleon kehrt nach Paris zurück"
+   },
+   "text": {
+    "it": "Senza sparare un colpo l’ex imperatore riprende il potere nella capitale: i Cento giorni sono iniziati.",
+    "en": "Without firing a shot the former emperor retakes power in the capital: the Hundred Days are under way.",
+    "es": "Sin disparar un tiro el antiguo emperador recupera el poder en la capital: los Cien Días han empezado.",
+    "fr": "Sans tirer un coup de feu, l’ancien empereur reprend le pouvoir dans la capitale : les Cent-Jours ont commencé.",
+    "de": "Ohne einen Schuss übernimmt der frühere Kaiser in der Hauptstadt wieder die Macht: Die Hundert Tage haben begonnen."
+   }
+  },
+  {
+   "year": 1995,
+   "md": "03-20",
+   "title": {
+    "it": "Attacco con il sarin a Tokyo",
+    "en": "Sarin attack on the Tokyo subway",
+    "es": "Ataque con sarín en el metro de Tokio",
+    "fr": "Attaque au sarin dans le métro de Tokyo",
+    "de": "Sarin-Anschlag in der Tokioter U-Bahn"
+   },
+   "text": {
+    "it": "La setta Aum Shinrikyo diffonde gas nervino in più linee della metropolitana: tredici morti e migliaia di intossicati.",
+    "en": "The Aum Shinrikyo cult releases nerve gas on several subway lines: thirteen dead and thousands poisoned.",
+    "es": "La secta Aum Shinrikyo libera gas nervioso en varias líneas del metro: trece muertos y miles de intoxicados.",
+    "fr": "La secte Aum Shinrikyo diffuse du gaz neurotoxique sur plusieurs lignes du métro : treize morts et des milliers d’intoxiqués.",
+    "de": "Die Aum-Sekte setzt auf mehreren U-Bahn-Linien Nervengas frei: dreizehn Tote und Tausende Vergiftete."
+   }
+  },
+  {
+   "year": 1918,
+   "md": "03-21",
+   "title": {
+    "it": "L’offensiva tedesca di primavera",
+    "en": "The German Spring Offensive",
+    "es": "La ofensiva alemana de primavera",
+    "fr": "L’offensive allemande de printemps",
+    "de": "Die deutsche Frühjahrsoffensive"
+   },
+   "text": {
+    "it": "L’esercito tedesco lancia sul fronte occidentale l’ultimo grande attacco della Prima guerra mondiale.",
+    "en": "The German army launches on the Western Front its last great attack of the First World War.",
+    "es": "El ejército alemán lanza en el frente occidental su último gran ataque de la Primera Guerra Mundial.",
+    "fr": "L’armée allemande lance sur le front occidental sa dernière grande attaque de la Première Guerre mondiale.",
+    "de": "Das deutsche Heer startet an der Westfront seinen letzten großen Angriff des Ersten Weltkriegs."
+   }
+  },
+  {
+   "year": 1960,
+   "md": "03-21",
+   "title": {
+    "it": "Il massacro di Sharpeville",
+    "en": "The Sharpeville massacre",
+    "es": "La masacre de Sharpeville",
+    "fr": "Le massacre de Sharpeville",
+    "de": "Das Massaker von Sharpeville"
+   },
+   "text": {
+    "it": "La polizia sudafricana spara su manifestanti contro le leggi dell’apartheid: 69 morti.",
+    "en": "South African police open fire on protesters against apartheid pass laws: 69 dead.",
+    "es": "La policía sudafricana dispara contra manifestantes contra las leyes del apartheid: 69 muertos.",
+    "fr": "La police sud-africaine tire sur des manifestants contre les lois de l’apartheid : 69 morts.",
+    "de": "Südafrikanische Polizisten schießen auf Demonstranten gegen die Apartheid-Gesetze: 69 Tote."
+   }
+  },
+  {
+   "year": 1963,
+   "md": "03-21",
+   "title": {
+    "it": "Chiude Alcatraz",
+    "en": "Alcatraz closes",
+    "es": "Cierra Alcatraz",
+    "fr": "Fermeture d’Alcatraz",
+    "de": "Alcatraz schließt"
+   },
+   "text": {
+    "it": "Il celebre penitenziario federale nella baia di San Francisco cessa l’attività dopo ventinove anni.",
+    "en": "The famous federal penitentiary in San Francisco Bay shuts down after twenty-nine years.",
+    "es": "La célebre penitenciaría federal de la bahía de San Francisco cierra tras veintinueve años.",
+    "fr": "Le célèbre pénitencier fédéral de la baie de San Francisco ferme après vingt-neuf ans.",
+    "de": "Das berühmte Bundesgefängnis in der Bucht von San Francisco schließt nach 29 Jahren."
+   }
+  },
+  {
+   "year": 1765,
+   "md": "03-22",
+   "title": {
+    "it": "Lo Stamp Act",
+    "en": "The Stamp Act",
+    "es": "La Ley del Timbre",
+    "fr": "Le Stamp Act",
+    "de": "Der Stamp Act"
+   },
+   "text": {
+    "it": "Il Parlamento britannico tassa documenti e stampati nelle colonie americane: nasce lo slogan «niente tasse senza rappresentanza».",
+    "en": "Britain taxes documents and printed matter in the American colonies: the slogan “no taxation without representation” is born.",
+    "es": "Gran Bretaña grava documentos e impresos en las colonias americanas: nace el lema «no hay impuestos sin representación».",
+    "fr": "La Grande-Bretagne taxe documents et imprimés dans les colonies américaines : naît le slogan « pas de taxation sans représentation ».",
+    "de": "Großbritannien besteuert Dokumente und Drucksachen in den amerikanischen Kolonien: Der Slogan „keine Besteuerung ohne Vertretung“ entsteht."
+   }
+  },
+  {
+   "year": 1895,
+   "md": "03-22",
+   "title": {
+    "it": "La prima proiezione dei Lumière",
+    "en": "The Lumières’ first screening",
+    "es": "La primera proyección de los Lumière",
+    "fr": "La première projection des Lumière",
+    "de": "Die erste Vorführung der Lumières"
+   },
+   "text": {
+    "it": "A Parigi i fratelli Lumière mostrano il loro cinematografo a un pubblico ristretto di scienziati.",
+    "en": "In Paris the Lumière brothers show their cinematograph to a small audience of scientists.",
+    "es": "En París los hermanos Lumière muestran su cinematógrafo a un reducido público de científicos.",
+    "fr": "À Paris, les frères Lumière présentent leur cinématographe à un public restreint de scientifiques.",
+    "de": "In Paris zeigen die Brüder Lumière ihren Kinematographen einem kleinen Kreis von Wissenschaftlern."
+   }
+  },
+  {
+   "year": 1945,
+   "md": "03-22",
+   "title": {
+    "it": "Nasce la Lega araba",
+    "en": "The Arab League is founded",
+    "es": "Nace la Liga Árabe",
+    "fr": "Naissance de la Ligue arabe",
+    "de": "Die Arabische Liga wird gegründet"
+   },
+   "text": {
+    "it": "Al Cairo sette Stati arabi fondano un’organizzazione per coordinare la cooperazione tra i Paesi membri.",
+    "en": "In Cairo seven Arab states found an organization to coordinate cooperation among members.",
+    "es": "En El Cairo siete Estados árabes fundan una organización para coordinar la cooperación entre los miembros.",
+    "fr": "Au Caire, sept États arabes fondent une organisation pour coordonner leur coopération.",
+    "de": "In Kairo gründen sieben arabische Staaten eine Organisation zur Koordinierung ihrer Zusammenarbeit."
+   }
+  },
+  {
+   "year": 1775,
+   "md": "03-23",
+   "title": {
+    "it": "«Datemi la libertà o la morte»",
+    "en": "“Give me liberty, or give me death”",
+    "es": "«Dadme la libertad o dadme la muerte»",
+    "fr": "« Donnez-moi la liberté ou donnez-moi la mort »",
+    "de": "„Gebt mir Freiheit oder gebt mir den Tod“"
+   },
+   "text": {
+    "it": "In Virginia Patrick Henry pronuncia il celebre discorso a favore della resistenza armata contro la Gran Bretagna.",
+    "en": "In Virginia Patrick Henry delivers his famous speech urging armed resistance against Britain.",
+    "es": "En Virginia Patrick Henry pronuncia su célebre discurso a favor de la resistencia armada contra Gran Bretaña.",
+    "fr": "En Virginie, Patrick Henry prononce son célèbre discours en faveur de la résistance armée contre la Grande-Bretagne.",
+    "de": "In Virginia hält Patrick Henry seine berühmte Rede für den bewaffneten Widerstand gegen Großbritannien."
+   }
+  },
+  {
+   "year": 1919,
+   "md": "03-23",
+   "title": {
+    "it": "Mussolini fonda i Fasci",
+    "en": "Mussolini founds the Fasci",
+    "es": "Mussolini funda los Fasci",
+    "fr": "Mussolini fonde les Faisceaux",
+    "de": "Mussolini gründet die Fasci"
+   },
+   "text": {
+    "it": "A Milano, in piazza San Sepolcro, nascono i Fasci italiani di combattimento, da cui si svilupperà il fascismo.",
+    "en": "In Milan, in Piazza San Sepolcro, the Fasci italiani di combattimento are born, from which Fascism will develop.",
+    "es": "En Milán, en la plaza San Sepolcro, nacen los Fasci italiani di combattimento, de los que surgirá el fascismo.",
+    "fr": "À Milan, place San Sepolcro, naissent les Faisceaux italiens de combat, d’où naîtra le fascisme.",
+    "de": "In Mailand, an der Piazza San Sepolcro, entstehen die Fasci italiani di combattimento, aus denen der Faschismus hervorgeht."
+   }
+  },
+  {
+   "year": 1983,
+   "md": "03-23",
+   "title": {
+    "it": "Reagan lancia le «guerre stellari»",
+    "en": "Reagan announces “Star Wars”",
+    "es": "Reagan anuncia la «guerra de las galaxias»",
+    "fr": "Reagan lance la « guerre des étoiles »",
+    "de": "Reagan kündigt „Star Wars“ an"
+   },
+   "text": {
+    "it": "Il presidente americano presenta l’Iniziativa di difesa strategica, un programma di scudo antimissile.",
+    "en": "The American president presents the Strategic Defense Initiative, a missile-shield program.",
+    "es": "El presidente estadounidense presenta la Iniciativa de Defensa Estratégica, un programa de escudo antimisiles.",
+    "fr": "Le président américain présente l’Initiative de défense stratégique, un programme de bouclier antimissile.",
+    "de": "Der US-Präsident stellt die Strategic Defense Initiative vor, ein Raketenabwehrprogramm."
+   }
+  },
+  {
+   "year": 1882,
+   "md": "03-24",
+   "title": {
+    "it": "Koch scopre il bacillo della tubercolosi",
+    "en": "Koch discovers the tuberculosis bacillus",
+    "es": "Koch descubre el bacilo de la tuberculosis",
+    "fr": "Koch découvre le bacille de la tuberculose",
+    "de": "Koch entdeckt den Tuberkuloseerreger"
+   },
+   "text": {
+    "it": "Robert Koch annuncia a Berlino la scoperta del batterio che causa la tubercolosi.",
+    "en": "Robert Koch announces in Berlin the discovery of the bacterium that causes tuberculosis.",
+    "es": "Robert Koch anuncia en Berlín el descubrimiento de la bacteria que causa la tuberculosis.",
+    "fr": "Robert Koch annonce à Berlin la découverte de la bactérie responsable de la tuberculose.",
+    "de": "Robert Koch gibt in Berlin die Entdeckung des Bakteriums bekannt, das Tuberkulose verursacht."
+   }
+  },
+  {
+   "year": 1989,
+   "md": "03-24",
+   "title": {
+    "it": "La Exxon Valdez si incaglia",
+    "en": "The Exxon Valdez runs aground",
+    "es": "El Exxon Valdez encalla",
+    "fr": "L’Exxon Valdez s’échoue",
+    "de": "Die Exxon Valdez läuft auf Grund"
+   },
+   "text": {
+    "it": "La petroliera si incaglia in Alaska: è una delle peggiori maree nere della storia.",
+    "en": "The oil tanker runs aground in Alaska: one of history’s worst oil spills.",
+    "es": "El petrolero encalla en Alaska: una de las peores mareas negras de la historia.",
+    "fr": "Le pétrolier s’échoue en Alaska : l’une des pires marées noires de l’histoire.",
+    "de": "Der Öltanker läuft in Alaska auf Grund: eine der schlimmsten Ölkatastrophen der Geschichte."
+   }
+  },
+  {
+   "year": 1999,
+   "md": "03-24",
+   "title": {
+    "it": "La NATO bombarda la Jugoslavia",
+    "en": "NATO bombs Yugoslavia",
+    "es": "La OTAN bombardea Yugoslavia",
+    "fr": "L’OTAN bombarde la Yougoslavie",
+    "de": "Die NATO bombardiert Jugoslawien"
+   },
+   "text": {
+    "it": "Durante la crisi del Kosovo inizia una campagna aerea di settantotto giorni contro la Repubblica Federale.",
+    "en": "During the Kosovo crisis a 78-day air campaign against the Federal Republic begins.",
+    "es": "Durante la crisis de Kosovo comienza una campaña aérea de setenta y ocho días contra la República Federal.",
+    "fr": "Pendant la crise du Kosovo commence une campagne aérienne de soixante-dix-huit jours contre la République fédérale.",
+    "de": "Während der Kosovo-Krise beginnt eine 78 Tage dauernde Luftkampagne gegen die Bundesrepublik Jugoslawien."
+   }
+  },
+  {
+   "year": 1807,
+   "md": "03-25",
+   "title": {
+    "it": "Abolita la tratta degli schiavi britannica",
+    "en": "Britain abolishes the slave trade",
+    "es": "Gran Bretaña abole la trata de esclavos",
+    "fr": "La Grande-Bretagne abolit la traite",
+    "de": "Großbritannien verbietet den Sklavenhandel"
+   },
+   "text": {
+    "it": "Lo Slave Trade Act vieta il commercio di schiavi in tutto l’Impero britannico, ma non ancora la schiavitù.",
+    "en": "The Slave Trade Act bans trading in slaves across the British Empire, though not slavery itself.",
+    "es": "La Ley de Comercio de Esclavos prohíbe la trata en todo el Imperio británico, aunque no aún la esclavitud.",
+    "fr": "Le Slave Trade Act interdit la traite dans tout l’Empire britannique, mais pas encore l’esclavage.",
+    "de": "Der Slave Trade Act verbietet den Sklavenhandel im ganzen Britischen Reich, aber noch nicht die Sklaverei selbst."
+   }
+  },
+  {
+   "year": 1911,
+   "md": "03-25",
+   "title": {
+    "it": "Il rogo della Triangle Shirtwaist",
+    "en": "The Triangle Shirtwaist fire",
+    "es": "El incendio de la Triangle Shirtwaist",
+    "fr": "L’incendie de la Triangle Shirtwaist",
+    "de": "Der Triangle-Shirtwaist-Brand"
+   },
+   "text": {
+    "it": "Un incendio in una fabbrica di New York uccide 146 operai, per lo più donne, e porta a nuove leggi sulla sicurezza.",
+    "en": "A fire in a New York factory kills 146 workers, mostly women, and leads to new safety laws.",
+    "es": "Un incendio en una fábrica de Nueva York mata a 146 obreros, en su mayoría mujeres, y lleva a nuevas leyes de seguridad.",
+    "fr": "Un incendie dans une usine de New York tue 146 ouvriers, surtout des femmes, et conduit à de nouvelles lois de sécurité.",
+    "de": "Ein Brand in einer New Yorker Fabrik tötet 146 Arbeiter, meist Frauen, und führt zu neuen Sicherheitsgesetzen."
+   }
+  },
+  {
+   "year": 1957,
+   "md": "03-25",
+   "title": {
+    "it": "I Trattati di Roma",
+    "en": "The Treaties of Rome",
+    "es": "Los Tratados de Roma",
+    "fr": "Les traités de Rome",
+    "de": "Die Römischen Verträge"
+   },
+   "text": {
+    "it": "Sei Paesi firmano i trattati che creano la Comunità economica europea e l’Euratom.",
+    "en": "Six countries sign the treaties creating the European Economic Community and Euratom.",
+    "es": "Seis países firman los tratados que crean la Comunidad Económica Europea y el Euratom.",
+    "fr": "Six pays signent les traités qui créent la Communauté économique européenne et l’Euratom.",
+    "de": "Sechs Länder unterzeichnen die Verträge zur Gründung der Europäischen Wirtschaftsgemeinschaft und von Euratom."
+   }
+  },
+  {
+   "year": 1827,
+   "md": "03-26",
+   "title": {
+    "it": "Muore Ludwig van Beethoven",
+    "en": "Ludwig van Beethoven dies",
+    "es": "Muere Ludwig van Beethoven",
+    "fr": "Mort de Ludwig van Beethoven",
+    "de": "Ludwig van Beethoven stirbt"
+   },
+   "text": {
+    "it": "Il grande compositore tedesco, ormai sordo da anni, muore a Vienna.",
+    "en": "The great German composer, deaf for years, dies in Vienna.",
+    "es": "El gran compositor alemán, sordo desde hacía años, muere en Viena.",
+    "fr": "Le grand compositeur allemand, sourd depuis des années, meurt à Vienne.",
+    "de": "Der große deutsche Komponist, seit Jahren taub, stirbt in Wien."
+   }
+  },
+  {
+   "year": 1971,
+   "md": "03-26",
+   "title": {
+    "it": "Il Bangladesh proclama l’indipendenza",
+    "en": "Bangladesh declares independence",
+    "es": "Bangladés proclama su independencia",
+    "fr": "Le Bangladesh proclame son indépendance",
+    "de": "Bangladesch erklärt seine Unabhängigkeit"
+   },
+   "text": {
+    "it": "Dopo l’offensiva militare pakistana nasce il nuovo Stato, che ottiene la vittoria a dicembre.",
+    "en": "After the Pakistani military crackdown the new state is declared; it wins its war in December.",
+    "es": "Tras la ofensiva militar pakistaní se proclama el nuevo Estado, que triunfa en diciembre.",
+    "fr": "Après l’offensive militaire pakistanaise, le nouvel État est proclamé ; il l’emporte en décembre.",
+    "de": "Nach dem Vorgehen der pakistanischen Armee wird der neue Staat ausgerufen; im Dezember siegt er."
+   }
+  },
+  {
+   "year": 1979,
+   "md": "03-26",
+   "title": {
+    "it": "La pace tra Egitto e Israele",
+    "en": "Egypt–Israel peace treaty",
+    "es": "El tratado de paz entre Egipto e Israel",
+    "fr": "Le traité de paix entre l’Égypte et Israël",
+    "de": "Der Friedensvertrag zwischen Ägypten und Israel"
+   },
+   "text": {
+    "it": "Sadat e Begin firmano a Washington il trattato, con Carter garante, che pone fine a trent’anni di guerra.",
+    "en": "Sadat and Begin sign the treaty in Washington, with Carter as witness, ending thirty years of war.",
+    "es": "Sadat y Begin firman en Washington el tratado, con Carter como testigo, que pone fin a treinta años de guerra.",
+    "fr": "Sadate et Begin signent à Washington le traité, avec Carter pour témoin, qui met fin à trente ans de guerre.",
+    "de": "Sadat und Begin unterzeichnen in Washington den Vertrag, mit Carter als Zeugen, der dreißig Jahre Krieg beendet."
+   }
+  },
+  {
+   "year": 1964,
+   "md": "03-27",
+   "title": {
+    "it": "Il terremoto dell’Alaska",
+    "en": "The Alaska earthquake",
+    "es": "El terremoto de Alaska",
+    "fr": "Le séisme d’Alaska",
+    "de": "Das Alaska-Erdbeben"
+   },
+   "text": {
+    "it": "Uno dei più potenti terremoti mai registrati, di magnitudo 9,2, scuote l’Alaska e genera uno tsunami.",
+    "en": "One of the most powerful earthquakes ever recorded, magnitude 9.2, shakes Alaska and triggers a tsunami.",
+    "es": "Uno de los terremotos más potentes jamás registrados, de magnitud 9,2, sacude Alaska y genera un tsunami.",
+    "fr": "L’un des séismes les plus puissants jamais enregistrés, de magnitude 9,2, secoue l’Alaska et déclenche un tsunami.",
+    "de": "Eines der stärksten je gemessenen Erdbeben, Stärke 9,2, erschüttert Alaska und löst einen Tsunami aus."
+   }
+  },
+  {
+   "year": 1977,
+   "md": "03-27",
+   "title": {
+    "it": "Il disastro aereo di Tenerife",
+    "en": "The Tenerife airport disaster",
+    "es": "El desastre aéreo de Tenerife",
+    "fr": "La catastrophe aérienne de Ténérife",
+    "de": "Das Flugzeugunglück von Teneriffa"
+   },
+   "text": {
+    "it": "Due Boeing 747 si scontrano sulla pista nella nebbia: 583 morti, il peggior incidente nella storia dell’aviazione.",
+    "en": "Two Boeing 747s collide on the runway in fog: 583 die, the worst accident in aviation history.",
+    "es": "Dos Boeing 747 chocan en la pista con niebla: 583 muertos, el peor accidente de la historia de la aviación.",
+    "fr": "Deux Boeing 747 se percutent sur la piste dans le brouillard : 583 morts, le pire accident de l’histoire de l’aviation.",
+    "de": "Zwei Boeing 747 kollidieren im Nebel auf der Startbahn: 583 Tote, das schwerste Unglück der Luftfahrtgeschichte."
+   }
+  },
+  {
+   "year": 1998,
+   "md": "03-27",
+   "title": {
+    "it": "Via libera al Viagra",
+    "en": "Viagra is approved",
+    "es": "Aprobado el Viagra",
+    "fr": "Feu vert au Viagra",
+    "de": "Viagra wird zugelassen"
+   },
+   "text": {
+    "it": "L’agenzia americana FDA approva il sildenafil, il primo farmaco orale contro la disfunzione erettile.",
+    "en": "The US FDA approves sildenafil, the first oral drug for erectile dysfunction.",
+    "es": "La FDA estadounidense aprueba el sildenafilo, el primer fármaco oral contra la disfunción eréctil.",
+    "fr": "La FDA américaine approuve le sildénafil, premier médicament oral contre la dysfonction érectile.",
+    "de": "Die US-Behörde FDA lässt Sildenafil zu, das erste orale Medikament gegen erektile Dysfunktion."
+   }
+  },
+  {
+   "year": 1854,
+   "md": "03-28",
+   "title": {
+    "it": "Francia e Regno Unito in guerra con la Russia",
+    "en": "France and Britain declare war on Russia",
+    "es": "Francia y Reino Unido declaran la guerra a Rusia",
+    "fr": "La France et le Royaume-Uni déclarent la guerre à la Russie",
+    "de": "Frankreich und Großbritannien erklären Russland den Krieg"
+   },
+   "text": {
+    "it": "Le due potenze entrano nella guerra di Crimea al fianco dell’Impero ottomano.",
+    "en": "The two powers enter the Crimean War on the side of the Ottoman Empire.",
+    "es": "Las dos potencias entran en la guerra de Crimea junto al Imperio otomano.",
+    "fr": "Les deux puissances entrent dans la guerre de Crimée aux côtés de l’Empire ottoman.",
+    "de": "Beide Mächte treten an der Seite des Osmanischen Reiches in den Krimkrieg ein."
+   }
+  },
+  {
+   "year": 1930,
+   "md": "03-28",
+   "title": {
+    "it": "Istanbul e Ankara, nomi ufficiali",
+    "en": "Istanbul and Ankara become official names",
+    "es": "Estambul y Ankara, nombres oficiales",
+    "fr": "Istanbul et Ankara, noms officiels",
+    "de": "Istanbul und Ankara werden offizielle Namen"
+   },
+   "text": {
+    "it": "La Turchia impone all’estero i nomi moderni al posto di Costantinopoli e Angora.",
+    "en": "Turkey requires the modern names abroad in place of Constantinople and Angora.",
+    "es": "Turquía impone en el exterior los nombres modernos en lugar de Constantinopla y Angora.",
+    "fr": "La Turquie impose à l’étranger les noms modernes à la place de Constantinople et d’Angora.",
+    "de": "Die Türkei setzt im Ausland die modernen Namen anstelle von Konstantinopel und Angora durch."
+   }
+  },
+  {
+   "year": 1979,
+   "md": "03-28",
+   "title": {
+    "it": "Three Mile Island",
+    "en": "Three Mile Island accident",
+    "es": "El accidente de Three Mile Island",
+    "fr": "L’accident de Three Mile Island",
+    "de": "Unfall von Three Mile Island"
+   },
+   "text": {
+    "it": "In Pennsylvania un guasto causa la fusione parziale del nocciolo di un reattore nucleare.",
+    "en": "In Pennsylvania a malfunction causes a partial meltdown of a nuclear reactor core.",
+    "es": "En Pensilvania una avería provoca la fusión parcial del núcleo de un reactor nuclear.",
+    "fr": "En Pennsylvanie, une défaillance provoque la fusion partielle du cœur d’un réacteur nucléaire.",
+    "de": "In Pennsylvania führt eine Störung zur teilweisen Kernschmelze in einem Atomreaktor."
+   }
+  },
+  {
+   "year": 1790,
+   "md": "03-29",
+   "title": {
+    "it": "Nasce John Tyler",
+    "en": "John Tyler is born",
+    "es": "Nace John Tyler",
+    "fr": "Naissance de John Tyler",
+    "de": "John Tyler wird geboren"
+   },
+   "text": {
+    "it": "Il futuro decimo presidente degli Stati Uniti nasce in Virginia.",
+    "en": "The future tenth president of the United States is born in Virginia.",
+    "es": "El futuro décimo presidente de Estados Unidos nace en Virginia.",
+    "fr": "Le futur dixième président des États-Unis naît en Virginie.",
+    "de": "Der spätere zehnte Präsident der USA wird in Virginia geboren."
+   }
+  },
+  {
+   "year": 1974,
+   "md": "03-29",
+   "title": {
+    "it": "Scoperto l’esercito di terracotta",
+    "en": "The Terracotta Army is discovered",
+    "es": "Descubierto el ejército de terracota",
+    "fr": "Découverte de l’armée de terre cuite",
+    "de": "Die Terrakotta-Armee wird entdeckt"
+   },
+   "text": {
+    "it": "Alcuni contadini cinesi, scavando un pozzo, trovano le prime statue della tomba del primo imperatore Qin Shi Huang.",
+    "en": "Chinese farmers digging a well find the first statues of the tomb of the first emperor Qin Shi Huang.",
+    "es": "Unos campesinos chinos, al excavar un pozo, encuentran las primeras estatuas de la tumba del primer emperador Qin Shi Huang.",
+    "fr": "Des paysans chinois, en creusant un puits, trouvent les premières statues de la tombe du premier empereur Qin Shi Huang.",
+    "de": "Chinesische Bauern finden beim Brunnenbau die ersten Statuen aus dem Grab des ersten Kaisers Qin Shihuangdi."
+   }
+  },
+  {
+   "year": 2004,
+   "md": "03-29",
+   "title": {
+    "it": "Sette nuovi Paesi nella NATO",
+    "en": "Seven new members join NATO",
+    "es": "Siete nuevos países ingresan en la OTAN",
+    "fr": "Sept nouveaux pays rejoignent l’OTAN",
+    "de": "Sieben neue Mitglieder in der NATO"
+   },
+   "text": {
+    "it": "Bulgaria, Estonia, Lettonia, Lituania, Romania, Slovacchia e Slovenia aderiscono all’Alleanza atlantica.",
+    "en": "Bulgaria, Estonia, Latvia, Lithuania, Romania, Slovakia and Slovenia join the Atlantic Alliance.",
+    "es": "Bulgaria, Estonia, Letonia, Lituania, Rumanía, Eslovaquia y Eslovenia ingresan en la Alianza Atlántica.",
+    "fr": "La Bulgarie, l’Estonie, la Lettonie, la Lituanie, la Roumanie, la Slovaquie et la Slovénie rejoignent l’Alliance atlantique.",
+    "de": "Bulgarien, Estland, Lettland, Litauen, Rumänien, die Slowakei und Slowenien treten dem Atlantischen Bündnis bei."
+   }
+  },
+  {
+   "year": 1856,
+   "md": "03-30",
+   "title": {
+    "it": "La pace di Parigi",
+    "en": "The Peace of Paris",
+    "es": "La paz de París",
+    "fr": "La paix de Paris",
+    "de": "Der Friede von Paris"
+   },
+   "text": {
+    "it": "Finisce la guerra di Crimea: la Russia perde il predominio sul Mar Nero.",
+    "en": "The Crimean War ends: Russia loses its dominance in the Black Sea.",
+    "es": "Termina la guerra de Crimea: Rusia pierde su predominio en el mar Negro.",
+    "fr": "La guerre de Crimée s’achève : la Russie perd sa domination sur la mer Noire.",
+    "de": "Der Krimkrieg endet: Russland verliert seine Vormachtstellung im Schwarzen Meer."
+   }
+  },
+  {
+   "year": 1867,
+   "md": "03-30",
+   "title": {
+    "it": "Gli USA comprano l’Alaska",
+    "en": "The US buys Alaska",
+    "es": "EE. UU. compra Alaska",
+    "fr": "Les États-Unis achètent l’Alaska",
+    "de": "Die USA kaufen Alaska"
+   },
+   "text": {
+    "it": "Il segretario di Stato Seward conclude l’acquisto dalla Russia per 7,2 milioni di dollari.",
+    "en": "Secretary of State Seward concludes the purchase from Russia for $7.2 million.",
+    "es": "El secretario de Estado Seward cierra la compra a Rusia por 7,2 millones de dólares.",
+    "fr": "Le secrétaire d’État Seward conclut l’achat à la Russie pour 7,2 millions de dollars.",
+    "de": "Außenminister Seward schließt den Kauf von Russland für 7,2 Millionen Dollar ab."
+   }
+  },
+  {
+   "year": 1981,
+   "md": "03-30",
+   "title": {
+    "it": "L’attentato a Reagan",
+    "en": "The attempt on Reagan’s life",
+    "es": "El atentado contra Reagan",
+    "fr": "L’attentat contre Reagan",
+    "de": "Das Attentat auf Reagan"
+   },
+   "text": {
+    "it": "A Washington il presidente è ferito da un colpo di pistola davanti a un hotel, solo due mesi dopo l’insediamento.",
+    "en": "In Washington the president is shot outside a hotel, only two months into his term.",
+    "es": "En Washington el presidente es herido de un disparo ante un hotel, apenas dos meses después de asumir.",
+    "fr": "À Washington, le président est blessé par balle devant un hôtel, deux mois seulement après son investiture.",
+    "de": "In Washington wird der Präsident vor einem Hotel angeschossen, nur zwei Monate nach Amtsantritt."
+   }
+  },
+  {
+   "year": 1492,
+   "md": "03-31",
+   "title": {
+    "it": "L’editto dell’Alhambra",
+    "en": "The Alhambra Decree",
+    "es": "El Edicto de la Alhambra",
+    "fr": "L’édit de l’Alhambra",
+    "de": "Das Alhambra-Edikt"
+   },
+   "text": {
+    "it": "I Re Cattolici ordinano l’espulsione degli ebrei che non accettino il battesimo da Spagna e domini.",
+    "en": "The Catholic Monarchs order the expulsion from Spain and its dominions of Jews who refuse baptism.",
+    "es": "Los Reyes Católicos ordenan la expulsión de España y sus dominios de los judíos que no acepten el bautismo.",
+    "fr": "Les Rois Catholiques ordonnent l’expulsion d’Espagne et de ses domaines des juifs refusant le baptême.",
+    "de": "Die Katholischen Könige befehlen die Vertreibung der Juden, die sich nicht taufen lassen, aus Spanien und seinen Besitzungen."
+   }
+  },
+  {
+   "year": 1889,
+   "md": "03-31",
+   "title": {
+    "it": "Inaugurata la Torre Eiffel",
+    "en": "The Eiffel Tower is inaugurated",
+    "es": "Se inaugura la Torre Eiffel",
+    "fr": "Inauguration de la tour Eiffel",
+    "de": "Die Eiffelturm wird eingeweiht"
+   },
+   "text": {
+    "it": "Gustave Eiffel sale in cima alla torre di ferro costruita per l’Esposizione universale di Parigi.",
+    "en": "Gustave Eiffel climbs to the top of the iron tower built for the Paris World’s Fair.",
+    "es": "Gustave Eiffel sube a lo alto de la torre de hierro construida para la Exposición Universal de París.",
+    "fr": "Gustave Eiffel gravit le sommet de la tour de fer construite pour l’Exposition universelle de Paris.",
+    "de": "Gustave Eiffel besteigt die Spitze des für die Pariser Weltausstellung errichteten Eisenturms."
+   }
+  },
+  {
+   "year": 1991,
+   "md": "03-31",
+   "title": {
+    "it": "La Georgia vota per l’indipendenza",
+    "en": "Georgia votes for independence",
+    "es": "Georgia vota por la independencia",
+    "fr": "La Géorgie vote pour l’indépendance",
+    "de": "Georgien stimmt für die Unabhängigkeit"
+   },
+   "text": {
+    "it": "Un referendum approva la restaurazione dell’indipendenza dall’Unione Sovietica.",
+    "en": "A referendum approves the restoration of independence from the Soviet Union.",
+    "es": "Un referéndum aprueba la restauración de la independencia respecto de la Unión Soviética.",
+    "fr": "Un référendum approuve le rétablissement de l’indépendance vis-à-vis de l’Union soviétique.",
+    "de": "Ein Referendum billigt die Wiederherstellung der Unabhängigkeit von der Sowjetunion."
    }
   },
   {
