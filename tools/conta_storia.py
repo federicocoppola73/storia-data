@@ -54,6 +54,7 @@ CATEGORIE = {
             'scrittore': ['Q36180', 'Q49757', 'Q6625963', 'Q214917', 'Q4853732', 'Q11774202'],   # scrittore, poeta, romanziere, drammaturgo, autore per ragazzi, saggista
         },
         'escludi_tipi': ['scrittore'],
+        'forti': ['sovrano', 'condottiero', 'esploratore', 'politico'],
         'indizi': {'nascita': 'wdt:P569', 'luogo_nascita': 'wdt:P19', 'luogo_morte': 'wdt:P20', 'professione': 'wdt:P106',
                    'cittadinanza': 'wdt:P27', 'carica': 'wdt:P39', 'titolo': 'wdt:P97', 'conflitto': 'wdt:P607',
                    'causa_morte': 'wdt:P509', 'opera': 'wdt:P800', 'immagine': 'wdt:P18'},
@@ -239,6 +240,11 @@ def controlla_blocchi(cache, nome, cat, voci):
 
 
 def tipo_di(i, cat, per_tipo):
+    # un tipo escluso (es. scrittore) vince se la persona non ha anche un ruolo "forte" (sovrano, condottiero...):
+    # cosi' Shakespeare o Goethe vengono esclusi, Napoleone, Marco Polo e Gandhi restano
+    forti = cat.get('forti', [])
+    if any(i in per_tipo[t] for t in cat['escludi_tipi']) and not any(i in per_tipo[t] for t in forti):
+        return next(t for t in cat['escludi_tipi'] if i in per_tipo[t])
     for t in cat['tipi']:      # l'ordine della lista decide
         if i in per_tipo[t]:
             return t
