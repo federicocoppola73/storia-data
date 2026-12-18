@@ -25,6 +25,7 @@ PREFISSI_EXTRA = ('PREFIX p: <http://www.wikidata.org/prop/> PREFIX psv: <http:/
                   'PREFIX pq: <http://www.wikidata.org/prop/qualifier/> ')
 BLOCCO = 800        # voci per richiesta
 LIMITI = {'personaggi': 4500, 'battaglie': 2500, 'eventi': 2200}   # voci per categoria se non dai --max
+PAUSA = 0          # secondi di attesa dopo ogni richiesta riuscita (--pausa), per non farsi bloccare con 429
 MAX_ENTITA = 8      # al massimo tanti valori per indizio (partecipanti, comandanti...)
 CIRCA = 'Q5727902'  # "circa" nella qualifica "circostanza" (P1480)
 
@@ -97,6 +98,8 @@ def esegui(cache, chiave, query, campi):
         cache['q'][chiave] = [[r.get(c, {}).get('value') for c in campi] for r in righe]
         print(f'    {len(cache["q"][chiave])} righe')
         salva(cache)
+        if PAUSA:
+            time.sleep(PAUSA)
     return cache['q'][chiave]
 
 
@@ -222,8 +225,11 @@ def main(argv=None):
     ap.add_argument('--max', type=int, default=0, help="al massimo N voci per categoria (le piu' note); 0 = limiti predefiniti (4500/2500/2200)")
     ap.add_argument('--ricomincia', action='store_true', help="scarta quanto gia' scaricato per le categorie scelte (dopo aver rifatto il conteggio)")
     ap.add_argument('--endpoint', help='indirizzo di QLever da usare')
+    ap.add_argument('--pausa', type=int, default=0, help='secondi di attesa dopo ogni richiesta riuscita (es. 20 se QLever risponde 429)')
     ap.add_argument('--selftest', action='store_true')
     a = ap.parse_args(argv)
+    global PAUSA
+    PAUSA = a.pausa
     if a.selftest:
         return selftest()
     if a.endpoint:
