@@ -1,6 +1,1680 @@
 {
  "hand": [
   {
+   "year": 1804,
+   "md": "01-01",
+   "title": {
+    "it": "Indipendenza di Haiti",
+    "en": "Haiti declares independence",
+    "es": "Independencia de Haití",
+    "fr": "Indépendance d’Haïti",
+    "de": "Haiti erklärt seine Unabhängigkeit"
+   },
+   "text": {
+    "it": "Jean-Jacques Dessalines proclama l’indipendenza dalla Francia: nasce la prima repubblica nera dell’età moderna.",
+    "en": "Jean-Jacques Dessalines proclaims independence from France, creating the first Black republic of the modern age.",
+    "es": "Jean-Jacques Dessalines proclama la independencia de Francia: nace la primera república negra de la era moderna.",
+    "fr": "Jean-Jacques Dessalines proclame l’indépendance vis-à-vis de la France : naît la première république noire de l’époque moderne.",
+    "de": "Jean-Jacques Dessalines ruft die Unabhängigkeit von Frankreich aus: Die erste schwarze Republik der Neuzeit entsteht."
+   }
+  },
+  {
+   "year": 1863,
+   "md": "01-01",
+   "title": {
+    "it": "Proclamazione di emancipazione",
+    "en": "Emancipation Proclamation",
+    "es": "Proclamación de Emancipación",
+    "fr": "Proclamation d’émancipation",
+    "de": "Emanzipationsproklamation"
+   },
+   "text": {
+    "it": "Abraham Lincoln dichiara liberi gli schiavi nei territori ancora in rivolta contro gli Stati Uniti.",
+    "en": "Abraham Lincoln declares enslaved people free in the territories still in rebellion against the United States.",
+    "es": "Abraham Lincoln declara libres a los esclavos de los territorios aún en rebelión contra Estados Unidos.",
+    "fr": "Abraham Lincoln déclare libres les esclaves des territoires encore en rébellion contre les États-Unis.",
+    "de": "Abraham Lincoln erklärt die Sklaven in den noch aufständischen Gebieten für frei."
+   }
+  },
+  {
+   "year": 1958,
+   "md": "01-01",
+   "title": {
+    "it": "Nasce la CEE",
+    "en": "The EEC is born",
+    "es": "Nace la CEE",
+    "fr": "Naissance de la CEE",
+    "de": "Die EWG entsteht"
+   },
+   "text": {
+    "it": "Entra in vigore il trattato di Roma che istituisce la Comunità economica europea, precursore dell’Unione europea.",
+    "en": "The Treaty of Rome comes into force, creating the European Economic Community, forerunner of the European Union.",
+    "es": "Entra en vigor el Tratado de Roma que crea la Comunidad Económica Europea, precursora de la Unión Europea.",
+    "fr": "Le traité de Rome entre en vigueur et crée la Communauté économique européenne, ancêtre de l’Union européenne.",
+    "de": "Die Römischen Verträge treten in Kraft und begründen die Europäische Wirtschaftsgemeinschaft, die Vorläuferin der EU."
+   }
+  },
+  {
+   "year": 1492,
+   "md": "01-02",
+   "title": {
+    "it": "Cade Granada",
+    "en": "Granada falls",
+    "es": "Cae Granada",
+    "fr": "Chute de Grenade",
+    "de": "Granada fällt"
+   },
+   "text": {
+    "it": "Boabdil consegna la città ai Re Cattolici: finisce la Reconquista e l’ultimo regno musulmano in Spagna.",
+    "en": "Boabdil surrenders the city to the Catholic Monarchs, ending the Reconquista and the last Muslim kingdom in Spain.",
+    "es": "Boabdil entrega la ciudad a los Reyes Católicos: termina la Reconquista y el último reino musulmán de España.",
+    "fr": "Boabdil remet la ville aux Rois Catholiques : c’est la fin de la Reconquista et du dernier royaume musulman d’Espagne.",
+    "de": "Boabdil übergibt die Stadt den Katholischen Königen: Die Reconquista und das letzte muslimische Reich in Spanien enden."
+   }
+  },
+  {
+   "year": 1818,
+   "md": "01-02",
+   "title": {
+    "it": "Nasce l’Institution of Civil Engineers",
+    "en": "The Institution of Civil Engineers is founded",
+    "es": "Nace la Institution of Civil Engineers",
+    "fr": "Fondation de l’Institution of Civil Engineers",
+    "de": "Gründung der Institution of Civil Engineers"
+   },
+   "text": {
+    "it": "A Londra viene fondata una delle prime e più influenti associazioni al mondo di ingegneri civili.",
+    "en": "One of the first and most influential associations of civil engineers is founded in London.",
+    "es": "En Londres se funda una de las primeras y más influyentes asociaciones de ingenieros civiles del mundo.",
+    "fr": "Une des premières et des plus influentes associations d’ingénieurs civils au monde est fondée à Londres.",
+    "de": "In London wird einer der ersten und einflussreichsten Verbände für Bauingenieure der Welt gegründet."
+   }
+  },
+  {
+   "year": 1959,
+   "md": "01-02",
+   "title": {
+    "it": "Lancio di Luna 1",
+    "en": "Luna 1 is launched",
+    "es": "Lanzamiento de Luna 1",
+    "fr": "Lancement de Luna 1",
+    "de": "Start von Luna 1"
+   },
+   "text": {
+    "it": "L’Unione Sovietica lancia la prima sonda a passare nei pressi della Luna e a entrare in orbita attorno al Sole.",
+    "en": "The Soviet Union launches the first probe to pass near the Moon and orbit the Sun.",
+    "es": "La Unión Soviética lanza la primera sonda que pasa cerca de la Luna y entra en órbita solar.",
+    "fr": "L’Union soviétique lance la première sonde à passer près de la Lune et à orbiter autour du Soleil.",
+    "de": "Die Sowjetunion startet die erste Sonde, die am Mond vorbeifliegt und die Sonne umkreist."
+   }
+  },
+  {
+   "year": 1521,
+   "md": "01-03",
+   "title": {
+    "it": "Lutero scomunicato",
+    "en": "Luther is excommunicated",
+    "es": "Lutero es excomulgado",
+    "fr": "Luther est excommunié",
+    "de": "Luther wird exkommuniziert"
+   },
+   "text": {
+    "it": "Papa Leone X emana la bolla Decet Romanum Pontificem e scomunica Martin Lutero.",
+    "en": "Pope Leo X issues the bull Decet Romanum Pontificem and excommunicates Martin Luther.",
+    "es": "El papa León X emite la bula Decet Romanum Pontificem y excomulga a Martín Lutero.",
+    "fr": "Le pape Léon X promulgue la bulle Decet Romanum Pontificem et excommunie Martin Luther.",
+    "de": "Papst Leo X erlässt die Bulle Decet Romanum Pontificem und exkommuniziert Martin Luther."
+   }
+  },
+  {
+   "year": 1870,
+   "md": "01-03",
+   "title": {
+    "it": "Iniziano i lavori del ponte di Brooklyn",
+    "en": "Work begins on the Brooklyn Bridge",
+    "es": "Comienzan las obras del puente de Brooklyn",
+    "fr": "Début des travaux du pont de Brooklyn",
+    "de": "Baubeginn der Brooklyn Bridge"
+   },
+   "text": {
+    "it": "A New York parte la costruzione del grande ponte sospeso sull’East River, inaugurato nel 1883.",
+    "en": "Construction starts in New York on the great suspension bridge over the East River, opened in 1883.",
+    "es": "En Nueva York comienza la construcción del gran puente colgante sobre el East River, inaugurado en 1883.",
+    "fr": "À New York commence la construction du grand pont suspendu sur l’East River, inauguré en 1883.",
+    "de": "In New York beginnt der Bau der großen Hängebrücke über den East River, die 1883 eröffnet wird."
+   }
+  },
+  {
+   "year": 1959,
+   "md": "01-03",
+   "title": {
+    "it": "L’Alaska diventa il 49º Stato",
+    "en": "Alaska becomes the 49th state",
+    "es": "Alaska se convierte en el 49.º estado",
+    "fr": "L’Alaska devient le 49e État",
+    "de": "Alaska wird 49. Bundesstaat"
+   },
+   "text": {
+    "it": "Il presidente Eisenhower proclama l’ingresso dell’Alaska negli Stati Uniti.",
+    "en": "President Eisenhower proclaims Alaska’s admission to the United States.",
+    "es": "El presidente Eisenhower proclama el ingreso de Alaska en Estados Unidos.",
+    "fr": "Le président Eisenhower proclame l’admission de l’Alaska dans l’Union.",
+    "de": "Präsident Eisenhower verkündet die Aufnahme Alaskas in die Vereinigten Staaten."
+   }
+  },
+  {
+   "year": 1643,
+   "md": "01-04",
+   "title": {
+    "it": "Nasce Isaac Newton",
+    "en": "Isaac Newton is born",
+    "es": "Nace Isaac Newton",
+    "fr": "Naissance d’Isaac Newton",
+    "de": "Isaac Newton wird geboren"
+   },
+   "text": {
+    "it": "Il futuro padre della gravitazione universale nasce a Woolsthorpe (4 gennaio nel calendario gregoriano, 25 dicembre 1642 in quello giuliano).",
+    "en": "The future father of universal gravitation is born at Woolsthorpe (4 January in the Gregorian calendar, 25 December 1642 in the Julian).",
+    "es": "El futuro padre de la gravitación universal nace en Woolsthorpe (4 de enero en el calendario gregoriano, 25 de diciembre de 1642 en el juliano).",
+    "fr": "Le futur père de la gravitation universelle naît à Woolsthorpe (4 janvier dans le calendrier grégorien, 25 décembre 1642 dans le julien).",
+    "de": "Der spätere Begründer der Gravitationstheorie wird in Woolsthorpe geboren (4. Januar nach gregorianischem, 25. Dezember 1642 nach julianischem Kalender)."
+   }
+  },
+  {
+   "year": 1896,
+   "md": "01-04",
+   "title": {
+    "it": "Lo Utah diventa il 45º Stato",
+    "en": "Utah becomes the 45th state",
+    "es": "Utah se convierte en el 45.º estado",
+    "fr": "L’Utah devient le 45e État",
+    "de": "Utah wird 45. Bundesstaat"
+   },
+   "text": {
+    "it": "Dopo decenni di attesa, lo Utah è ammesso negli Stati Uniti.",
+    "en": "After decades of waiting, Utah is admitted to the United States.",
+    "es": "Tras décadas de espera, Utah es admitido en Estados Unidos.",
+    "fr": "Après des décennies d’attente, l’Utah est admis dans l’Union.",
+    "de": "Nach jahrzehntelangem Warten wird Utah in die Vereinigten Staaten aufgenommen."
+   }
+  },
+  {
+   "year": 1951,
+   "md": "01-04",
+   "title": {
+    "it": "Seul conquistata dai comunisti",
+    "en": "Seoul falls to communist forces",
+    "es": "Seúl cae en manos comunistas",
+    "fr": "Séoul tombe aux mains des communistes",
+    "de": "Seoul fällt an kommunistische Truppen"
+   },
+   "text": {
+    "it": "Durante la guerra di Corea, le truppe cinesi e nordcoreane entrano nella capitale sudcoreana.",
+    "en": "In the Korean War, Chinese and North Korean troops enter the South Korean capital.",
+    "es": "En la guerra de Corea, tropas chinas y norcoreanas entran en la capital surcoreana.",
+    "fr": "Pendant la guerre de Corée, les troupes chinoises et nord-coréennes entrent dans la capitale sud-coréenne.",
+    "de": "Im Koreakrieg ziehen chinesische und nordkoreanische Truppen in die südkoreanische Hauptstadt ein."
+   }
+  },
+  {
+   "year": 1919,
+   "md": "01-05",
+   "title": {
+    "it": "Nasce il Partito tedesco dei lavoratori",
+    "en": "The German Workers’ Party is founded",
+    "es": "Nace el Partido Obrero Alemán",
+    "fr": "Fondation du Parti ouvrier allemand",
+    "de": "Gründung der Deutschen Arbeiterpartei"
+   },
+   "text": {
+    "it": "A Monaco viene fondato il DAP, piccolo gruppo da cui nascerà il partito nazista.",
+    "en": "The DAP is founded in Munich, a small group from which the Nazi Party will emerge.",
+    "es": "En Múnich se funda el DAP, un pequeño grupo del que surgirá el partido nazi.",
+    "fr": "Le DAP est fondé à Munich, petit groupe dont naîtra le parti nazi.",
+    "de": "In München wird die DAP gegründet, eine kleine Gruppe, aus der die NSDAP hervorgehen wird."
+   }
+  },
+  {
+   "year": 1932,
+   "md": "01-05",
+   "title": {
+    "it": "Nasce Umberto Eco",
+    "en": "Umberto Eco is born",
+    "es": "Nace Umberto Eco",
+    "fr": "Naissance d’Umberto Eco",
+    "de": "Umberto Eco wird geboren"
+   },
+   "text": {
+    "it": "Lo scrittore, filosofo e semiologo, autore de Il nome della rosa, nasce ad Alessandria.",
+    "en": "The writer, philosopher and semiotician, author of The Name of the Rose, is born in Alessandria.",
+    "es": "El escritor, filósofo y semiólogo, autor de El nombre de la rosa, nace en Alessandria.",
+    "fr": "L’écrivain, philosophe et sémioticien, auteur du Nom de la rose, naît à Alexandrie (Piémont).",
+    "de": "Der Schriftsteller, Philosoph und Semiotiker, Autor von Der Name der Rose, wird in Alessandria geboren."
+   }
+  },
+  {
+   "year": 1933,
+   "md": "01-05",
+   "title": {
+    "it": "Iniziano i lavori del Golden Gate",
+    "en": "Work begins on the Golden Gate Bridge",
+    "es": "Comienzan las obras del Golden Gate",
+    "fr": "Début des travaux du Golden Gate",
+    "de": "Baubeginn der Golden Gate Bridge"
+   },
+   "text": {
+    "it": "A San Francisco parte la costruzione del celebre ponte sospeso, aperto nel 1937.",
+    "en": "Construction starts in San Francisco on the famous suspension bridge, opened in 1937.",
+    "es": "En San Francisco comienza la construcción del célebre puente colgante, abierto en 1937.",
+    "fr": "À San Francisco débute la construction du célèbre pont suspendu, ouvert en 1937.",
+    "de": "In San Francisco beginnt der Bau der berühmten Hängebrücke, die 1937 eröffnet wird."
+   }
+  },
+  {
+   "year": 1838,
+   "md": "01-06",
+   "title": {
+    "it": "Dimostrazione del telegrafo di Morse",
+    "en": "Morse shows his telegraph",
+    "es": "Demostración del telégrafo de Morse",
+    "fr": "Démonstration du télégraphe de Morse",
+    "de": "Morse führt seinen Telegrafen vor"
+   },
+   "text": {
+    "it": "Samuel Morse presenta in pubblico il suo sistema telegrafico a Morristown, nel New Jersey.",
+    "en": "Samuel Morse publicly demonstrates his telegraph system at Morristown, New Jersey.",
+    "es": "Samuel Morse presenta en público su sistema telegráfico en Morristown, Nueva Jersey.",
+    "fr": "Samuel Morse présente publiquement son système télégraphique à Morristown, dans le New Jersey.",
+    "de": "Samuel Morse führt sein Telegrafensystem in Morristown, New Jersey, öffentlich vor."
+   }
+  },
+  {
+   "year": 1912,
+   "md": "01-06",
+   "title": {
+    "it": "Il Nuovo Messico diventa il 47º Stato",
+    "en": "New Mexico becomes the 47th state",
+    "es": "Nuevo México se convierte en el 47.º estado",
+    "fr": "Le Nouveau-Mexique devient le 47e État",
+    "de": "New Mexico wird 47. Bundesstaat"
+   },
+   "text": {
+    "it": "Il Nuovo Messico viene ammesso nell’Unione.",
+    "en": "New Mexico is admitted to the Union.",
+    "es": "Nuevo México es admitido en la Unión.",
+    "fr": "Le Nouveau-Mexique est admis dans l’Union.",
+    "de": "New Mexico wird in die Union aufgenommen."
+   }
+  },
+  {
+   "year": 2021,
+   "md": "01-06",
+   "title": {
+    "it": "Assalto al Campidoglio",
+    "en": "Storming of the US Capitol",
+    "es": "Asalto al Capitolio",
+    "fr": "Assaut du Capitole",
+    "de": "Sturm auf das Kapitol"
+   },
+   "text": {
+    "it": "Una folla di sostenitori di Donald Trump irrompe nella sede del Congresso a Washington durante la certificazione del voto.",
+    "en": "A crowd of Donald Trump supporters storms Congress in Washington during the certification of the election.",
+    "es": "Una multitud de seguidores de Donald Trump irrumpe en el Congreso en Washington durante la certificación de las elecciones.",
+    "fr": "Une foule de partisans de Donald Trump envahit le Congrès à Washington lors de la certification de l’élection.",
+    "de": "Eine Menge von Anhängern Donald Trumps stürmt in Washington den Kongress, während die Wahl bestätigt wird."
+   }
+  },
+  {
+   "year": 1610,
+   "md": "01-07",
+   "title": {
+    "it": "Galileo scopre le lune di Giove",
+    "en": "Galileo sights Jupiter’s moons",
+    "es": "Galileo descubre las lunas de Júpiter",
+    "fr": "Galilée découvre les lunes de Jupiter",
+    "de": "Galilei entdeckt die Jupitermonde"
+   },
+   "text": {
+    "it": "Con il suo cannocchiale Galileo osserva i primi satelliti di Giove, prova che non tutto ruota attorno alla Terra.",
+    "en": "With his telescope Galileo observes the first moons of Jupiter, proof that not everything orbits the Earth.",
+    "es": "Con su telescopio Galileo observa las primeras lunas de Júpiter, prueba de que no todo gira alrededor de la Tierra.",
+    "fr": "Avec sa lunette Galilée observe les premières lunes de Jupiter, preuve que tout ne tourne pas autour de la Terre.",
+    "de": "Mit seinem Fernrohr beobachtet Galilei die ersten Jupitermonde – ein Beweis, dass nicht alles die Erde umkreist."
+   }
+  },
+  {
+   "year": 1785,
+   "md": "01-07",
+   "title": {
+    "it": "Prima traversata aerea della Manica",
+    "en": "First aerial crossing of the Channel",
+    "es": "Primera travesía aérea del Canal de la Mancha",
+    "fr": "Première traversée aérienne de la Manche",
+    "de": "Erste Luftüberquerung des Ärmelkanals"
+   },
+   "text": {
+    "it": "Jean-Pierre Blanchard e John Jeffries attraversano la Manica in pallone, da Dover a Guînes.",
+    "en": "Jean-Pierre Blanchard and John Jeffries cross the English Channel by balloon, from Dover to Guînes.",
+    "es": "Jean-Pierre Blanchard y John Jeffries cruzan el Canal de la Mancha en globo, de Dover a Guînes.",
+    "fr": "Jean-Pierre Blanchard et John Jeffries traversent la Manche en ballon, de Douvres à Guînes.",
+    "de": "Jean-Pierre Blanchard und John Jeffries überqueren den Ärmelkanal im Ballon, von Dover nach Guînes."
+   }
+  },
+  {
+   "year": 1953,
+   "md": "01-07",
+   "title": {
+    "it": "Truman annuncia la bomba H",
+    "en": "Truman announces the H-bomb",
+    "es": "Truman anuncia la bomba de hidrógeno",
+    "fr": "Truman annonce la bombe H",
+    "de": "Truman gibt die Wasserstoffbombe bekannt"
+   },
+   "text": {
+    "it": "Il presidente americano rivela che gli Stati Uniti hanno messo a punto la bomba all’idrogeno.",
+    "en": "The US president reveals that the United States has developed the hydrogen bomb.",
+    "es": "El presidente estadounidense revela que Estados Unidos ha desarrollado la bomba de hidrógeno.",
+    "fr": "Le président américain révèle que les États-Unis ont mis au point la bombe à hydrogène.",
+    "de": "Der US-Präsident gibt bekannt, dass die Vereinigten Staaten die Wasserstoffbombe entwickelt haben."
+   }
+  },
+  {
+   "year": 1642,
+   "md": "01-08",
+   "title": {
+    "it": "Muore Galileo Galilei",
+    "en": "Galileo Galilei dies",
+    "es": "Muere Galileo Galilei",
+    "fr": "Mort de Galileo Galilei",
+    "de": "Galileo Galilei stirbt"
+   },
+   "text": {
+    "it": "Lo scienziato pisano, padre del metodo sperimentale, muore ad Arcetri, vicino a Firenze, agli arresti domiciliari.",
+    "en": "The scientist from Pisa, father of the experimental method, dies at Arcetri near Florence, under house arrest.",
+    "es": "El científico pisano, padre del método experimental, muere en Arcetri, cerca de Florencia, bajo arresto domiciliario.",
+    "fr": "Le savant pisan, père de la méthode expérimentale, meurt à Arcetri, près de Florence, assigné à résidence.",
+    "de": "Der Gelehrte aus Pisa, Vater der experimentellen Methode, stirbt unter Hausarrest in Arcetri bei Florenz."
+   }
+  },
+  {
+   "year": 1918,
+   "md": "01-08",
+   "title": {
+    "it": "I Quattordici punti di Wilson",
+    "en": "Wilson’s Fourteen Points",
+    "es": "Los Catorce Puntos de Wilson",
+    "fr": "Les Quatorze points de Wilson",
+    "de": "Wilsons Vierzehn Punkte"
+   },
+   "text": {
+    "it": "Il presidente americano Woodrow Wilson presenta al Congresso il suo programma per una pace giusta dopo la Grande Guerra.",
+    "en": "US president Woodrow Wilson presents to Congress his program for a just peace after the Great War.",
+    "es": "El presidente Woodrow Wilson presenta al Congreso su programa para una paz justa tras la Gran Guerra.",
+    "fr": "Le président Woodrow Wilson présente au Congrès son programme pour une paix juste après la Grande Guerre.",
+    "de": "US-Präsident Woodrow Wilson legt dem Kongress sein Programm für einen gerechten Frieden nach dem Ersten Weltkrieg vor."
+   }
+  },
+  {
+   "year": 1935,
+   "md": "01-08",
+   "title": {
+    "it": "Nasce Elvis Presley",
+    "en": "Elvis Presley is born",
+    "es": "Nace Elvis Presley",
+    "fr": "Naissance d’Elvis Presley",
+    "de": "Elvis Presley wird geboren"
+   },
+   "text": {
+    "it": "Il futuro «re del rock and roll» nasce a Tupelo, nel Mississippi.",
+    "en": "The future “King of Rock and Roll” is born in Tupelo, Mississippi.",
+    "es": "El futuro «rey del rock and roll» nace en Tupelo, Misisipi.",
+    "fr": "Le futur « roi du rock and roll » naît à Tupelo, dans le Mississippi.",
+    "de": "Der spätere „King of Rock ’n’ Roll“ wird in Tupelo, Mississippi, geboren."
+   }
+  },
+  {
+   "year": 1793,
+   "md": "01-09",
+   "title": {
+    "it": "Il primo volo in pallone negli USA",
+    "en": "First balloon flight in the USA",
+    "es": "Primer vuelo en globo en EE. UU.",
+    "fr": "Premier vol en ballon aux États-Unis",
+    "de": "Erste Ballonfahrt in den USA"
+   },
+   "text": {
+    "it": "Jean-Pierre Blanchard si leva in pallone da Filadelfia davanti al presidente Washington.",
+    "en": "Jean-Pierre Blanchard rises in a balloon from Philadelphia before President Washington.",
+    "es": "Jean-Pierre Blanchard se eleva en globo desde Filadelfia ante el presidente Washington.",
+    "fr": "Jean-Pierre Blanchard s’élève en ballon depuis Philadelphie devant le président Washington.",
+    "de": "Jean-Pierre Blanchard steigt in Philadelphia vor Präsident Washington im Ballon auf."
+   }
+  },
+  {
+   "year": 1960,
+   "md": "01-09",
+   "title": {
+    "it": "Inizia la diga di Assuan",
+    "en": "Aswan High Dam construction begins",
+    "es": "Comienza la presa de Asuán",
+    "fr": "Début du haut barrage d’Assouan",
+    "de": "Baubeginn des Assuan-Staudamms"
+   },
+   "text": {
+    "it": "In Egitto prendono avvio i lavori della grande diga sul Nilo, che creerà il lago Nasser.",
+    "en": "In Egypt work starts on the great dam on the Nile, which will create Lake Nasser.",
+    "es": "En Egipto comienzan las obras de la gran presa del Nilo, que creará el lago Nasser.",
+    "fr": "En Égypte débutent les travaux du grand barrage sur le Nil, qui créera le lac Nasser.",
+    "de": "In Ägypten beginnt der Bau des großen Nildamms, der den Nassersee entstehen lässt."
+   }
+  },
+  {
+   "year": 2007,
+   "md": "01-09",
+   "title": {
+    "it": "Steve Jobs presenta l’iPhone",
+    "en": "Steve Jobs unveils the iPhone",
+    "es": "Steve Jobs presenta el iPhone",
+    "fr": "Steve Jobs dévoile l’iPhone",
+    "de": "Steve Jobs stellt das iPhone vor"
+   },
+   "text": {
+    "it": "A San Francisco Apple mostra il telefono che rivoluzionerà la telefonia mobile.",
+    "en": "In San Francisco Apple shows the phone that will revolutionize mobile telephony.",
+    "es": "En San Francisco Apple muestra el teléfono que revolucionará la telefonía móvil.",
+    "fr": "À San Francisco, Apple dévoile le téléphone qui va révolutionner la téléphonie mobile.",
+    "de": "In San Francisco zeigt Apple das Telefon, das die Mobiltelefonie revolutionieren wird."
+   }
+  },
+  {
+   "year": 1863,
+   "md": "01-10",
+   "title": {
+    "it": "Apre la metropolitana di Londra",
+    "en": "The London Underground opens",
+    "es": "Se inaugura el metro de Londres",
+    "fr": "Ouverture du métro de Londres",
+    "de": "Die Londoner U-Bahn wird eröffnet"
+   },
+   "text": {
+    "it": "Entra in funzione la Metropolitan Railway, la prima ferrovia metropolitana sotterranea del mondo.",
+    "en": "The Metropolitan Railway opens, the world’s first underground passenger railway.",
+    "es": "Entra en servicio el Metropolitan Railway, el primer ferrocarril metropolitano subterráneo del mundo.",
+    "fr": "Le Metropolitan Railway entre en service, premier chemin de fer métropolitain souterrain du monde.",
+    "de": "Die Metropolitan Railway nimmt den Betrieb auf, die erste unterirdische Stadtbahn der Welt."
+   }
+  },
+  {
+   "year": 1920,
+   "md": "01-10",
+   "title": {
+    "it": "Nasce la Società delle Nazioni",
+    "en": "The League of Nations is born",
+    "es": "Nace la Sociedad de Naciones",
+    "fr": "Naissance de la Société des Nations",
+    "de": "Der Völkerbund entsteht"
+   },
+   "text": {
+    "it": "Con l’entrata in vigore del Trattato di Versailles inizia l’attività della prima organizzazione mondiale per la pace.",
+    "en": "With the Treaty of Versailles in force, the first world organization for peace begins its work.",
+    "es": "Con la entrada en vigor del Tratado de Versalles empieza su actividad la primera organización mundial por la paz.",
+    "fr": "Avec l’entrée en vigueur du traité de Versailles, la première organisation mondiale pour la paix commence son activité.",
+    "de": "Mit dem Inkrafttreten des Versailler Vertrags beginnt die erste Weltfriedensorganisation ihre Arbeit."
+   }
+  },
+  {
+   "year": 1946,
+   "md": "01-10",
+   "title": {
+    "it": "Prima Assemblea generale dell’ONU",
+    "en": "First UN General Assembly",
+    "es": "Primera Asamblea General de la ONU",
+    "fr": "Première Assemblée générale de l’ONU",
+    "de": "Erste UN-Generalversammlung"
+   },
+   "text": {
+    "it": "A Londra si riuniscono per la prima volta i rappresentanti dei 51 Paesi membri delle Nazioni Unite.",
+    "en": "In London the representatives of the 51 member states of the United Nations meet for the first time.",
+    "es": "En Londres se reúnen por primera vez los representantes de los 51 Estados miembros de las Naciones Unidas.",
+    "fr": "À Londres se réunissent pour la première fois les représentants des 51 États membres des Nations unies.",
+    "de": "In London treten erstmals die Vertreter der 51 Mitgliedstaaten der Vereinten Nationen zusammen."
+   }
+  },
+  {
+   "year": 1922,
+   "md": "01-11",
+   "title": {
+    "it": "Prima iniezione di insulina",
+    "en": "First insulin injection",
+    "es": "Primera inyección de insulina",
+    "fr": "Première injection d’insuline",
+    "de": "Erste Insulinspritze"
+   },
+   "text": {
+    "it": "A Toronto il quattordicenne Leonard Thompson, malato di diabete, riceve la prima iniezione di insulina.",
+    "en": "In Toronto 14-year-old Leonard Thompson, suffering from diabetes, receives the first insulin injection.",
+    "es": "En Toronto el joven Leonard Thompson, de 14 años y diabético, recibe la primera inyección de insulina.",
+    "fr": "À Toronto, Leonard Thompson, 14 ans, diabétique, reçoit la première injection d’insuline.",
+    "de": "In Toronto erhält der 14-jährige Diabetiker Leonard Thompson die erste Insulinspritze."
+   }
+  },
+  {
+   "year": 1935,
+   "md": "01-11",
+   "title": {
+    "it": "Amelia Earhart sul Pacifico",
+    "en": "Amelia Earhart over the Pacific",
+    "es": "Amelia Earhart sobre el Pacífico",
+    "fr": "Amelia Earhart au-dessus du Pacifique",
+    "de": "Amelia Earhart über dem Pazifik"
+   },
+   "text": {
+    "it": "L’aviatrice americana parte da Honolulu per il primo volo solitario fino alla California.",
+    "en": "The American aviator takes off from Honolulu on the first solo flight to California.",
+    "es": "La aviadora estadounidense despega de Honolulu en el primer vuelo en solitario hasta California.",
+    "fr": "L’aviatrice américaine décolle d’Honolulu pour le premier vol en solitaire jusqu’en Californie.",
+    "de": "Die amerikanische Fliegerin startet in Honolulu zum ersten Alleinflug nach Kalifornien."
+   }
+  },
+  {
+   "year": 1964,
+   "md": "01-11",
+   "title": {
+    "it": "Il rapporto sul fumo negli USA",
+    "en": "The US report on smoking",
+    "es": "El informe sobre el tabaco en EE. UU.",
+    "fr": "Le rapport américain sur le tabac",
+    "de": "Der US-Bericht zum Rauchen"
+   },
+   "text": {
+    "it": "Il Surgeon General Luther Terry pubblica il rapporto che collega ufficialmente il fumo al cancro ai polmoni.",
+    "en": "Surgeon General Luther Terry publishes the report officially linking smoking to lung cancer.",
+    "es": "El Surgeon General Luther Terry publica el informe que vincula oficialmente el tabaco con el cáncer de pulmón.",
+    "fr": "Le Surgeon General Luther Terry publie le rapport reliant officiellement le tabac au cancer du poumon.",
+    "de": "Der Surgeon General Luther Terry veröffentlicht den Bericht, der Rauchen offiziell mit Lungenkrebs in Verbindung bringt."
+   }
+  },
+  {
+   "year": 1964,
+   "md": "01-12",
+   "title": {
+    "it": "Rivoluzione di Zanzibar",
+    "en": "Zanzibar Revolution",
+    "es": "Revolución de Zanzíbar",
+    "fr": "Révolution de Zanzibar",
+    "de": "Revolution in Sansibar"
+   },
+   "text": {
+    "it": "Un’insurrezione rovescia il sultano di Zanzibar; poco dopo l’isola si unirà al Tanganica dando vita alla Tanzania.",
+    "en": "An uprising overthrows the Sultan of Zanzibar; soon the island will join Tanganyika to form Tanzania.",
+    "es": "Una insurrección derroca al sultán de Zanzíbar; poco después la isla se unirá a Tanganica para formar Tanzania.",
+    "fr": "Un soulèvement renverse le sultan de Zanzibar ; peu après l’île s’unira au Tanganyika pour former la Tanzanie.",
+    "de": "Ein Aufstand stürzt den Sultan von Sansibar; bald darauf vereinigt sich die Insel mit Tanganjika zu Tansania."
+   }
+  },
+  {
+   "year": 1991,
+   "md": "01-12",
+   "title": {
+    "it": "Via libera all’uso della forza contro l’Iraq",
+    "en": "Congress authorizes force against Iraq",
+    "es": "Luz verde al uso de la fuerza contra Irak",
+    "fr": "Feu vert à l’usage de la force contre l’Irak",
+    "de": "Kongress genehmigt Gewalt gegen den Irak"
+   },
+   "text": {
+    "it": "Il Congresso americano autorizza l’intervento militare dopo l’invasione irachena del Kuwait.",
+    "en": "The US Congress authorizes military action after Iraq’s invasion of Kuwait.",
+    "es": "El Congreso estadounidense autoriza la acción militar tras la invasión iraquí de Kuwait.",
+    "fr": "Le Congrès américain autorise l’action militaire après l’invasion du Koweït par l’Irak.",
+    "de": "Der US-Kongress genehmigt nach dem irakischen Einmarsch in Kuwait einen Militäreinsatz."
+   }
+  },
+  {
+   "year": 2005,
+   "md": "01-12",
+   "title": {
+    "it": "Parte la sonda Deep Impact",
+    "en": "Deep Impact is launched",
+    "es": "Se lanza la sonda Deep Impact",
+    "fr": "Lancement de la sonde Deep Impact",
+    "de": "Start der Sonde Deep Impact"
+   },
+   "text": {
+    "it": "La NASA lancia la missione che lancerà un proiettile contro la cometa Tempel 1 per studiarne l’interno.",
+    "en": "NASA launches the mission that will send an impactor into comet Tempel 1 to study its interior.",
+    "es": "La NASA lanza la misión que enviará un proyectil contra el cometa Tempel 1 para estudiar su interior.",
+    "fr": "La NASA lance la mission qui enverra un impacteur sur la comète Tempel 1 pour en étudier l’intérieur.",
+    "de": "Die NASA startet die Mission, die einen Einschlagkörper auf den Kometen Tempel 1 schießen wird, um sein Inneres zu erforschen."
+   }
+  },
+  {
+   "year": 1898,
+   "md": "01-13",
+   "title": {
+    "it": "«J’accuse…!» di Zola",
+    "en": "Zola’s “J’accuse…!”",
+    "es": "«J’accuse…!» de Zola",
+    "fr": "« J’accuse…! » de Zola",
+    "de": "Zolas „J’accuse…!“"
+   },
+   "text": {
+    "it": "Émile Zola pubblica sul giornale L’Aurore la lettera aperta che denuncia le ingiustizie del caso Dreyfus.",
+    "en": "Émile Zola publishes in the newspaper L’Aurore the open letter denouncing the injustices of the Dreyfus affair.",
+    "es": "Émile Zola publica en el periódico L’Aurore la carta abierta que denuncia las injusticias del caso Dreyfus.",
+    "fr": "Émile Zola publie dans L’Aurore la lettre ouverte qui dénonce les injustices de l’affaire Dreyfus.",
+    "de": "Émile Zola veröffentlicht in der Zeitung L’Aurore den offenen Brief, der die Ungerechtigkeiten der Dreyfus-Affäre anprangert."
+   }
+  },
+  {
+   "year": 1910,
+   "md": "01-13",
+   "title": {
+    "it": "Prima trasmissione radio di un’opera",
+    "en": "First radio broadcast of an opera",
+    "es": "Primera emisión de radio de una ópera",
+    "fr": "Première émission radio d’un opéra",
+    "de": "Erste Radioübertragung einer Oper"
+   },
+   "text": {
+    "it": "Dal Metropolitan Opera di New York parte un esperimento radiofonico con la voce di Enrico Caruso.",
+    "en": "From the Metropolitan Opera in New York an early radio experiment carries the voice of Enrico Caruso.",
+    "es": "Desde el Metropolitan Opera de Nueva York parte un experimento radiofónico con la voz de Enrico Caruso.",
+    "fr": "Depuis le Metropolitan Opera de New York part une expérience radiophonique avec la voix d’Enrico Caruso.",
+    "de": "Von der Metropolitan Opera in New York geht ein Radioexperiment mit der Stimme Enrico Carusos auf Sendung."
+   }
+  },
+  {
+   "year": 1968,
+   "md": "01-13",
+   "title": {
+    "it": "Johnny Cash a Folsom Prison",
+    "en": "Johnny Cash at Folsom Prison",
+    "es": "Johnny Cash en Folsom Prison",
+    "fr": "Johnny Cash à Folsom Prison",
+    "de": "Johnny Cash in Folsom Prison"
+   },
+   "text": {
+    "it": "Il cantante americano registra dal vivo nel carcere californiano uno dei dischi più celebri della country.",
+    "en": "The American singer records live in the California prison one of country music’s most famous albums.",
+    "es": "El cantante estadounidense graba en directo en la cárcel californiana uno de los discos más famosos del country.",
+    "fr": "Le chanteur américain enregistre en direct dans la prison californienne l’un des albums les plus célèbres de la country.",
+    "de": "Der amerikanische Sänger nimmt im kalifornischen Gefängnis live eines der berühmtesten Countryalben auf."
+   }
+  },
+  {
+   "year": 1784,
+   "md": "01-14",
+   "title": {
+    "it": "Ratificato il Trattato di Parigi",
+    "en": "Treaty of Paris ratified",
+    "es": "Ratificado el Tratado de París",
+    "fr": "Ratification du traité de Paris",
+    "de": "Ratifizierung des Pariser Vertrags"
+   },
+   "text": {
+    "it": "Il Congresso americano ratifica il trattato che pone fine alla guerra d’indipendenza e riconosce gli Stati Uniti.",
+    "en": "The US Congress ratifies the treaty ending the War of Independence and recognizing the United States.",
+    "es": "El Congreso estadounidense ratifica el tratado que pone fin a la guerra de independencia y reconoce a Estados Unidos.",
+    "fr": "Le Congrès américain ratifie le traité qui met fin à la guerre d’indépendance et reconnaît les États-Unis.",
+    "de": "Der US-Kongress ratifiziert den Vertrag, der den Unabhängigkeitskrieg beendet und die Vereinigten Staaten anerkennt."
+   }
+  },
+  {
+   "year": 1814,
+   "md": "01-14",
+   "title": {
+    "it": "Trattato di Kiel",
+    "en": "Treaty of Kiel",
+    "es": "Tratado de Kiel",
+    "fr": "Traité de Kiel",
+    "de": "Frieden von Kiel"
+   },
+   "text": {
+    "it": "La Danimarca cede la Norvegia alla Svezia: dopo secoli di unione con Copenaghen, la Norvegia cambia sovrano.",
+    "en": "Denmark cedes Norway to Sweden: after centuries of union with Copenhagen, Norway changes sovereign.",
+    "es": "Dinamarca cede Noruega a Suecia: tras siglos de unión con Copenhague, Noruega cambia de soberano.",
+    "fr": "Le Danemark cède la Norvège à la Suède : après des siècles d’union avec Copenhague, la Norvège change de souverain.",
+    "de": "Dänemark tritt Norwegen an Schweden ab: Nach Jahrhunderten der Union mit Kopenhagen wechselt Norwegen den Herrscher."
+   }
+  },
+  {
+   "year": 2005,
+   "md": "01-14",
+   "title": {
+    "it": "Huygens atterra su Titano",
+    "en": "Huygens lands on Titan",
+    "es": "Huygens aterriza en Titán",
+    "fr": "Huygens se pose sur Titan",
+    "de": "Huygens landet auf Titan"
+   },
+   "text": {
+    "it": "La sonda europea tocca la superficie della maggiore luna di Saturno: il primo atterraggio nel Sistema solare esterno.",
+    "en": "The European probe touches down on Saturn’s largest moon: the first landing in the outer Solar System.",
+    "es": "La sonda europea toca la superficie de la mayor luna de Saturno: el primer aterrizaje en el Sistema Solar exterior.",
+    "fr": "La sonde européenne touche la surface de la plus grande lune de Saturne : premier atterrissage dans le Système solaire externe.",
+    "de": "Die europäische Sonde setzt auf dem größten Saturnmond auf: die erste Landung im äußeren Sonnensystem."
+   }
+  },
+  {
+   "year": 1759,
+   "md": "01-15",
+   "title": {
+    "it": "Apre il British Museum",
+    "en": "The British Museum opens",
+    "es": "Abre el Museo Británico",
+    "fr": "Ouverture du British Museum",
+    "de": "Eröffnung des British Museum"
+   },
+   "text": {
+    "it": "A Londra apre al pubblico uno dei più grandi musei del mondo, ospitato in Montagu House.",
+    "en": "One of the world’s greatest museums opens to the public in London, housed in Montagu House.",
+    "es": "Abre al público en Londres uno de los mayores museos del mundo, instalado en Montagu House.",
+    "fr": "L’un des plus grands musées du monde ouvre au public à Londres, installé à Montagu House.",
+    "de": "In London öffnet eines der größten Museen der Welt in Montagu House für die Öffentlichkeit."
+   }
+  },
+  {
+   "year": 1929,
+   "md": "01-15",
+   "title": {
+    "it": "Nasce Martin Luther King",
+    "en": "Martin Luther King is born",
+    "es": "Nace Martin Luther King",
+    "fr": "Naissance de Martin Luther King",
+    "de": "Martin Luther King wird geboren"
+   },
+   "text": {
+    "it": "Il futuro leader dei diritti civili degli afroamericani nasce ad Atlanta.",
+    "en": "The future leader of the African American civil rights movement is born in Atlanta.",
+    "es": "El futuro líder de los derechos civiles de los afroamericanos nace en Atlanta.",
+    "fr": "Le futur leader des droits civiques des Afro-Américains naît à Atlanta.",
+    "de": "Der spätere Anführer der Bürgerrechtsbewegung der Afroamerikaner wird in Atlanta geboren."
+   }
+  },
+  {
+   "year": 2001,
+   "md": "01-15",
+   "title": {
+    "it": "Nasce Wikipedia",
+    "en": "Wikipedia is launched",
+    "es": "Nace Wikipedia",
+    "fr": "Lancement de Wikipédia",
+    "de": "Wikipedia startet"
+   },
+   "text": {
+    "it": "Viene lanciata l’enciclopedia online libera e collaborativa, oggi in oltre trecento lingue.",
+    "en": "The free, collaborative online encyclopedia is launched, now in over three hundred languages.",
+    "es": "Se lanza la enciclopedia libre y colaborativa en línea, hoy en más de trescientos idiomas.",
+    "fr": "Est lancée l’encyclopédie en ligne libre et collaborative, aujourd’hui en plus de trois cents langues.",
+    "de": "Die freie, gemeinschaftlich erstellte Online-Enzyklopädie geht an den Start, heute in über dreihundert Sprachen."
+   }
+  },
+  {
+   "year": 1556,
+   "md": "01-16",
+   "title": {
+    "it": "Carlo V abdica in Spagna",
+    "en": "Charles V abdicates the Spanish crown",
+    "es": "Carlos V abdica la corona de España",
+    "fr": "Charles Quint abdique la couronne d’Espagne",
+    "de": "Karl V. verzichtet auf die spanische Krone"
+   },
+   "text": {
+    "it": "L’imperatore cede la corona spagnola al figlio Filippo II, che regnerà sul più vasto impero dell’epoca.",
+    "en": "The emperor hands the Spanish crown to his son Philip II, who will rule the vastest empire of the age.",
+    "es": "El emperador cede la corona española a su hijo Felipe II, que reinará sobre el mayor imperio de la época.",
+    "fr": "L’empereur cède la couronne d’Espagne à son fils Philippe II, qui régnera sur le plus vaste empire de l’époque.",
+    "de": "Der Kaiser überträgt die spanische Krone an seinen Sohn Philipp II., der das größte Reich seiner Zeit regieren wird."
+   }
+  },
+  {
+   "year": 1919,
+   "md": "01-16",
+   "title": {
+    "it": "Ratificato il XVIII emendamento",
+    "en": "18th Amendment ratified",
+    "es": "Ratificada la 18.ª enmienda",
+    "fr": "Ratification du 18e amendement",
+    "de": "18. Verfassungszusatz ratifiziert"
+   },
+   "text": {
+    "it": "Con il voto del Nebraska gli Stati Uniti ratificano il divieto nazionale di alcolici: il proibizionismo scatterà l’anno dopo.",
+    "en": "With Nebraska’s vote the United States ratifies the national ban on alcohol: Prohibition will start the following year.",
+    "es": "Con el voto de Nebraska Estados Unidos ratifica la prohibición nacional del alcohol: la ley seca comenzará al año siguiente.",
+    "fr": "Avec le vote du Nebraska, les États-Unis ratifient l’interdiction nationale de l’alcool : la Prohibition débutera l’année suivante.",
+    "de": "Mit der Stimme Nebraskas ratifizieren die USA das landesweite Alkoholverbot: Die Prohibition beginnt im Jahr darauf."
+   }
+  },
+  {
+   "year": 1979,
+   "md": "01-16",
+   "title": {
+    "it": "Lo scià lascia l’Iran",
+    "en": "The Shah leaves Iran",
+    "es": "El sah abandona Irán",
+    "fr": "Le chah quitte l’Iran",
+    "de": "Der Schah verlässt den Iran"
+   },
+   "text": {
+    "it": "Mohammad Reza Pahlavi lascia il Paese tra le proteste: è l’inizio della fine della monarchia e della rivoluzione islamica.",
+    "en": "Mohammad Reza Pahlavi leaves the country amid protests: the beginning of the end of the monarchy and of the Islamic Revolution.",
+    "es": "Mohamed Reza Pahlevi abandona el país entre protestas: es el principio del fin de la monarquía y de la revolución islámica.",
+    "fr": "Mohammad Reza Pahlavi quitte le pays au milieu des manifestations : c’est le début de la fin de la monarchie et de la révolution islamique.",
+    "de": "Mohammad Reza Pahlavi verlässt inmitten von Protesten das Land: der Anfang vom Ende der Monarchie und der Beginn der Islamischen Revolution."
+   }
+  },
+  {
+   "year": 1773,
+   "md": "01-17",
+   "title": {
+    "it": "Cook oltrepassa il Circolo Polare Antartico",
+    "en": "Cook crosses the Antarctic Circle",
+    "es": "Cook cruza el Círculo Polar Antártico",
+    "fr": "Cook franchit le cercle polaire antarctique",
+    "de": "Cook überquert den Südpolarkreis"
+   },
+   "text": {
+    "it": "James Cook è il primo navigatore documentato a superare il Circolo Polare Antartico.",
+    "en": "James Cook becomes the first documented navigator to cross the Antarctic Circle.",
+    "es": "James Cook es el primer navegante documentado en cruzar el Círculo Polar Antártico.",
+    "fr": "James Cook est le premier navigateur attesté à franchir le cercle polaire antarctique.",
+    "de": "James Cook ist der erste belegte Seefahrer, der den Südpolarkreis überquert."
+   }
+  },
+  {
+   "year": 1893,
+   "md": "01-17",
+   "title": {
+    "it": "Rovesciata la monarchia hawaiana",
+    "en": "Hawaiian monarchy overthrown",
+    "es": "Derrocada la monarquía hawaiana",
+    "fr": "Chute de la monarchie hawaïenne",
+    "de": "Sturz der hawaiianischen Monarchie"
+   },
+   "text": {
+    "it": "Un gruppo di uomini d’affari, sostenuto da marines americani, depone la regina Liliʻuokalani.",
+    "en": "A group of businessmen, backed by US Marines, deposes Queen Liliʻuokalani.",
+    "es": "Un grupo de empresarios, apoyado por marines estadounidenses, depone a la reina Liliʻuokalani.",
+    "fr": "Un groupe d’hommes d’affaires, soutenu par des marines américains, dépose la reine Liliʻuokalani.",
+    "de": "Eine Gruppe von Geschäftsleuten setzt mit Unterstützung US-amerikanischer Marines Königin Liliʻuokalani ab."
+   }
+  },
+  {
+   "year": 1991,
+   "md": "01-17",
+   "title": {
+    "it": "Inizia la guerra del Golfo",
+    "en": "The Gulf War begins",
+    "es": "Comienza la guerra del Golfo",
+    "fr": "Début de la guerre du Golfe",
+    "de": "Beginn des Golfkriegs"
+   },
+   "text": {
+    "it": "La coalizione guidata dagli Stati Uniti lancia l’operazione Desert Storm contro l’Iraq di Saddam Hussein.",
+    "en": "The US-led coalition launches Operation Desert Storm against Saddam Hussein’s Iraq.",
+    "es": "La coalición liderada por Estados Unidos lanza la operación Tormenta del Desierto contra el Irak de Sadam Huseín.",
+    "fr": "La coalition menée par les États-Unis lance l’opération Tempête du désert contre l’Irak de Saddam Hussein.",
+    "de": "Die von den USA geführte Koalition startet die Operation Desert Storm gegen den Irak Saddam Husseins."
+   }
+  },
+  {
+   "year": 1778,
+   "md": "01-18",
+   "title": {
+    "it": "Cook raggiunge le Hawaii",
+    "en": "Cook reaches Hawaii",
+    "es": "Cook llega a Hawái",
+    "fr": "Cook atteint Hawaï",
+    "de": "Cook erreicht Hawaii"
+   },
+   "text": {
+    "it": "James Cook avvista le isole Hawaii, che battezza «isole Sandwich».",
+    "en": "James Cook sights the Hawaiian Islands, which he names the “Sandwich Islands”.",
+    "es": "James Cook avista las islas Hawái, que bautiza como «islas Sandwich».",
+    "fr": "James Cook aperçoit les îles Hawaï, qu’il baptise « îles Sandwich ».",
+    "de": "James Cook sichtet die hawaiianischen Inseln, die er „Sandwich-Inseln“ nennt."
+   }
+  },
+  {
+   "year": 1871,
+   "md": "01-18",
+   "title": {
+    "it": "Proclamazione dell’Impero tedesco",
+    "en": "Proclamation of the German Empire",
+    "es": "Proclamación del Imperio alemán",
+    "fr": "Proclamation de l’Empire allemand",
+    "de": "Ausrufung des Deutschen Kaiserreichs"
+   },
+   "text": {
+    "it": "Nella Sala degli Specchi di Versailles Guglielmo I è proclamato imperatore: la Germania è unita.",
+    "en": "In the Hall of Mirrors at Versailles William I is proclaimed emperor: Germany is united.",
+    "es": "En el Salón de los Espejos de Versalles Guillermo I es proclamado emperador: Alemania queda unificada.",
+    "fr": "Dans la galerie des Glaces de Versailles, Guillaume Ier est proclamé empereur : l’Allemagne est unifiée.",
+    "de": "Im Spiegelsaal von Versailles wird Wilhelm I. zum Kaiser ausgerufen: Deutschland ist geeint."
+   }
+  },
+  {
+   "year": 1919,
+   "md": "01-18",
+   "title": {
+    "it": "Si apre la Conferenza di pace di Parigi",
+    "en": "Paris Peace Conference opens",
+    "es": "Se abre la Conferencia de Paz de París",
+    "fr": "Ouverture de la Conférence de paix de Paris",
+    "de": "Eröffnung der Pariser Friedenskonferenz"
+   },
+   "text": {
+    "it": "Le potenze vincitrici della Prima guerra mondiale si riuniscono per definire i trattati di pace.",
+    "en": "The victorious powers of the First World War meet to draw up the peace treaties.",
+    "es": "Las potencias vencedoras de la Primera Guerra Mundial se reúnen para definir los tratados de paz.",
+    "fr": "Les puissances victorieuses de la Première Guerre mondiale se réunissent pour élaborer les traités de paix.",
+    "de": "Die Siegermächte des Ersten Weltkriegs kommen zusammen, um die Friedensverträge auszuarbeiten."
+   }
+  },
+  {
+   "year": 1809,
+   "md": "01-19",
+   "title": {
+    "it": "Nasce Edgar Allan Poe",
+    "en": "Edgar Allan Poe is born",
+    "es": "Nace Edgar Allan Poe",
+    "fr": "Naissance d’Edgar Allan Poe",
+    "de": "Edgar Allan Poe wird geboren"
+   },
+   "text": {
+    "it": "Il maestro del racconto del terrore e del giallo nasce a Boston.",
+    "en": "The master of the horror tale and detective story is born in Boston.",
+    "es": "El maestro del cuento de terror y del relato policial nace en Boston.",
+    "fr": "Le maître du récit d’horreur et du roman policier naît à Boston.",
+    "de": "Der Meister der Schauergeschichte und der Detektivgeschichte wird in Boston geboren."
+   }
+  },
+  {
+   "year": 1915,
+   "md": "01-19",
+   "title": {
+    "it": "Primi raid di Zeppelin sull’Inghilterra",
+    "en": "First Zeppelin raids on Britain",
+    "es": "Primeras incursiones de zepelines sobre Inglaterra",
+    "fr": "Premiers raids de zeppelins sur l’Angleterre",
+    "de": "Erste Zeppelin-Angriffe auf England"
+   },
+   "text": {
+    "it": "Dirigibili tedeschi bombardano Great Yarmouth e King’s Lynn: è il primo attacco aereo strategico contro la Gran Bretagna.",
+    "en": "German airships bomb Great Yarmouth and King’s Lynn, the first strategic air attack on Britain.",
+    "es": "Dirigibles alemanes bombardean Great Yarmouth y King’s Lynn: es el primer ataque aéreo estratégico contra Gran Bretaña.",
+    "fr": "Des dirigeables allemands bombardent Great Yarmouth et King’s Lynn : première attaque aérienne stratégique contre la Grande-Bretagne.",
+    "de": "Deutsche Luftschiffe bombardieren Great Yarmouth und King’s Lynn: der erste strategische Luftangriff auf Großbritannien."
+   }
+  },
+  {
+   "year": 2006,
+   "md": "01-19",
+   "title": {
+    "it": "Parte la sonda New Horizons",
+    "en": "New Horizons is launched",
+    "es": "Se lanza New Horizons",
+    "fr": "Lancement de New Horizons",
+    "de": "Start von New Horizons"
+   },
+   "text": {
+    "it": "La NASA lancia la sonda destinata a esplorare Plutone, che raggiungerà nel 2015.",
+    "en": "NASA launches the probe bound for Pluto, which it will reach in 2015.",
+    "es": "La NASA lanza la sonda destinada a explorar Plutón, al que llegará en 2015.",
+    "fr": "La NASA lance la sonde destinée à explorer Pluton, qu’elle atteindra en 2015.",
+    "de": "Die NASA startet die Sonde zum Pluto, den sie 2015 erreichen wird."
+   }
+  },
+  {
+   "year": 1942,
+   "md": "01-20",
+   "title": {
+    "it": "Conferenza di Wannsee",
+    "en": "Wannsee Conference",
+    "es": "Conferencia de Wannsee",
+    "fr": "Conférence de Wannsee",
+    "de": "Wannsee-Konferenz"
+   },
+   "text": {
+    "it": "Alti funzionari nazisti si riuniscono a Berlino per coordinare l’organizzazione della cosiddetta «soluzione finale».",
+    "en": "Senior Nazi officials meet in Berlin to coordinate the organization of the so-called “Final Solution”.",
+    "es": "Altos funcionarios nazis se reúnen en Berlín para coordinar la organización de la llamada «solución final».",
+    "fr": "De hauts responsables nazis se réunissent à Berlin pour coordonner l’organisation de la prétendue « solution finale ».",
+    "de": "Hohe NS-Funktionäre treffen sich in Berlin, um die Organisation der sogenannten „Endlösung“ zu koordinieren."
+   }
+  },
+  {
+   "year": 1961,
+   "md": "01-20",
+   "title": {
+    "it": "Kennedy giura come presidente",
+    "en": "Kennedy sworn in as president",
+    "es": "Kennedy jura como presidente",
+    "fr": "Kennedy prête serment",
+    "de": "Kennedy wird vereidigt"
+   },
+   "text": {
+    "it": "John F. Kennedy diventa il 35º presidente degli Stati Uniti e invita gli americani a chiedersi cosa possono fare per il Paese.",
+    "en": "John F. Kennedy becomes the 35th US president and urges Americans to ask what they can do for their country.",
+    "es": "John F. Kennedy se convierte en el 35.º presidente de EE. UU. e invita a los estadounidenses a preguntarse qué pueden hacer por su país.",
+    "fr": "John F. Kennedy devient le 35e président des États-Unis et invite les Américains à se demander ce qu’ils peuvent faire pour leur pays.",
+    "de": "John F. Kennedy wird 35. Präsident der USA und ruft die Amerikaner auf zu fragen, was sie für ihr Land tun können."
+   }
+  },
+  {
+   "year": 2009,
+   "md": "01-20",
+   "title": {
+    "it": "Obama si insedia",
+    "en": "Obama takes office",
+    "es": "Obama asume el cargo",
+    "fr": "Obama prend ses fonctions",
+    "de": "Obama tritt sein Amt an"
+   },
+   "text": {
+    "it": "Barack Obama giura come 44º presidente: è il primo afroamericano a guidare gli Stati Uniti.",
+    "en": "Barack Obama is sworn in as 44th president, the first African American to lead the United States.",
+    "es": "Barack Obama jura como 44.º presidente: es el primer afroamericano al frente de Estados Unidos.",
+    "fr": "Barack Obama prête serment comme 44e président : c’est le premier Afro-Américain à diriger les États-Unis.",
+    "de": "Barack Obama wird als 44. Präsident vereidigt: der erste Afroamerikaner an der Spitze der USA."
+   }
+  },
+  {
+   "year": 1924,
+   "md": "01-21",
+   "title": {
+    "it": "Muore Vladimir Lenin",
+    "en": "Vladimir Lenin dies",
+    "es": "Muere Vladimir Lenin",
+    "fr": "Mort de Vladimir Lenin",
+    "de": "Vladimir Lenin stirbt"
+   },
+   "text": {
+    "it": "Il leader della Rivoluzione d’ottobre e fondatore dello Stato sovietico muore a Gorki, vicino a Mosca.",
+    "en": "The leader of the October Revolution and founder of the Soviet state dies at Gorki, near Moscow.",
+    "es": "El líder de la Revolución de Octubre y fundador del Estado soviético muere en Gorki, cerca de Moscú.",
+    "fr": "Le chef de la Révolution d’Octobre et fondateur de l’État soviétique meurt à Gorki, près de Moscou.",
+    "de": "Der Anführer der Oktoberrevolution und Gründer des Sowjetstaates stirbt in Gorki bei Moskau."
+   }
+  },
+  {
+   "year": 1954,
+   "md": "01-21",
+   "title": {
+    "it": "Varato il Nautilus",
+    "en": "USS Nautilus is launched",
+    "es": "Botadura del USS Nautilus",
+    "fr": "Mise à l’eau du USS Nautilus",
+    "de": "Stapellauf der USS Nautilus"
+   },
+   "text": {
+    "it": "Negli Stati Uniti viene varato il primo sottomarino a propulsione nucleare del mondo.",
+    "en": "In the United States the world’s first nuclear-powered submarine is launched.",
+    "es": "En Estados Unidos se bota el primer submarino de propulsión nuclear del mundo.",
+    "fr": "Aux États-Unis est mis à l’eau le premier sous-marin à propulsion nucléaire du monde.",
+    "de": "In den USA läuft das erste atomgetriebene U-Boot der Welt vom Stapel."
+   }
+  },
+  {
+   "year": 1976,
+   "md": "01-21",
+   "title": {
+    "it": "Il Concorde entra in servizio",
+    "en": "Concorde enters service",
+    "es": "El Concorde entra en servicio",
+    "fr": "Le Concorde entre en service",
+    "de": "Die Concorde geht in Dienst"
+   },
+   "text": {
+    "it": "Il supersonico anglo-francese inaugura i voli commerciali di linea, da Londra e Parigi.",
+    "en": "The Anglo-French supersonic airliner starts scheduled commercial flights from London and Paris.",
+    "es": "El supersónico anglo-francés inaugura los vuelos comerciales regulares desde Londres y París.",
+    "fr": "Le supersonique franco-britannique inaugure les vols commerciaux réguliers depuis Londres et Paris.",
+    "de": "Das britisch-französische Überschallflugzeug nimmt den Linienverkehr von London und Paris aus auf."
+   }
+  },
+  {
+   "year": 1901,
+   "md": "01-22",
+   "title": {
+    "it": "Muore la regina Vittoria",
+    "en": "Queen Victoria dies",
+    "es": "Muere la reina Victoria",
+    "fr": "Mort de la reine Victoria",
+    "de": "Königin Victoria stirbt"
+   },
+   "text": {
+    "it": "Si chiude a Osborne House, sull’isola di Wight, il regno di oltre 63 anni che ha dato il nome a un’epoca.",
+    "en": "At Osborne House on the Isle of Wight ends a reign of over 63 years that gave its name to an age.",
+    "es": "En Osborne House, en la isla de Wight, termina un reinado de más de 63 años que dio nombre a una época.",
+    "fr": "À Osborne House, sur l’île de Wight, s’achève un règne de plus de 63 ans qui a donné son nom à une époque.",
+    "de": "In Osborne House auf der Isle of Wight endet eine über 63-jährige Regierungszeit, die einem Zeitalter den Namen gab."
+   }
+  },
+  {
+   "year": 1973,
+   "md": "01-22",
+   "title": {
+    "it": "La sentenza Roe contro Wade",
+    "en": "Roe v. Wade decision",
+    "es": "La sentencia Roe contra Wade",
+    "fr": "L’arrêt Roe v. Wade",
+    "de": "Das Urteil Roe v. Wade"
+   },
+   "text": {
+    "it": "La Corte Suprema degli Stati Uniti riconosce a livello federale il diritto costituzionale all’aborto.",
+    "en": "The US Supreme Court recognizes a federal constitutional right to abortion.",
+    "es": "El Tribunal Supremo de Estados Unidos reconoce a nivel federal el derecho constitucional al aborto.",
+    "fr": "La Cour suprême des États-Unis reconnaît au niveau fédéral le droit constitutionnel à l’avortement.",
+    "de": "Der Oberste Gerichtshof der USA erkennt bundesweit ein verfassungsmäßiges Recht auf Abtreibung an."
+   }
+  },
+  {
+   "year": 2006,
+   "md": "01-22",
+   "title": {
+    "it": "Evo Morales presidente della Bolivia",
+    "en": "Evo Morales becomes president of Bolivia",
+    "es": "Evo Morales, presidente de Bolivia",
+    "fr": "Evo Morales président de la Bolivie",
+    "de": "Evo Morales wird Präsident Boliviens"
+   },
+   "text": {
+    "it": "Evo Morales giura come presidente: è il primo capo di Stato boliviano di origine indigena.",
+    "en": "Evo Morales is sworn in as president, Bolivia’s first head of state of indigenous origin.",
+    "es": "Evo Morales jura como presidente: es el primer jefe de Estado boliviano de origen indígena.",
+    "fr": "Evo Morales prête serment : c’est le premier chef d’État bolivien d’origine indigène.",
+    "de": "Evo Morales wird als Präsident vereidigt: Boliviens erstes Staatsoberhaupt indigener Herkunft."
+   }
+  },
+  {
+   "year": 1896,
+   "md": "01-23",
+   "title": {
+    "it": "Röntgen presenta i raggi X",
+    "en": "Röntgen presents X-rays",
+    "es": "Röntgen presenta los rayos X",
+    "fr": "Röntgen présente les rayons X",
+    "de": "Röntgen stellt die Röntgenstrahlen vor"
+   },
+   "text": {
+    "it": "A Würzburg Wilhelm Röntgen illustra pubblicamente la sua scoperta della nuova radiazione.",
+    "en": "At Würzburg Wilhelm Röntgen publicly presents his discovery of a new kind of radiation.",
+    "es": "En Wurzburgo Wilhelm Röntgen presenta públicamente su descubrimiento de una nueva radiación.",
+    "fr": "À Wurtzbourg, Wilhelm Röntgen présente publiquement sa découverte d’un nouveau rayonnement.",
+    "de": "In Würzburg stellt Wilhelm Röntgen seine Entdeckung der neuen Strahlung öffentlich vor."
+   }
+  },
+  {
+   "year": 1960,
+   "md": "01-23",
+   "title": {
+    "it": "Il Trieste tocca il fondo delle Marianne",
+    "en": "The Trieste reaches the Mariana Trench",
+    "es": "El Trieste toca el fondo de las Marianas",
+    "fr": "Le Trieste touche le fond des Mariannes",
+    "de": "Die Trieste erreicht den Marianengraben"
+   },
+   "text": {
+    "it": "Jacques Piccard e Don Walsh scendono nel Challenger Deep, il punto più profondo degli oceani.",
+    "en": "Jacques Piccard and Don Walsh descend into the Challenger Deep, the deepest point of the oceans.",
+    "es": "Jacques Piccard y Don Walsh descienden al Challenger Deep, el punto más profundo de los océanos.",
+    "fr": "Jacques Piccard et Don Walsh descendent dans le Challenger Deep, point le plus profond des océans.",
+    "de": "Jacques Piccard und Don Walsh tauchen ins Challengertief, den tiefsten Punkt der Ozeane."
+   }
+  },
+  {
+   "year": 1973,
+   "md": "01-23",
+   "title": {
+    "it": "Nixon annuncia la pace in Vietnam",
+    "en": "Nixon announces a Vietnam peace accord",
+    "es": "Nixon anuncia la paz en Vietnam",
+    "fr": "Nixon annonce la paix au Vietnam",
+    "de": "Nixon verkündet das Friedensabkommen für Vietnam"
+   },
+   "text": {
+    "it": "Il presidente americano annuncia l’accordo di cessate il fuoco, poi firmato a Parigi.",
+    "en": "The US president announces the ceasefire agreement, soon signed in Paris.",
+    "es": "El presidente estadounidense anuncia el acuerdo de alto el fuego, firmado poco después en París.",
+    "fr": "Le président américain annonce l’accord de cessez-le-feu, bientôt signé à Paris.",
+    "de": "Der US-Präsident verkündet das Waffenstillstandsabkommen, das kurz darauf in Paris unterzeichnet wird."
+   }
+  },
+  {
+   "year": 1848,
+   "md": "01-24",
+   "title": {
+    "it": "Oro in California",
+    "en": "Gold found in California",
+    "es": "Oro en California",
+    "fr": "De l’or en Californie",
+    "de": "Gold in Kalifornien"
+   },
+   "text": {
+    "it": "James Marshall scopre pepite a Sutter’s Mill: inizia la corsa all’oro che cambierà l’Ovest americano.",
+    "en": "James Marshall finds gold at Sutter’s Mill, starting the gold rush that will reshape the American West.",
+    "es": "James Marshall descubre pepitas en Sutter’s Mill: comienza la fiebre del oro que transformará el Oeste estadounidense.",
+    "fr": "James Marshall découvre de l’or à Sutter’s Mill : c’est le début de la ruée vers l’or qui transformera l’Ouest américain.",
+    "de": "James Marshall findet bei Sutter’s Mill Gold: Der Goldrausch beginnt und verändert den amerikanischen Westen."
+   }
+  },
+  {
+   "year": 1965,
+   "md": "01-24",
+   "title": {
+    "it": "Muore Winston Churchill",
+    "en": "Winston Churchill dies",
+    "es": "Muere Winston Churchill",
+    "fr": "Mort de Winston Churchill",
+    "de": "Winston Churchill stirbt"
+   },
+   "text": {
+    "it": "Lo statista che guidò la Gran Bretagna nella Seconda guerra mondiale muore a Londra a novant’anni.",
+    "en": "The statesman who led Britain through the Second World War dies in London aged ninety.",
+    "es": "El estadista que guio a Gran Bretaña en la Segunda Guerra Mundial muere en Londres a los noventa años.",
+    "fr": "L’homme d’État qui mena la Grande-Bretagne pendant la Seconde Guerre mondiale meurt à Londres à quatre-vingt-dix ans.",
+    "de": "Der Staatsmann, der Großbritannien durch den Zweiten Weltkrieg führte, stirbt im Alter von neunzig Jahren in London."
+   }
+  },
+  {
+   "year": 1984,
+   "md": "01-24",
+   "title": {
+    "it": "Apple presenta il Macintosh",
+    "en": "Apple unveils the Macintosh",
+    "es": "Apple presenta el Macintosh",
+    "fr": "Apple dévoile le Macintosh",
+    "de": "Apple stellt den Macintosh vor"
+   },
+   "text": {
+    "it": "Il computer con interfaccia grafica e mouse porta il personal computer al grande pubblico.",
+    "en": "The computer with a graphical interface and mouse brings the personal computer to the general public.",
+    "es": "El ordenador con interfaz gráfica y ratón acerca el ordenador personal al gran público.",
+    "fr": "L’ordinateur à interface graphique et souris amène l’ordinateur personnel au grand public.",
+    "de": "Der Computer mit grafischer Oberfläche und Maus bringt den Personal Computer zum breiten Publikum."
+   }
+  },
+  {
+   "year": 1533,
+   "md": "01-25",
+   "title": {
+    "it": "Enrico VIII sposa Anna Bolena",
+    "en": "Henry VIII marries Anne Boleyn",
+    "es": "Enrique VIII se casa con Ana Bolena",
+    "fr": "Henri VIII épouse Anne Boleyn",
+    "de": "Heinrich VIII. heiratet Anne Boleyn"
+   },
+   "text": {
+    "it": "Il re d’Inghilterra sposa in segreto la seconda moglie, mentre il suo primo matrimonio non è ancora annullato: la rottura con Roma è vicina.",
+    "en": "The English king secretly marries his second wife before his first marriage has been annulled: the break with Rome is near.",
+    "es": "El rey de Inglaterra se casa en secreto con su segunda esposa antes de anular el primer matrimonio: la ruptura con Roma está cerca.",
+    "fr": "Le roi d’Angleterre épouse en secret sa seconde femme avant l’annulation de son premier mariage : la rupture avec Rome approche.",
+    "de": "Der englische König heiratet heimlich seine zweite Frau, noch bevor die erste Ehe annulliert ist: Der Bruch mit Rom naht."
+   }
+  },
+  {
+   "year": 1890,
+   "md": "01-25",
+   "title": {
+    "it": "Nellie Bly conclude il giro del mondo",
+    "en": "Nellie Bly completes her world trip",
+    "es": "Nellie Bly completa la vuelta al mundo",
+    "fr": "Nellie Bly termine son tour du monde",
+    "de": "Nellie Bly beendet ihre Weltreise"
+   },
+   "text": {
+    "it": "La giornalista americana torna a New Jersey dopo 72 giorni, battendo il record immaginario di Phileas Fogg.",
+    "en": "The American journalist returns to New Jersey after 72 days, beating Phileas Fogg’s fictional record.",
+    "es": "La periodista estadounidense vuelve a Nueva Jersey tras 72 días, superando el récord imaginario de Phileas Fogg.",
+    "fr": "La journaliste américaine rentre dans le New Jersey après 72 jours, battant le record imaginaire de Phileas Fogg.",
+    "de": "Die amerikanische Journalistin kehrt nach 72 Tagen nach New Jersey zurück und schlägt den fiktiven Rekord von Phileas Fogg."
+   }
+  },
+  {
+   "year": 2011,
+   "md": "01-25",
+   "title": {
+    "it": "Inizia la rivoluzione egiziana",
+    "en": "Egyptian Revolution begins",
+    "es": "Comienza la revolución egipcia",
+    "fr": "Début de la révolution égyptienne",
+    "de": "Beginn der ägyptischen Revolution"
+   },
+   "text": {
+    "it": "Proteste di massa in piazza Tahrir contro il presidente Mubarak segnano un passaggio chiave della Primavera araba.",
+    "en": "Mass protests in Tahrir Square against President Mubarak mark a key moment of the Arab Spring.",
+    "es": "Protestas masivas en la plaza Tahrir contra el presidente Mubarak marcan un momento clave de la Primavera Árabe.",
+    "fr": "D’immenses manifestations place Tahrir contre le président Moubarak marquent un moment clé du Printemps arabe.",
+    "de": "Massenproteste auf dem Tahrir-Platz gegen Präsident Mubarak markieren einen Wendepunkt des Arabischen Frühlings."
+   }
+  },
+  {
+   "year": 1788,
+   "md": "01-26",
+   "title": {
+    "it": "Arriva la Prima Flotta in Australia",
+    "en": "The First Fleet arrives in Australia",
+    "es": "Llega la Primera Flota a Australia",
+    "fr": "La Première Flotte arrive en Australie",
+    "de": "Die First Fleet erreicht Australien"
+   },
+   "text": {
+    "it": "Le navi britanniche sbarcano a Sydney Cove e fondano la colonia penale del Nuovo Galles del Sud.",
+    "en": "British ships land at Sydney Cove and found the penal colony of New South Wales.",
+    "es": "Los barcos británicos desembarcan en Sydney Cove y fundan la colonia penal de Nueva Gales del Sur.",
+    "fr": "Les navires britanniques débarquent à Sydney Cove et fondent la colonie pénitentiaire de Nouvelle-Galles du Sud.",
+    "de": "Britische Schiffe landen in Sydney Cove und gründen die Sträflingskolonie Neusüdwales."
+   }
+  },
+  {
+   "year": 1905,
+   "md": "01-26",
+   "title": {
+    "it": "Trovato il diamante Cullinan",
+    "en": "The Cullinan diamond is found",
+    "es": "Se encuentra el diamante Cullinan",
+    "fr": "Découverte du diamant Cullinan",
+    "de": "Der Cullinan-Diamant wird gefunden"
+   },
+   "text": {
+    "it": "In Sudafrica viene scoperto il più grande diamante grezzo di qualità gemma mai trovato: oltre 3.100 carati.",
+    "en": "In South Africa the largest gem-quality rough diamond ever found is discovered: over 3,100 carats.",
+    "es": "En Sudáfrica se descubre el mayor diamante en bruto de calidad gema jamás hallado: más de 3100 quilates.",
+    "fr": "En Afrique du Sud est découvert le plus grand diamant brut de qualité gemme jamais trouvé : plus de 3 100 carats.",
+    "de": "In Südafrika wird der größte je gefundene Rohdiamant von Edelsteinqualität entdeckt: über 3100 Karat."
+   }
+  },
+  {
+   "year": 1950,
+   "md": "01-26",
+   "title": {
+    "it": "L’India diventa una repubblica",
+    "en": "India becomes a republic",
+    "es": "La India se convierte en república",
+    "fr": "L’Inde devient une république",
+    "de": "Indien wird Republik"
+   },
+   "text": {
+    "it": "Entra in vigore la Costituzione indiana: la data è ancora celebrata come Giorno della Repubblica.",
+    "en": "The Indian Constitution comes into force: the date is still celebrated as Republic Day.",
+    "es": "Entra en vigor la Constitución india: la fecha se sigue celebrando como Día de la República.",
+    "fr": "La Constitution indienne entre en vigueur : la date est toujours fêtée comme Jour de la République.",
+    "de": "Die indische Verfassung tritt in Kraft: Der Tag wird bis heute als Tag der Republik gefeiert."
+   }
+  },
+  {
+   "year": 1880,
+   "md": "01-27",
+   "title": {
+    "it": "Brevetto della lampadina di Edison",
+    "en": "Edison patents the light bulb",
+    "es": "Patente de la bombilla de Edison",
+    "fr": "Brevet de l’ampoule d’Edison",
+    "de": "Edisons Patent auf die Glühlampe"
+   },
+   "text": {
+    "it": "Thomas Edison ottiene il brevetto per la sua lampada elettrica a incandescenza.",
+    "en": "Thomas Edison is granted a patent for his incandescent electric lamp.",
+    "es": "Thomas Edison obtiene la patente de su lámpara eléctrica incandescente.",
+    "fr": "Thomas Edison obtient le brevet de sa lampe électrique à incandescence.",
+    "de": "Thomas Edison erhält das Patent auf seine elektrische Glühlampe."
+   }
+  },
+  {
+   "year": 1945,
+   "md": "01-27",
+   "title": {
+    "it": "Liberato il campo di Auschwitz",
+    "en": "Auschwitz is liberated",
+    "es": "Liberado el campo de Auschwitz",
+    "fr": "Libération du camp d’Auschwitz",
+    "de": "Befreiung von Auschwitz"
+   },
+   "text": {
+    "it": "Le truppe sovietiche entrano nel campo nazista in Polonia: la data è oggi il Giorno della Memoria.",
+    "en": "Soviet troops enter the Nazi camp in Poland: the date is now Holocaust Remembrance Day.",
+    "es": "Las tropas soviéticas entran en el campo nazi en Polonia: la fecha es hoy el Día de la Memoria del Holocausto.",
+    "fr": "Les troupes soviétiques entrent dans le camp nazi en Pologne : la date est aujourd’hui la Journée de la mémoire de la Shoah.",
+    "de": "Sowjetische Truppen erreichen das NS-Lager in Polen: Das Datum ist heute der Gedenktag für die Opfer des Holocaust."
+   }
+  },
+  {
+   "year": 1967,
+   "md": "01-27",
+   "title": {
+    "it": "Firmato il Trattato sullo spazio extra-atmosferico",
+    "en": "Outer Space Treaty signed",
+    "es": "Firmado el Tratado del Espacio Exterior",
+    "fr": "Signature du traité sur l’espace extra-atmosphérique",
+    "de": "Weltraumvertrag unterzeichnet"
+   },
+   "text": {
+    "it": "Stati Uniti, Unione Sovietica e Regno Unito firmano il trattato che vieta armi nucleari in orbita e rivendicazioni sulla Luna.",
+    "en": "The United States, the Soviet Union and the United Kingdom sign the treaty banning nuclear weapons in orbit and claims on the Moon.",
+    "es": "Estados Unidos, la Unión Soviética y el Reino Unido firman el tratado que prohíbe armas nucleares en órbita y reclamaciones sobre la Luna.",
+    "fr": "Les États-Unis, l’Union soviétique et le Royaume-Uni signent le traité interdisant les armes nucléaires en orbite et les revendications sur la Lune.",
+    "de": "Die USA, die Sowjetunion und Großbritannien unterzeichnen den Vertrag, der Atomwaffen im Orbit und Gebietsansprüche auf dem Mond verbietet."
+   }
+  },
+  {
+   "year": 1813,
+   "md": "01-28",
+   "title": {
+    "it": "Esce «Orgoglio e pregiudizio»",
+    "en": "Pride and Prejudice is published",
+    "es": "Se publica «Orgullo y prejuicio»",
+    "fr": "Parution d’« Orgueil et Préjugés »",
+    "de": "„Stolz und Vorurteil“ erscheint"
+   },
+   "text": {
+    "it": "A Londra viene pubblicato il romanzo di Jane Austen, destinato a diventare un classico.",
+    "en": "Jane Austen’s novel is published in London, destined to become a classic.",
+    "es": "En Londres se publica la novela de Jane Austen, destinada a convertirse en un clásico.",
+    "fr": "Le roman de Jane Austen paraît à Londres, destiné à devenir un classique.",
+    "de": "In London erscheint Jane Austens Roman, der zum Klassiker werden wird."
+   }
+  },
+  {
+   "year": 1958,
+   "md": "01-28",
+   "title": {
+    "it": "Brevetto dei mattoncini LEGO",
+    "en": "LEGO patents its brick",
+    "es": "Patente de los ladrillos LEGO",
+    "fr": "Brevet des briques LEGO",
+    "de": "LEGO meldet den Stein zum Patent an"
+   },
+   "text": {
+    "it": "L’azienda danese deposita il brevetto del sistema di incastro dei suoi mattoncini.",
+    "en": "The Danish company files the patent for the interlocking system of its bricks.",
+    "es": "La empresa danesa registra la patente del sistema de encaje de sus ladrillos.",
+    "fr": "L’entreprise danoise dépose le brevet du système d’emboîtement de ses briques.",
+    "de": "Das dänische Unternehmen meldet das Patent für das Steckprinzip seiner Steine an."
+   }
+  },
+  {
+   "year": 1986,
+   "md": "01-28",
+   "title": {
+    "it": "Disastro del Challenger",
+    "en": "Challenger disaster",
+    "es": "Desastre del Challenger",
+    "fr": "Catastrophe de Challenger",
+    "de": "Challenger-Katastrophe"
+   },
+   "text": {
+    "it": "La navetta spaziale americana si disintegra 73 secondi dopo il decollo: muoiono i sette astronauti.",
+    "en": "The American space shuttle breaks apart 73 seconds after liftoff, killing all seven astronauts.",
+    "es": "El transbordador espacial estadounidense se desintegra 73 segundos después del despegue: mueren los siete astronautas.",
+    "fr": "La navette spatiale américaine se désintègre 73 secondes après le décollage : les sept astronautes meurent.",
+    "de": "Das amerikanische Spaceshuttle zerbricht 73 Sekunden nach dem Start; alle sieben Astronauten sterben."
+   }
+  },
+  {
+   "year": 1860,
+   "md": "01-29",
+   "title": {
+    "it": "Nasce Anton Čechov",
+    "en": "Anton Chekhov is born",
+    "es": "Nace Antón Chéjov",
+    "fr": "Naissance d’Anton Tchekhov",
+    "de": "Anton Tschechow wird geboren"
+   },
+   "text": {
+    "it": "Il grande drammaturgo e narratore russo nasce a Taganrog (17 gennaio nel calendario giuliano).",
+    "en": "The great Russian playwright and storyteller is born in Taganrog (17 January in the Julian calendar).",
+    "es": "El gran dramaturgo y narrador ruso nace en Taganrog (17 de enero en el calendario juliano).",
+    "fr": "Le grand dramaturge et conteur russe naît à Taganrog (17 janvier dans le calendrier julien).",
+    "de": "Der große russische Dramatiker und Erzähler wird in Taganrog geboren (17. Januar nach dem julianischen Kalender)."
+   }
+  },
+  {
+   "year": 1886,
+   "md": "01-29",
+   "title": {
+    "it": "Benz brevetta l’automobile",
+    "en": "Benz patents the automobile",
+    "es": "Benz patenta el automóvil",
+    "fr": "Benz brevète l’automobile",
+    "de": "Benz meldet das Automobil zum Patent an"
+   },
+   "text": {
+    "it": "Karl Benz deposita il brevetto del suo veicolo a motore a tre ruote, considerato la prima automobile.",
+    "en": "Karl Benz files the patent for his three-wheeled motor vehicle, regarded as the first automobile.",
+    "es": "Karl Benz registra la patente de su vehículo a motor de tres ruedas, considerado el primer automóvil.",
+    "fr": "Karl Benz dépose le brevet de son véhicule à moteur à trois roues, considéré comme la première automobile.",
+    "de": "Karl Benz meldet sein dreirädriges Motorfahrzeug zum Patent an, das als erstes Automobil gilt."
+   }
+  },
+  {
+   "year": 2002,
+   "md": "01-29",
+   "title": {
+    "it": "Il discorso sull’«asse del male»",
+    "en": "The “Axis of Evil” speech",
+    "es": "El discurso del «eje del mal»",
+    "fr": "Le discours sur l’« axe du mal »",
+    "de": "Die Rede von der „Achse des Bösen“"
+   },
+   "text": {
+    "it": "George W. Bush definisce Iran, Iraq e Corea del Nord un «asse del male» nel discorso sullo stato dell’Unione.",
+    "en": "George W. Bush calls Iran, Iraq and North Korea an “axis of evil” in his State of the Union address.",
+    "es": "George W. Bush califica a Irán, Irak y Corea del Norte de «eje del mal» en su discurso sobre el estado de la Unión.",
+    "fr": "George W. Bush qualifie l’Iran, l’Irak et la Corée du Nord d’« axe du mal » dans son discours sur l’état de l’Union.",
+    "de": "George W. Bush nennt Iran, Irak und Nordkorea in seiner Rede zur Lage der Nation eine „Achse des Bösen“."
+   }
+  },
+  {
+   "year": 1649,
+   "md": "01-30",
+   "title": {
+    "it": "Carlo I viene giustiziato",
+    "en": "Charles I is executed",
+    "es": "Ejecución de Carlos I",
+    "fr": "Exécution de Charles Ier",
+    "de": "Karl I. wird hingerichtet"
+   },
+   "text": {
+    "it": "Il re d’Inghilterra, condannato per alto tradimento, è decapitato a Whitehall: l’Inghilterra diventa una repubblica.",
+    "en": "The King of England, convicted of treason, is beheaded at Whitehall: England becomes a republic.",
+    "es": "El rey de Inglaterra, condenado por alta traición, es decapitado en Whitehall: Inglaterra se convierte en república.",
+    "fr": "Le roi d’Angleterre, condamné pour haute trahison, est décapité à Whitehall : l’Angleterre devient une république.",
+    "de": "Der König von England, wegen Hochverrats verurteilt, wird in Whitehall enthauptet: England wird Republik."
+   }
+  },
+  {
+   "year": 1933,
+   "md": "01-30",
+   "title": {
+    "it": "Hitler nominato cancelliere",
+    "en": "Hitler is appointed chancellor",
+    "es": "Hitler es nombrado canciller",
+    "fr": "Hitler est nommé chancelier",
+    "de": "Hitler wird Reichskanzler"
+   },
+   "text": {
+    "it": "Il presidente Hindenburg affida a Adolf Hitler la guida del governo tedesco: inizia il regime nazista.",
+    "en": "President Hindenburg appoints Adolf Hitler head of the German government: the Nazi regime begins.",
+    "es": "El presidente Hindenburg nombra a Adolf Hitler jefe del gobierno alemán: comienza el régimen nazi.",
+    "fr": "Le président Hindenburg nomme Adolf Hitler à la tête du gouvernement allemand : le régime nazi commence.",
+    "de": "Präsident Hindenburg ernennt Adolf Hitler zum Regierungschef: Das NS-Regime beginnt."
+   }
+  },
+  {
+   "year": 1948,
+   "md": "01-30",
+   "title": {
+    "it": "Muore Mahatma Gandhi",
+    "en": "Mahatma Gandhi dies",
+    "es": "Muere Mahatma Gandhi",
+    "fr": "Mort de Mahatma Gandhi",
+    "de": "Mahatma Gandhi stirbt"
+   },
+   "text": {
+    "it": "Il leader della lotta nonviolenta per l’indipendenza indiana è assassinato a Nuova Delhi.",
+    "en": "The leader of India’s nonviolent struggle for independence is assassinated in New Delhi.",
+    "es": "El líder de la lucha no violenta por la independencia india es asesinado en Nueva Delhi.",
+    "fr": "Le chef de la lutte non violente pour l’indépendance de l’Inde est assassiné à New Delhi.",
+    "de": "Der Anführer des gewaltfreien indischen Unabhängigkeitskampfes wird in Neu-Delhi ermordet."
+   }
+  },
+  {
+   "year": 1865,
+   "md": "01-31",
+   "title": {
+    "it": "La Camera approva il XIII emendamento",
+    "en": "House passes the 13th Amendment",
+    "es": "La Cámara aprueba la 13.ª enmienda",
+    "fr": "La Chambre adopte le 13e amendement",
+    "de": "Repräsentantenhaus beschließt den 13. Zusatz"
+   },
+   "text": {
+    "it": "La Camera dei rappresentanti approva l’emendamento che abolisce la schiavitù negli Stati Uniti.",
+    "en": "The House of Representatives passes the amendment abolishing slavery in the United States.",
+    "es": "La Cámara de Representantes aprueba la enmienda que abole la esclavitud en Estados Unidos.",
+    "fr": "La Chambre des représentants adopte l’amendement qui abolit l’esclavage aux États-Unis.",
+    "de": "Das Repräsentantenhaus beschließt den Zusatz, der die Sklaverei in den Vereinigten Staaten abschafft."
+   }
+  },
+  {
+   "year": 1958,
+   "md": "01-31",
+   "title": {
+    "it": "Lancio di Explorer 1",
+    "en": "Explorer 1 is launched",
+    "es": "Lanzamiento del Explorer 1",
+    "fr": "Lancement d’Explorer 1",
+    "de": "Start von Explorer 1"
+   },
+   "text": {
+    "it": "Gli Stati Uniti mettono in orbita il loro primo satellite artificiale, che scopre le fasce di Van Allen.",
+    "en": "The United States puts its first artificial satellite into orbit, which discovers the Van Allen belts.",
+    "es": "Estados Unidos pone en órbita su primer satélite artificial, que descubre los cinturones de Van Allen.",
+    "fr": "Les États-Unis placent en orbite leur premier satellite artificiel, qui découvre les ceintures de Van Allen.",
+    "de": "Die USA bringen ihren ersten künstlichen Satelliten in die Umlaufbahn, der die Van-Allen-Gürtel entdeckt."
+   }
+  },
+  {
+   "year": 1961,
+   "md": "01-31",
+   "title": {
+    "it": "Ham, lo scimpanzé nello spazio",
+    "en": "Ham the chimp in space",
+    "es": "Ham, el chimpancé en el espacio",
+    "fr": "Ham, le chimpanzé dans l’espace",
+    "de": "Schimpanse Ham im Weltraum"
+   },
+   "text": {
+    "it": "Lo scimpanzé Ham compie un volo suborbitale su capsula Mercury, aprendo la strada al primo astronauta americano.",
+    "en": "Ham the chimpanzee makes a suborbital flight in a Mercury capsule, paving the way for the first American astronaut.",
+    "es": "El chimpancé Ham realiza un vuelo suborbital en una cápsula Mercury, allanando el camino al primer astronauta estadounidense.",
+    "fr": "Le chimpanzé Ham effectue un vol suborbital dans une capsule Mercury, ouvrant la voie au premier astronaute américain.",
+    "de": "Der Schimpanse Ham absolviert in einer Mercury-Kapsel einen suborbitalen Flug und ebnet den Weg für den ersten US-Astronauten."
+   }
+  },
+  {
    "year": -44,
    "md": "03-15",
    "title": {
@@ -19,57 +1693,39 @@
    }
   },
   {
-   "year": 800,
-   "md": "12-25",
+   "year": 1861,
+   "md": "03-17",
    "title": {
-    "it": "Carlo Magno imperatore",
-    "en": "Charlemagne becomes emperor",
-    "es": "Carlomagno, emperador",
-    "fr": "Charlemagne empereur",
-    "de": "Karl der Große wird Kaiser"
+    "it": "Nasce il Regno d’Italia",
+    "en": "The Kingdom of Italy is born",
+    "es": "Nace el Reino de Italia",
+    "fr": "Naissance du royaume d’Italie",
+    "de": "Das Königreich Italien entsteht"
    },
    "text": {
-    "it": "Il 25 dicembre dell’800 a Roma papa Leone III incorona Carlo Magno imperatore: rinasce un impero in Occidente.",
-    "en": "On 25 December 800 in Rome Pope Leo III crowns Charlemagne emperor: an empire is revived in the West.",
-    "es": "El 25 de diciembre del 800 en Roma el papa León III corona emperador a Carlomagno: renace un imperio en Occidente.",
-    "fr": "Le 25 décembre 800 à Rome, le pape Léon III couronne Charlemagne empereur : un empire renaît en Occident.",
-    "de": "Am 25. Dezember 800 krönt Papst Leo III. in Rom Karl den Großen zum Kaiser: Im Westen entsteht wieder ein Kaiserreich."
+    "it": "Il 17 marzo 1861 il Parlamento proclama Vittorio Emanuele II re d’Italia: nasce il Regno d’Italia, con Torino capitale.",
+    "en": "On 17 March 1861 Parliament proclaims Victor Emmanuel II King of Italy: the Kingdom of Italy is born, with Turin as its capital.",
+    "es": "El 17 de marzo de 1861 el Parlamento proclama a Víctor Manuel II rey de Italia: nace el Reino de Italia, con Turín como capital.",
+    "fr": "Le 17 mars 1861, le Parlement proclame Victor-Emmanuel II roi d’Italie : le royaume d’Italie naît, avec Turin pour capitale.",
+    "de": "Am 17. März 1861 ruft das Parlament Viktor Emanuel II. zum König von Italien aus: Das Königreich Italien entsteht, mit Turin als Hauptstadt."
    }
   },
   {
-   "year": 1066,
-   "md": "10-14",
+   "year": 1945,
+   "md": "04-25",
    "title": {
-    "it": "La battaglia di Hastings",
-    "en": "The Battle of Hastings",
-    "es": "La batalla de Hastings",
-    "fr": "La bataille d’Hastings",
-    "de": "Die Schlacht bei Hastings"
+    "it": "Il 25 aprile 1945",
+    "en": "25 April 1945",
+    "es": "El 25 de abril de 1945",
+    "fr": "Le 25 avril 1945",
+    "de": "Der 25. April 1945"
    },
    "text": {
-    "it": "Il 14 ottobre 1066 Guglielmo il Conquistatore sconfigge il re Harold a Hastings e si prepara a diventare re d’Inghilterra.",
-    "en": "On 14 October 1066 William the Conqueror defeats King Harold at Hastings and goes on to become King of England.",
-    "es": "El 14 de octubre de 1066 Guillermo el Conquistador derrota al rey Harold en Hastings y se convertirá en rey de Inglaterra.",
-    "fr": "Le 14 octobre 1066, Guillaume le Conquérant bat le roi Harold à Hastings et devient bientôt roi d’Angleterre.",
-    "de": "Am 14. Oktober 1066 besiegt Wilhelm der Eroberer König Harold bei Hastings und wird König von England."
-   }
-  },
-  {
-   "year": 1215,
-   "md": "06-15",
-   "title": {
-    "it": "La Magna Carta",
-    "en": "Magna Carta",
-    "es": "La Carta Magna",
-    "fr": "La Grande Charte",
-    "de": "Die Magna Carta"
-   },
-   "text": {
-    "it": "Il 15 giugno 1215 re Giovanni d’Inghilterra accetta a Runnymede la Magna Carta: per la prima volta il potere del re ha dei limiti scritti.",
-    "en": "On 15 June 1215 King John of England agrees to Magna Carta at Runnymede: for the first time the king’s power has written limits.",
-    "es": "El 15 de junio de 1215 el rey Juan de Inglaterra acepta en Runnymede la Carta Magna: por primera vez el poder del rey tiene límites escritos.",
-    "fr": "Le 15 juin 1215, le roi Jean d’Angleterre accepte la Grande Charte à Runnymede : pour la première fois, le pouvoir du roi a des limites écrites.",
-    "de": "Am 15. Juni 1215 stimmt König Johann von England in Runnymede der Magna Carta zu: Zum ersten Mal ist die Macht des Königs schriftlich begrenzt."
+    "it": "Il 25 aprile 1945 il Comitato di Liberazione Nazionale Alta Italia proclama l’insurrezione generale contro l’occupazione nazista e la Repubblica Sociale: oggi è la festa della Liberazione.",
+    "en": "On 25 April 1945 the Italian resistance’s National Liberation Committee calls a general insurrection against the Nazi occupation and the Social Republic: today it is Italy’s Liberation Day.",
+    "es": "El 25 de abril de 1945 el Comité de Liberación Nacional de Alta Italia proclama la insurrección general contra la ocupación nazi y la República Social: hoy es la fiesta de la Liberación.",
+    "fr": "Le 25 avril 1945, le Comité de libération nationale de la Haute-Italie proclame l’insurrection générale contre l’occupation nazie et la République sociale : c’est aujourd’hui la fête de la Libération.",
+    "de": "Am 25. April 1945 ruft das Nationale Befreiungskomitee Norditaliens den Generalaufstand gegen die NS-Besatzung und die Sozialrepublik aus: Heute ist der Tag der Befreiung."
    }
   },
   {
@@ -91,39 +1747,57 @@
    }
   },
   {
-   "year": 1492,
-   "md": "10-12",
+   "year": 1215,
+   "md": "06-15",
    "title": {
-    "it": "Colombo approda alle Bahamas",
-    "en": "Columbus lands in the Bahamas",
-    "es": "Colón llega a las Bahamas",
-    "fr": "Colomb aborde aux Bahamas",
-    "de": "Kolumbus erreicht die Bahamas"
+    "it": "La Magna Carta",
+    "en": "Magna Carta",
+    "es": "La Carta Magna",
+    "fr": "La Grande Charte",
+    "de": "Die Magna Carta"
    },
    "text": {
-    "it": "Il 12 ottobre 1492 Cristoforo Colombo sbarca su un’isola dei Caraibi: per gli europei iniziano i viaggi verso le Americhe.",
-    "en": "On 12 October 1492 Christopher Columbus lands on a Caribbean island: for Europeans the voyages to the Americas begin.",
-    "es": "El 12 de octubre de 1492 Cristóbal Colón desembarca en una isla del Caribe: para los europeos comienzan los viajes a América.",
-    "fr": "Le 12 octobre 1492, Christophe Colomb débarque sur une île des Caraïbes : pour les Européens, les voyages vers les Amériques commencent.",
-    "de": "Am 12. Oktober 1492 landet Christoph Kolumbus auf einer Karibikinsel: Für die Europäer beginnen die Fahrten nach Amerika."
+    "it": "Il 15 giugno 1215 re Giovanni d’Inghilterra accetta a Runnymede la Magna Carta: per la prima volta il potere del re ha dei limiti scritti.",
+    "en": "On 15 June 1215 King John of England agrees to Magna Carta at Runnymede: for the first time the king’s power has written limits.",
+    "es": "El 15 de junio de 1215 el rey Juan de Inglaterra acepta en Runnymede la Carta Magna: por primera vez el poder del rey tiene límites escritos.",
+    "fr": "Le 15 juin 1215, le roi Jean d’Angleterre accepte la Grande Charte à Runnymede : pour la première fois, le pouvoir du roi a des limites écrites.",
+    "de": "Am 15. Juni 1215 stimmt König Johann von England in Runnymede der Magna Carta zu: Zum ersten Mal ist die Macht des Königs schriftlich begrenzt."
    }
   },
   {
-   "year": 1517,
-   "md": "10-31",
+   "year": 1815,
+   "md": "06-18",
    "title": {
-    "it": "Le tesi di Lutero",
-    "en": "Luther’s theses",
-    "es": "Las tesis de Lutero",
-    "fr": "Les thèses de Luther",
-    "de": "Luthers Thesen"
+    "it": "La battaglia di Waterloo",
+    "en": "The Battle of Waterloo",
+    "es": "La batalla de Waterloo",
+    "fr": "La bataille de Waterloo",
+    "de": "Die Schlacht bei Waterloo"
    },
    "text": {
-    "it": "Il 31 ottobre 1517, secondo la tradizione, Martin Lutero affigge a Wittenberg le sue 95 tesi: è l’inizio della Riforma protestante.",
-    "en": "On 31 October 1517, according to tradition, Martin Luther posts his 95 theses in Wittenberg: the start of the Protestant Reformation.",
-    "es": "El 31 de octubre de 1517, según la tradición, Martín Lutero clava en Wittenberg sus 95 tesis: es el inicio de la Reforma protestante.",
-    "fr": "Le 31 octobre 1517, selon la tradition, Martin Luther affiche ses 95 thèses à Wittenberg : c’est le début de la Réforme protestante.",
-    "de": "Am 31. Oktober 1517 schlägt Martin Luther der Überlieferung nach in Wittenberg seine 95 Thesen an: der Beginn der Reformation."
+    "it": "Il 18 giugno 1815 a Waterloo, in Belgio, Napoleone viene sconfitto da Wellington e Blücher: è la fine del suo impero.",
+    "en": "On 18 June 1815 at Waterloo, in Belgium, Napoleon is defeated by Wellington and Blücher: the end of his empire.",
+    "es": "El 18 de junio de 1815 en Waterloo, Bélgica, Napoleón es derrotado por Wellington y Blücher: es el fin de su imperio.",
+    "fr": "Le 18 juin 1815 à Waterloo, en Belgique, Napoléon est battu par Wellington et Blücher : c’est la fin de son empire.",
+    "de": "Am 18. Juni 1815 wird Napoleon bei Waterloo in Belgien von Wellington und Blücher besiegt: Das Ende seines Kaiserreichs."
+   }
+  },
+  {
+   "year": 1914,
+   "md": "06-28",
+   "title": {
+    "it": "L’attentato di Sarajevo",
+    "en": "The Sarajevo assassination",
+    "es": "El atentado de Sarajevo",
+    "fr": "L’attentat de Sarajevo",
+    "de": "Das Attentat von Sarajevo"
+   },
+   "text": {
+    "it": "Il 28 giugno 1914 a Sarajevo viene ucciso l’arciduca Francesco Ferdinando d’Austria: un mese dopo inizia la Prima guerra mondiale.",
+    "en": "On 28 June 1914 in Sarajevo Archduke Franz Ferdinand of Austria is assassinated: a month later the First World War begins.",
+    "es": "El 28 de junio de 1914 en Sarajevo es asesinado el archiduque Francisco Fernando de Austria: un mes después empieza la Primera Guerra Mundial.",
+    "fr": "Le 28 juin 1914 à Sarajevo, l’archiduc François-Ferdinand d’Autriche est assassiné : un mois plus tard commence la Première Guerre mondiale.",
+    "de": "Am 28. Juni 1914 wird in Sarajevo Erzherzog Franz Ferdinand von Österreich ermordet: Einen Monat später beginnt der Erste Weltkrieg."
    }
   },
   {
@@ -163,96 +1837,6 @@
    }
   },
   {
-   "year": 1804,
-   "md": "12-02",
-   "title": {
-    "it": "Napoleone si incorona imperatore",
-    "en": "Napoleon crowns himself emperor",
-    "es": "Napoleón se corona emperador",
-    "fr": "Napoléon se couronne empereur",
-    "de": "Napoleon krönt sich zum Kaiser"
-   },
-   "text": {
-    "it": "Il 2 dicembre 1804 a Notre-Dame Napoleone Bonaparte si incorona imperatore dei francesi, davanti al papa Pio VII.",
-    "en": "On 2 December 1804 at Notre-Dame Napoleon Bonaparte crowns himself Emperor of the French, in front of Pope Pius VII.",
-    "es": "El 2 de diciembre de 1804 en Notre-Dame Napoleón Bonaparte se corona emperador de los franceses ante el papa Pío VII.",
-    "fr": "Le 2 décembre 1804 à Notre-Dame, Napoléon Bonaparte se couronne empereur des Français devant le pape Pie VII.",
-    "de": "Am 2. Dezember 1804 krönt sich Napoleon Bonaparte in Notre-Dame vor Papst Pius VII. zum Kaiser der Franzosen."
-   }
-  },
-  {
-   "year": 1815,
-   "md": "06-18",
-   "title": {
-    "it": "La battaglia di Waterloo",
-    "en": "The Battle of Waterloo",
-    "es": "La batalla de Waterloo",
-    "fr": "La bataille de Waterloo",
-    "de": "Die Schlacht bei Waterloo"
-   },
-   "text": {
-    "it": "Il 18 giugno 1815 a Waterloo, in Belgio, Napoleone viene sconfitto da Wellington e Blücher: è la fine del suo impero.",
-    "en": "On 18 June 1815 at Waterloo, in Belgium, Napoleon is defeated by Wellington and Blücher: the end of his empire.",
-    "es": "El 18 de junio de 1815 en Waterloo, Bélgica, Napoleón es derrotado por Wellington y Blücher: es el fin de su imperio.",
-    "fr": "Le 18 juin 1815 à Waterloo, en Belgique, Napoléon est battu par Wellington et Blücher : c’est la fin de son empire.",
-    "de": "Am 18. Juni 1815 wird Napoleon bei Waterloo in Belgien von Wellington und Blücher besiegt: Das Ende seines Kaiserreichs."
-   }
-  },
-  {
-   "year": 1861,
-   "md": "03-17",
-   "title": {
-    "it": "Nasce il Regno d’Italia",
-    "en": "The Kingdom of Italy is born",
-    "es": "Nace el Reino de Italia",
-    "fr": "Naissance du royaume d’Italie",
-    "de": "Das Königreich Italien entsteht"
-   },
-   "text": {
-    "it": "Il 17 marzo 1861 il Parlamento proclama Vittorio Emanuele II re d’Italia: nasce il Regno d’Italia, con Torino capitale.",
-    "en": "On 17 March 1861 Parliament proclaims Victor Emmanuel II King of Italy: the Kingdom of Italy is born, with Turin as its capital.",
-    "es": "El 17 de marzo de 1861 el Parlamento proclama a Víctor Manuel II rey de Italia: nace el Reino de Italia, con Turín como capital.",
-    "fr": "Le 17 mars 1861, le Parlement proclame Victor-Emmanuel II roi d’Italie : le royaume d’Italie naît, avec Turin pour capitale.",
-    "de": "Am 17. März 1861 ruft das Parlament Viktor Emanuel II. zum König von Italien aus: Das Königreich Italien entsteht, mit Turin als Hauptstadt."
-   }
-  },
-  {
-   "year": 1914,
-   "md": "06-28",
-   "title": {
-    "it": "L’attentato di Sarajevo",
-    "en": "The Sarajevo assassination",
-    "es": "El atentado de Sarajevo",
-    "fr": "L’attentat de Sarajevo",
-    "de": "Das Attentat von Sarajevo"
-   },
-   "text": {
-    "it": "Il 28 giugno 1914 a Sarajevo viene ucciso l’arciduca Francesco Ferdinando d’Austria: un mese dopo inizia la Prima guerra mondiale.",
-    "en": "On 28 June 1914 in Sarajevo Archduke Franz Ferdinand of Austria is assassinated: a month later the First World War begins.",
-    "es": "El 28 de junio de 1914 en Sarajevo es asesinado el archiduque Francisco Fernando de Austria: un mes después empieza la Primera Guerra Mundial.",
-    "fr": "Le 28 juin 1914 à Sarajevo, l’archiduc François-Ferdinand d’Autriche est assassiné : un mois plus tard commence la Première Guerre mondiale.",
-    "de": "Am 28. Juni 1914 wird in Sarajevo Erzherzog Franz Ferdinand von Österreich ermordet: Einen Monat später beginnt der Erste Weltkrieg."
-   }
-  },
-  {
-   "year": 1945,
-   "md": "04-25",
-   "title": {
-    "it": "Il 25 aprile 1945",
-    "en": "25 April 1945",
-    "es": "El 25 de abril de 1945",
-    "fr": "Le 25 avril 1945",
-    "de": "Der 25. April 1945"
-   },
-   "text": {
-    "it": "Il 25 aprile 1945 il Comitato di Liberazione Nazionale Alta Italia proclama l’insurrezione generale contro l’occupazione nazista e la Repubblica Sociale: oggi è la festa della Liberazione.",
-    "en": "On 25 April 1945 the Italian resistance’s National Liberation Committee calls a general insurrection against the Nazi occupation and the Social Republic: today it is Italy’s Liberation Day.",
-    "es": "El 25 de abril de 1945 el Comité de Liberación Nacional de Alta Italia proclama la insurrección general contra la ocupación nazi y la República Social: hoy es la fiesta de la Liberación.",
-    "fr": "Le 25 avril 1945, le Comité de libération nationale de la Haute-Italie proclame l’insurrection générale contre l’occupation nazie et la République sociale : c’est aujourd’hui la fête de la Libération.",
-    "de": "Am 25. April 1945 ruft das Nationale Befreiungskomitee Norditaliens den Generalaufstand gegen die NS-Besatzung und die Sozialrepublik aus: Heute ist der Tag der Befreiung."
-   }
-  },
-  {
    "year": 1969,
    "md": "07-20",
    "title": {
@@ -271,6 +1855,60 @@
    }
   },
   {
+   "year": 1492,
+   "md": "10-12",
+   "title": {
+    "it": "Colombo approda alle Bahamas",
+    "en": "Columbus lands in the Bahamas",
+    "es": "Colón llega a las Bahamas",
+    "fr": "Colomb aborde aux Bahamas",
+    "de": "Kolumbus erreicht die Bahamas"
+   },
+   "text": {
+    "it": "Il 12 ottobre 1492 Cristoforo Colombo sbarca su un’isola dei Caraibi: per gli europei iniziano i viaggi verso le Americhe.",
+    "en": "On 12 October 1492 Christopher Columbus lands on a Caribbean island: for Europeans the voyages to the Americas begin.",
+    "es": "El 12 de octubre de 1492 Cristóbal Colón desembarca en una isla del Caribe: para los europeos comienzan los viajes a América.",
+    "fr": "Le 12 octobre 1492, Christophe Colomb débarque sur une île des Caraïbes : pour les Européens, les voyages vers les Amériques commencent.",
+    "de": "Am 12. Oktober 1492 landet Christoph Kolumbus auf einer Karibikinsel: Für die Europäer beginnen die Fahrten nach Amerika."
+   }
+  },
+  {
+   "year": 1066,
+   "md": "10-14",
+   "title": {
+    "it": "La battaglia di Hastings",
+    "en": "The Battle of Hastings",
+    "es": "La batalla de Hastings",
+    "fr": "La bataille d’Hastings",
+    "de": "Die Schlacht bei Hastings"
+   },
+   "text": {
+    "it": "Il 14 ottobre 1066 Guglielmo il Conquistatore sconfigge il re Harold a Hastings e si prepara a diventare re d’Inghilterra.",
+    "en": "On 14 October 1066 William the Conqueror defeats King Harold at Hastings and goes on to become King of England.",
+    "es": "El 14 de octubre de 1066 Guillermo el Conquistador derrota al rey Harold en Hastings y se convertirá en rey de Inglaterra.",
+    "fr": "Le 14 octobre 1066, Guillaume le Conquérant bat le roi Harold à Hastings et devient bientôt roi d’Angleterre.",
+    "de": "Am 14. Oktober 1066 besiegt Wilhelm der Eroberer König Harold bei Hastings und wird König von England."
+   }
+  },
+  {
+   "year": 1517,
+   "md": "10-31",
+   "title": {
+    "it": "Le tesi di Lutero",
+    "en": "Luther’s theses",
+    "es": "Las tesis de Lutero",
+    "fr": "Les thèses de Luther",
+    "de": "Luthers Thesen"
+   },
+   "text": {
+    "it": "Il 31 ottobre 1517, secondo la tradizione, Martin Lutero affigge a Wittenberg le sue 95 tesi: è l’inizio della Riforma protestante.",
+    "en": "On 31 October 1517, according to tradition, Martin Luther posts his 95 theses in Wittenberg: the start of the Protestant Reformation.",
+    "es": "El 31 de octubre de 1517, según la tradición, Martín Lutero clava en Wittenberg sus 95 tesis: es el inicio de la Reforma protestante.",
+    "fr": "Le 31 octobre 1517, selon la tradition, Martin Luther affiche ses 95 thèses à Wittenberg : c’est le début de la Réforme protestante.",
+    "de": "Am 31. Oktober 1517 schlägt Martin Luther der Überlieferung nach in Wittenberg seine 95 Thesen an: der Beginn der Reformation."
+   }
+  },
+  {
    "year": 1989,
    "md": "11-09",
    "title": {
@@ -286,6 +1924,42 @@
     "es": "El 9 de noviembre de 1989 Alemania Oriental abre sus fronteras y los berlineses cruzan el Muro, que dividía la ciudad desde hacía 28 años.",
     "fr": "Le 9 novembre 1989, l’Allemagne de l’Est ouvre ses frontières et les Berlinois franchissent le Mur qui divisait leur ville depuis 28 ans.",
     "de": "Am 9. November 1989 öffnet die DDR ihre Grenzen und die Berliner überqueren die Mauer, die ihre Stadt 28 Jahre lang geteilt hatte."
+   }
+  },
+  {
+   "year": 1804,
+   "md": "12-02",
+   "title": {
+    "it": "Napoleone si incorona imperatore",
+    "en": "Napoleon crowns himself emperor",
+    "es": "Napoleón se corona emperador",
+    "fr": "Napoléon se couronne empereur",
+    "de": "Napoleon krönt sich zum Kaiser"
+   },
+   "text": {
+    "it": "Il 2 dicembre 1804 a Notre-Dame Napoleone Bonaparte si incorona imperatore dei francesi, davanti al papa Pio VII.",
+    "en": "On 2 December 1804 at Notre-Dame Napoleon Bonaparte crowns himself Emperor of the French, in front of Pope Pius VII.",
+    "es": "El 2 de diciembre de 1804 en Notre-Dame Napoleón Bonaparte se corona emperador de los franceses ante el papa Pío VII.",
+    "fr": "Le 2 décembre 1804 à Notre-Dame, Napoléon Bonaparte se couronne empereur des Français devant le pape Pie VII.",
+    "de": "Am 2. Dezember 1804 krönt sich Napoleon Bonaparte in Notre-Dame vor Papst Pius VII. zum Kaiser der Franzosen."
+   }
+  },
+  {
+   "year": 800,
+   "md": "12-25",
+   "title": {
+    "it": "Carlo Magno imperatore",
+    "en": "Charlemagne becomes emperor",
+    "es": "Carlomagno, emperador",
+    "fr": "Charlemagne empereur",
+    "de": "Karl der Große wird Kaiser"
+   },
+   "text": {
+    "it": "Il 25 dicembre dell’800 a Roma papa Leone III incorona Carlo Magno imperatore: rinasce un impero in Occidente.",
+    "en": "On 25 December 800 in Rome Pope Leo III crowns Charlemagne emperor: an empire is revived in the West.",
+    "es": "El 25 de diciembre del 800 en Roma el papa León III corona emperador a Carlomagno: renace un imperio en Occidente.",
+    "fr": "Le 25 décembre 800 à Rome, le pape Léon III couronne Charlemagne empereur : un empire renaît en Occident.",
+    "de": "Am 25. Dezember 800 krönt Papst Leo III. in Rom Karl den Großen zum Kaiser: Im Westen entsteht wieder ein Kaiserreich."
    }
   }
  ],
