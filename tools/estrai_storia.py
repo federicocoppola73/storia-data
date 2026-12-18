@@ -24,6 +24,7 @@ IN_LINGUE = 'FILTER(LANG(?l) IN (' + ', '.join(f'"{l}"' for l in LINGUE) + '))'
 PREFISSI_EXTRA = ('PREFIX p: <http://www.wikidata.org/prop/> PREFIX psv: <http://www.wikidata.org/prop/statement/value/> '
                   'PREFIX pq: <http://www.wikidata.org/prop/qualifier/> ')
 BLOCCO = 800        # voci per richiesta
+LIMITI = {'personaggi': 4500, 'battaglie': 2500, 'eventi': 2200}   # voci per categoria se non dai --max
 MAX_ENTITA = 8      # al massimo tanti valori per indizio (partecipanti, comandanti...)
 CIRCA = 'Q5727902'  # "circa" nella qualifica "circostanza" (P1480)
 
@@ -218,7 +219,7 @@ def main(argv=None):
     ap.add_argument('--grezzo', default='storia-grezzo.json')
     ap.add_argument('--cache', default='storia-cache.json')
     ap.add_argument('--out', default='storia-dati.json')
-    ap.add_argument('--max', type=int, default=0, help="al massimo N voci per categoria (le piu' note); 0 = tutte")
+    ap.add_argument('--max', type=int, default=0, help="al massimo N voci per categoria (le piu' note); 0 = limiti predefiniti (4500/2500/2200)")
     ap.add_argument('--ricomincia', action='store_true', help="scarta quanto gia' scaricato per le categorie scelte (dopo aver rifatto il conteggio)")
     ap.add_argument('--endpoint', help='indirizzo di QLever da usare')
     ap.add_argument('--selftest', action='store_true')
@@ -236,7 +237,7 @@ def main(argv=None):
         if a.ricomincia:
             for chiave in [k for k in cache['q'] if k.startswith(nome + ':')]:
                 del cache['q'][chiave]
-        scelte = scegli(grezzo[nome], cat, a.max)
+        scelte = scegli(grezzo[nome], cat, a.max or LIMITI.get(nome, 0))
         print(f'\n== {nome}: {len(scelte)} voci complete ==')
         res = scarica(cache, nome, cat, [i for i, _ in scelte])
         if res is None:
