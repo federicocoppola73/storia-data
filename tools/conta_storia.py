@@ -171,11 +171,15 @@ def nuova_cache(nome):
     return c
 
 
+PARZIALE = False
+
+
 def elenca(cache, nome, cat):
     """Elenco delle voci, a pezzi: una richiesta per classe (e, per i personaggi, per fascia di pagine Wikipedia)."""
     if nome in cache['voci']:
         return cache['voci'][nome]
     fatte = cache['classi'].setdefault(nome, {})
+    mancanti = []
     pezzi = [(c, f) for c in cat['classi'] for f in (cat['fasce'] if cat.get('diretta') else [None])]
     voci = {}
     for c, f in pezzi:
@@ -185,12 +189,18 @@ def elenca(cache, nome, cat):
             righe = sparql(query_voci(cat, [c], f))
             if righe is None:
                 print('    SALTATA (richiesta fallita)')
-                return None
+                if not PARZIALE:
+                    return None
+                mancanti.append(chiave)
+                continue
             fatte[chiave] = {qid(r['x']['value']): int(r['links']['value']) for r in righe if qid(r['x']['value'])}
             print(f'    {len(fatte[chiave])} voci')
             salva(cache)
         for i, l in fatte[chiave].items():
             voci[i] = max(l, voci.get(i, 0))
+    if mancanti:   # modo --parziale: l'elenco c'e' ma e' incompleto, non lo si salva come finito
+        print(f'  ATTENZIONE: classi non scaricate per {nome}: {", ".join(mancanti)} (rilancia senza --parziale per completarle)')
+        return voci
     cache['voci'][nome] = voci
     salva(cache)
     return voci
@@ -278,6 +288,7 @@ def main(argv=None):
     ap.add_argument('--grezzo', default='storia-grezzo.json')
     ap.add_argument('--cache', default='storia-cache-conteggio.json')
     ap.add_argument('--ricomincia', action='store_true', help="scarta quanto gia' scaricato per le categorie scelte (dopo aver cambiato le classi)")
+    ap.add_argument('--parziale', action='store_true', help="se una classe non si scarica (429), la salta e va avanti con le altre; il riassunto sara' parziale")
     ap.add_argument('--etichette', action='store_true', help='stampa il nome inglese dei codici Wikidata usati e termina')
     ap.add_argument('--selftest', action='store_true')
     a = ap.parse_args(argv)
@@ -285,6 +296,7 @@ def main(argv=None):
         return selftest()
     if a.endpoint:
         globals()['ENDPOINT'] = a.endpoint
+    globals()['PARZIALE'] = a.parziale
     if a.etichette:
         return etichette()
     cache = nuova_cache(a.cache)

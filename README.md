@@ -35,3 +35,13 @@ almeno all'anno (solo queste voci vanno nei giochi di ordinamento cronologico).
 ## Prossima fase
 
 - `tools/pubblica_storia.py`: file finali per l'app (dopo aver visto i numeri).
+
+### Se QLever risponde 429
+
+Il conteggio riparte dalla cache, quindi basta rilanciarlo. Per avere comunque un riassunto anche quando una classe non si scarica:
+
+```
+python tools/conta_storia.py --parziale
+```
+
+La classe che fallisce viene saltata (con un avviso) e le altre vanno avanti. Poi si rilancia senza `--parziale` per completarla.
