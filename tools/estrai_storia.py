@@ -24,6 +24,7 @@ IN_LINGUE = 'FILTER(LANG(?l) IN (' + ', '.join(f'"{l}"' for l in LINGUE) + '))'
 PREFISSI_EXTRA = ('PREFIX p: <http://www.wikidata.org/prop/> PREFIX psv: <http://www.wikidata.org/prop/statement/value/> '
                   'PREFIX pq: <http://www.wikidata.org/prop/qualifier/> ')
 BLOCCO = 800        # voci per richiesta
+MIN_BLOCCO = 100    # sotto questa misura un blocco che fallisce non si divide piu'
 LIMITI = {'personaggi': 4500, 'battaglie': 2500, 'eventi': 2200}   # voci per categoria se non dai --max
 PAUSA = 0          # secondi di attesa dopo ogni richiesta riuscita (--pausa), per non farsi bloccare con 429
 MAX_ENTITA = 8      # al massimo tanti valori per indizio (partecipanti, comandanti...)
@@ -87,11 +88,11 @@ def nuova_cache(nome):
     return c
 
 
-def esegui(cache, chiave, query, campi):
+def esegui(cache, chiave, query, campi, tries=6):
     """Una richiesta (o il suo risultato gia' in cache): righe come liste di valori nell'ordine di `campi`. None se fallisce."""
     if chiave not in cache['q']:
         print(f'  {chiave} ...', flush=True)
-        righe = C.sparql(query)
+        righe = C.sparql(query, tries)
         if righe is None:
             print('    SALTATA (richiesta fallita; rilancia lo script)')
             return None
@@ -108,12 +109,21 @@ def a_blocchi(cache, chiave, query, campi, ids):
     if chiave in cache['q']:
         return cache['q'][chiave]
     viste, righe, parziali = set(), [], []
-    for i in range(0, len(ids), BLOCCO):
-        blocco = 'VALUES ?x { ' + ' '.join('wd:' + q for q in ids[i:i + BLOCCO]) + ' }'
+    # Un blocco che continua a fallire (429 o troppo pesante) si dimezza e si riprova, fino a MIN_BLOCCO identificativi.
+    lavoro = [ids[i:i + BLOCCO] for i in range(0, len(ids), BLOCCO)]
+    while lavoro:
+        pezzo = lavoro.pop(0)
+        blocco = 'VALUES ?x { ' + ' '.join('wd:' + q for q in pezzo) + ' }'
         k = f'{chiave}#{hashlib.sha1(blocco.encode()).hexdigest()[:10]}'
-        parte = esegui(cache, k, query.replace('%BASE%', blocco), campi)
+        divisibile = len(pezzo) > MIN_BLOCCO
+        parte = esegui(cache, k, query.replace('%BASE%', blocco), campi, 3 if divisibile else 6)
         if parte is None:
-            return None
+            if not divisibile:
+                return None
+            meta = len(pezzo) // 2
+            print(f'    blocco di {len(pezzo)} voci diviso in {meta} + {len(pezzo) - meta}', flush=True)
+            lavoro[:0] = [pezzo[:meta], pezzo[meta:]]
+            continue
         parziali.append(k)
         for r in parte:
             if tuple(r) not in viste:
