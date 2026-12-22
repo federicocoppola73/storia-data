@@ -77,9 +77,21 @@ def valore(snak, qualificatori):
     return None
 
 
+def nomi_di(ent):
+    """Nomi nelle 5 lingue; dove manca la lingua vale l'etichetta "mul" (nome uguale in tutte le lingue, es. 'Marie Curie')."""
+    et = ent.get('labels') or {}
+    mul = (et.get('mul') or {}).get('value')
+    out = {}
+    for l in LINGUE:
+        t = (et.get(l) or {}).get('value') or mul
+        if t:
+            out[l] = t
+    return out
+
+
 def riduci(ent, props):
     """Di una voce di Wikidata tiene i nomi nelle 5 lingue e le asserzioni utili (solo quelle di rango migliore)."""
-    nomi = {l: ent['labels'][l]['value'] for l in LINGUE if l in (ent.get('labels') or {})}
+    nomi = nomi_di(ent)
     claims = ent.get('claims') or {}
     c = {}
     for p in props:
@@ -99,7 +111,7 @@ def da_api(ids, props, cosa, ritorno):
     ids = list(ids)
     for k in range(0, len(ids), 50):
         gruppo = ids[k:k + 50]
-        url = API + '?' + urllib.parse.urlencode({'action': 'wbgetentities', 'ids': '|'.join(gruppo), 'props': cosa, 'languages': '|'.join(LINGUE),
+        url = API + '?' + urllib.parse.urlencode({'action': 'wbgetentities', 'ids': '|'.join(gruppo), 'props': cosa, 'languages': '|'.join(LINGUE + ['mul']),
                                                   'format': 'json', 'maxlag': 5})
         dati = None
         for prova in range(8):
@@ -277,7 +289,7 @@ def main(argv=None):
     if da_nomi:
         print(f'  {len(da_nomi)} nomi di luoghi, paesi, professioni da leggere')
         def nome_dentro(i, ent):
-            arch['etichette'][i] = {l: ent['labels'][l]['value'] for l in LINGUE if l in (ent.get('labels') or {})}
+            arch['etichette'][i] = nomi_di(ent)
         if mio.fonte == 'api':
             for fatte in da_api(da_nomi, props, 'labels', nome_dentro):
                 if fatte % 1000 < 50:
@@ -304,6 +316,7 @@ def selftest():
                  st(sn('wikibase-entityid', {'id': 'Q999'}), 'deprecated')],
         'P625': [st(sn('globecoordinate', {'latitude': 38.1544, 'longitude': 23.9628}))],
         'P18': [st(sn('string', 'Marathon.jpg'))]})
+    assert nomi_di(ent('Q1', labels=lab(mul='Marie Curie', it='Maria Curie'))) == {'en': 'Marie Curie', 'it': 'Maria Curie', 'es': 'Marie Curie', 'fr': 'Marie Curie', 'de': 'Marie Curie'}
     r = riduci(marathon, tutte_le_proprieta())
     assert r['n'] == {'en': 'Battle of Marathon', 'it': 'Battaglia di Maratona'}, r
     assert r['c']['P710'] == ['Q200', 'Q201'] and r['c']['P580'][0] == {'v': '-0490-09-12T00:00:00Z', 'pr': 11, 'c': 0}, r
