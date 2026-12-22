@@ -1,0 +1,198 @@
+{
+ "personaggi": {
+  "voci": 14339,
+  "complete": 10724,
+  "esclusi_per_tipo": 3327,
+  "per_indizio": {
+   "nascita": 14313,
+   "luogo_nascita": 13862,
+   "luogo_morte": 13877,
+   "professione": 14238,
+   "cittadinanza": 13486,
+   "carica": 6406,
+   "titolo": 2117,
+   "conflitto": 2110,
+   "causa_morte": 6523,
+   "opera": 4170,
+   "immagine": 13684
+  },
+  "per_tipo": {
+   "sovrano": {
+    "voci": 1194,
+    "complete": 1136
+   },
+   "condottiero": {
+    "voci": 1608,
+    "complete": 1601
+   },
+   "politico": {
+    "voci": 2752,
+    "complete": 2722
+   },
+   "religioso": {
+    "voci": 360,
+    "complete": 354
+   },
+   "scienziato": {
+    "voci": 1904,
+    "complete": 1881
+   },
+   "filosofo": {
+    "voci": 0,
+    "complete": 0
+   },
+   "artista": {
+    "voci": 1895,
+    "complete": 1895
+   },
+   "esploratore": {
+    "voci": 26,
+    "complete": 26
+   },
+   "scrittore": {
+    "voci": 3327,
+    "complete": 0
+   },
+   "altro": {
+    "voci": 1273,
+    "complete": 1109
+   }
+  },
+  "per_fascia": {
+   "80-oltre": {
+    "voci": 2092,
+    "complete": 1374
+   },
+   "60-79": {
+    "voci": 2315,
+    "complete": 1732
+   },
+   "45-59": {
+    "voci": 4209,
+    "complete": 3215
+   },
+   "35-44": {
+    "voci": 5723,
+    "complete": 4403
+   }
+  }
+ },
+ "battaglie": {
+  "voci": 3216,
+  "complete": 2828,
+  "esclusi_per_tipo": 0,
+  "per_indizio": {
+   "inizio": 3098,
+   "fine": 1789,
+   "luogo": 2941,
+   "paese": 2359,
+   "coordinate": 1930,
+   "partecipanti": 1808,
+   "vincitore": 0,
+   "parte_di": 2683,
+   "comandanti": 2368,
+   "immagine": 2865
+  },
+  "per_tipo": {
+   "assedio": {
+    "voci": 230,
+    "complete": 223
+   },
+   "guerra_civile": {
+    "voci": 143,
+    "complete": 106
+   },
+   "battaglia": {
+    "voci": 1483,
+    "complete": 1440
+   },
+   "guerra": {
+    "voci": 613,
+    "complete": 533
+   },
+   "operazione": {
+    "voci": 747,
+    "complete": 526
+   },
+   "altro": {
+    "voci": 0,
+    "complete": 0
+   }
+  },
+  "per_fascia": {
+   "40-oltre": {
+    "voci": 482,
+    "complete": 453
+   },
+   "25-39": {
+    "voci": 891,
+    "complete": 789
+   },
+   "15-24": {
+    "voci": 1843,
+    "complete": 1586
+   }
+  }
+ },
+ "eventi": {
+  "voci": 3900,
+  "complete": 2600,
+  "esclusi_per_tipo": 0,
+  "per_indizio": {
+   "data": 3773,
+   "fine": 1093,
+   "luogo": 3347,
+   "paese": 3132,
+   "coordinate": 2474,
+   "partecipanti": 1424,
+   "parte_di": 2173,
+   "causa": 240,
+   "conseguenza": 175,
+   "immagine": 3182
+  },
+  "per_tipo": {
+   "rivoluzione": {
+    "voci": 397,
+    "complete": 253
+   },
+   "trattato": {
+    "voci": 726,
+    "complete": 230
+   },
+   "incoronazione": {
+    "voci": 3,
+    "complete": 3
+   },
+   "disastro": {
+    "voci": 1145,
+    "complete": 568
+   },
+   "massacro": {
+    "voci": 0,
+    "complete": 0
+   },
+   "storico": {
+    "voci": 1629,
+    "complete": 1546
+   },
+   "altro": {
+    "voci": 0,
+    "complete": 0
+   }
+  },
+  "per_fascia": {
+   "40-oltre": {
+    "voci": 578,
+    "complete": 428
+   },
+   "25-39": {
+    "voci": 1094,
+    "complete": 736
+   },
+   "15-24": {
+    "voci": 2228,
+    "complete": 1436
+   }
+  }
+ }
+}
