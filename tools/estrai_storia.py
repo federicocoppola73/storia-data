@@ -27,6 +27,8 @@ BLOCCO = 800        # voci per richiesta
 MIN_BLOCCO = 100    # sotto questa misura un blocco che fallisce non si divide piu'
 LIMITI = {'personaggi': 4500, 'battaglie': 2500, 'eventi': 2200}   # voci per categoria se non dai --max
 PAUSA = 0          # secondi di attesa dopo ogni richiesta riuscita (--pausa), per non farsi bloccare con 429
+# Indizi secondari che QLever fa fatica a servire (429 continui): per ora non si scaricano (--con-secondari per rimetterli).
+SECONDARI = {'personaggi': ['carica'], 'battaglie': ['vincitore']}
 MAX_ENTITA = 8      # al massimo tanti valori per indizio (partecipanti, comandanti...)
 CIRCA = 'Q5727902'  # "circa" nella qualifica "circostanza" (P1480)
 
@@ -141,15 +143,17 @@ def aggiungi_nomi(et, q, testo, lingua):
         et.setdefault(q, {})[lingua] = testo
 
 
-def scegli(voci, cat, massimo):
-    ok = [(i, v) for i, v in voci.items() if cat['completa'](v) and v.get('tipo') not in cat['escludi_tipi']]
+def scegli(voci, cat, massimo, senza=()):
+    """Le voci complete piu' note. Gli indizi in `senza` non si scaricano: contano come assenti."""
+    spenti = {n: False for n in senza}
+    ok = [(i, v) for i, v in voci.items() if cat['completa']({**v, **spenti}) and v.get('tipo') not in cat['escludi_tipi']]
     ok.sort(key=lambda t: -t[1]['links'])
     return ok[:massimo] if massimo else ok
 
 
-def scarica(cache, nome, cat, ids):
+def scarica(cache, nome, cat, ids, senza=()):
     """Valori di tutti gli indizi e nomi delle voci. Restituisce (valori, nomi_voci, nomi_entita) oppure None se manca qualcosa."""
-    indizi = dict(cat['indizi'])
+    indizi = {n: p for n, p in cat['indizi'].items() if n not in senza}
     for ind in EXTRA.get(nome, {}):
         indizi.setdefault(ind, None)
     valori, et_voci, et_ent = {}, {}, {}
@@ -236,6 +240,7 @@ def main(argv=None):
     ap.add_argument('--ricomincia', action='store_true', help="scarta quanto gia' scaricato per le categorie scelte (dopo aver rifatto il conteggio)")
     ap.add_argument('--endpoint', help='indirizzo di QLever da usare')
     ap.add_argument('--pausa', type=int, default=0, help='secondi di attesa dopo ogni richiesta riuscita (es. 20 se QLever risponde 429)')
+    ap.add_argument('--con-secondari', action='store_true', help='scarica anche gli indizi secondari (carica dei personaggi, vincitore delle battaglie)')
     ap.add_argument('--selftest', action='store_true')
     a = ap.parse_args(argv)
     global PAUSA
@@ -253,9 +258,10 @@ def main(argv=None):
         if a.ricomincia:
             for chiave in [k for k in cache['q'] if k.startswith(nome + ':')]:
                 del cache['q'][chiave]
-        scelte = scegli(grezzo[nome], cat, a.max or LIMITI.get(nome, 0))
+        senza = () if a.con_secondari else SECONDARI.get(nome, ())
+        scelte = scegli(grezzo[nome], cat, a.max or LIMITI.get(nome, 0), senza)
         print(f'\n== {nome}: {len(scelte)} voci complete ==')
-        res = scarica(cache, nome, cat, [i for i, _ in scelte])
+        res = scarica(cache, nome, cat, [i for i, _ in scelte], senza)
         if res is None:
             print('  CATEGORIA NON COMPLETATA: rilancia lo script')
             continue
