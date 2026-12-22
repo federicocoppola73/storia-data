@@ -4,7 +4,7 @@
 # (con Windows PowerShell al posto di pwsh: powershell). Il log e' estrai.log; per fermarlo: Stop-Process -Id <numero> (vedi estrai.pid).
 Set-Location (Split-Path $PSScriptRoot -Parent)
 $PID | Out-File estrai.pid
-$py = if (Get-Command python -ErrorAction SilentlyContinue) { 'python' } else { 'py' }
+$py = 'py'
 do {
     $out = & $py tools/estrai_storia.py --pausa 90 2>&1 | Tee-Object -FilePath estrai.log -Append
     $incompleto = [bool]($out -match 'NON COMPLETATA')
