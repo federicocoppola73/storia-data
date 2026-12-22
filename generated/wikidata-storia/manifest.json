@@ -1,0 +1,33 @@
+{
+ "versione": "0466fa1ce5de",
+ "creato": "2026-12-22",
+ "fonte": "Wikidata (CC0 1.0), https://www.wikidata.org",
+ "voci": {
+  "personaggi": 4444,
+  "battaglie": 2500,
+  "eventi": 2198
+ },
+ "entita": 18271,
+ "file": [
+  {
+   "nome": "personaggi.json",
+   "byte": 1759317,
+   "sha256": "b7ed3130491da4e981ac4e5e7e5fc63bdb028e6d51f7be58576a3430b16c360f"
+  },
+  {
+   "nome": "battaglie.json",
+   "byte": 903992,
+   "sha256": "3f1ebfe987ee579076acae4cefe312c3aa7f67b27d9acc0764ca08dfa1f136be"
+  },
+  {
+   "nome": "eventi.json",
+   "byte": 787707,
+   "sha256": "b81589f4bfe9f2ebf2e2e8b36716f0cabee2bbf7861514bb58c7a014daaf6003"
+  },
+  {
+   "nome": "nomi.json",
+   "byte": 1808869,
+   "sha256": "7e7d57618ffa7a2db59cd3d4774dcc0f617a34db53eee1b6e9141df60ba60f6f"
+  }
+ ]
+}
