@@ -124,9 +124,27 @@ def main(argv=None):
     for f in manifest['file']:
         print(f"  {f['nome']}: {f['byte'] / 1e6:.2f} MB")
     print('  voci:', manifest['voci'], '- entita:', manifest['entita'])
+    controllo_anni(liste)
     for cat in CATEGORIE:
         ordinabili = sum(r['cr'] for r in liste[cat])
         print(f'  {cat}: {ordinabili} per i giochi di ordinamento cronologico; livelli', {k: sum(1 for r in liste[cat] if r['lv'] == k) for k in (1, 2, 3)})
+
+
+CONTROLLO_ANNI = {   # personaggi noti con anni a.C. certi (nascita, morte): serve a verificare che non ci sia lo scarto di un anno
+    'Q1048': ('Giulio Cesare', -100, -44), 'Q8409': ('Alessandro Magno', -356, -323), 'Q913': ('Socrate', -470, -399),
+    'Q1405': ('Augusto', -63, 14), 'Q7186': ('Marie Curie', 1867, 1934), 'Q517': ('Napoleone', 1769, 1821)}
+
+
+def controllo_anni(liste):
+    """Stampa le date di alcuni personaggi di cui si conosce l'anno, per accorgersi di errori di conversione."""
+    voci = {r['i']: r for r in liste['personaggi']}
+    print("  controllo anni (nascita / morte attese tra parentesi):")
+    for q, (nome, n, m) in CONTROLLO_ANNI.items():
+        r = voci.get(q)
+        if not r:
+            print(f'    {nome}: non e\' tra le voci')
+            continue
+        print(f"    {nome}: nascita {(r.get('na') or {}).get('y')} ({n}), morte {(r.get('mo') or {}).get('y')} ({m})")
 
 
 def selftest():
